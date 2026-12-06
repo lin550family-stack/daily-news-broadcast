@@ -230,19 +230,69 @@
   function scoreChineseVoice(voice) {
     const lang = normalizeLang(voice.lang);
     const name = (voice.name || '').toLowerCase();
-    let score = 0;
-    if (lang === 'zh-tw' || lang === 'zh-hant-tw') score += 100;
-    else if (lang.startsWith('zh-hk') || lang.startsWith('zh-hant')) score += 45;
-    else if (lang.startsWith('zh-cn') || lang.startsWith('cmn')) score += 20;
-    else if (lang.startsWith('zh')) score += 15;
-    else return -1;
+    const isCantonese =
+      lang.startsWith('yue') ||
+      lang.startsWith('zh-hk') ||
+      name.includes('cantonese') ||
+      name.includes('粵') ||
+      name.includes('sinji') ||
+      name.includes('善怡') ||
+      name.includes('hong kong') ||
+      name.includes('香港');
 
-    if (name.includes('meijia') || name.includes('美佳')) score += 35;
-    if (name.includes('hsiaochen') || name.includes('yating') || name.includes('zhiwei') || name.includes('taiwan') || name.includes('臺灣') || name.includes('國語')) score += 30;
-    if (name.includes('natural') || name.includes('google') || name.includes('enhanced') || name.includes('premium')) score += 15;
+    if (!lang.startsWith('zh') && !lang.startsWith('cmn') && !lang.startsWith('yue')) {
+      return -1;
+    }
+    if (isCantonese) return 1;
+
+    let score = 0;
+    if (lang === 'zh-cn' || lang === 'zh-hans-cn' || lang === 'cmn-hans-cn' || lang === 'zh-hans') {
+      score += 120;
+    } else if (lang === 'zh-sg' || lang === 'cmn-hans' || lang === 'cmn-cn') {
+      score += 105;
+    } else if (lang === 'zh-tw' || lang === 'zh-hant-tw' || lang === 'cmn-hant-tw' || lang.startsWith('cmn')) {
+      score += 65;
+    } else if (lang.startsWith('zh')) {
+      score += 50;
+    }
+
+    const isNovelty = /\b(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley)\b/.test(name);
+    if (isNovelty) score -= 50;
+
+    if (
+      name.includes('tingting') ||
+      name.includes('ting-ting') ||
+      name.includes('婷婷') ||
+      name.includes('xiaoxiao') ||
+      name.includes('yunxi') ||
+      name.includes('yunyang') ||
+      name.includes('xiaoyi') ||
+      name.includes('google 普通话') ||
+      name.includes('普通话') ||
+      name.includes('普通話')
+    ) {
+      score += 40;
+    } else if (
+      name.includes('lili') ||
+      name.includes('麗麗') ||
+      name.includes('yu-shu') ||
+      name.includes('yushu') ||
+      name.includes('meiling') ||
+      name.includes('yaoyao') ||
+      name.includes('kangkang') ||
+      name.includes('huihui') ||
+      name.includes('mandarin') ||
+      name.includes('china')
+    ) {
+      score += 25;
+    }
+
+    if (name.includes('siri') || name.includes('natural') || name.includes('google') || name.includes('enhanced') || name.includes('premium')) {
+      score += 15;
+    }
     if (voice.localService) score += 5;
     if (voice.default) score += 3;
-    return score;
+    return Math.max(2, score);
   }
 
   function scoreEnglishVoice(voice) {
@@ -308,7 +358,7 @@
       selectEl.value = hasSaved ? savedURI : '';
     };
 
-    fillSelect(els.selectVoiceZh, 'zh', state.voiceZhURI, '自動最佳台灣中文');
+    fillSelect(els.selectVoiceZh, 'zh', state.voiceZhURI, '自動最佳普通話（zh-CN）');
     fillSelect(els.selectVoiceEn, 'en', state.voiceEnURI, '自動最佳美式英文');
   }
 
@@ -609,7 +659,7 @@
     const textChunk = chunks[chunkIndex];
     const utterance = new SpeechSynthesisUtterance(textChunk);
 
-    const targetLang = segment.lang === 'zh' ? 'zh-TW' : 'en-US';
+    const targetLang = segment.lang === 'zh' ? 'zh-CN' : 'en-US';
     utterance.lang = targetLang;
 
     const voice = pickVoice(segment.lang);
@@ -712,7 +762,7 @@
       ? '各位早安，歡迎收聽每日雙語新聞播報。'
       : 'Good morning. Welcome to today\'s bilingual news broadcast.';
     const utterance = new SpeechSynthesisUtterance(sampleText);
-    utterance.lang = langGroup === 'zh' ? 'zh-TW' : 'en-US';
+    utterance.lang = langGroup === 'zh' ? 'zh-CN' : 'en-US';
     const voice = pickVoice(langGroup);
     if (voice) {
       utterance.voice = voice;
