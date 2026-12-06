@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>每日雙語新聞語音播報 | Daily Bilingual News Broadcast</title>
+  <meta name="description" content="每日台灣 10 大頭條與國際 10 大頭條中英文交錯語音播報播放器，支援手機內建語音朗讀、語速調整、純中文與純英文切換。">
+  <meta name="theme-color" content="#B83227">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23B83227'/%3E%3Cpath d='M32 14a7.5 7.5 0 0 0-7.5 7.5v11a7.5 7.5 0 0 0 15 0v-11A7.5 7.5 0 0 0 32 14Zm-13.5 17a2.5 2.5 0 0 0-5 0c0 9.4 7.1 17.2 16 18.4V54h-6a2.5 2.5 0 0 0 0 5h17a2.5 2.5 0 0 0 0-5h-6v-4.6c8.9-1.2 16-9 16-18.4a2.5 2.5 0 0 0-5 0 13.5 13.5 0 0 1-27 0Z' fill='%23FAF8F4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('dnb_theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <!-- LINE In-App Browser Notice -->
+    <div id="line-banner" class="notice-banner notice-banner--line" role="alert" hidden>
+      <div class="notice-banner__body">
+        <strong class="notice-banner__title">偵測到 LINE 內建瀏覽器</strong>
+        <p class="notice-banner__desc">LINE 內建視窗可能限制手機語音朗讀，請使用外部瀏覽器（Safari / Chrome）開啟以獲得完整中英文語音播報。</p>
+      </div>
+      <a id="btn-open-external" class="notice-banner__cta" href="?openExternalBrowser=1" rel="noopener">用外部瀏覽器開啟</a>
+    </div>
+
+    <!-- Speech API Unsupported Notice -->
+    <div id="unsupported-banner" class="notice-banner notice-banner--warn" role="alert" hidden>
+      <div class="notice-banner__body">
+        <strong class="notice-banner__title">此瀏覽器不支援語音合成（Web Speech API）</strong>
+        <p class="notice-banner__desc">您仍可完整閱讀今日中英文新聞稿；若需語音播報，建議改用手機 Safari、Chrome 或 Edge 瀏覽器開啟。</p>
+      </div>
+    </div>
+
+    <!-- Editorial Masthead -->
+    <header class="masthead">
+      <div class="masthead__top">
+        <div class="masthead__brand">
+          <p class="masthead__kicker">TAIPEI MORNING EDITION · 06:35 DAILY</p>
+          <h1 class="masthead__title">每日雙語晨間播報</h1>
+          <p class="masthead__subtitle">Daily Bilingual News Broadcast</p>
+        </div>
+
+        <div class="masthead__actions">
+          <div class="date-picker-wrap">
+            <label for="date-select" class="sr-only">選擇播報日期</label>
+            <select id="date-select" class="select-control" aria-label="選擇播報日期">
+              <option value="">載入中…</option>
+            </select>
+          </div>
+          <button id="btn-settings" type="button" class="icon-btn" aria-expanded="false" aria-controls="settings-drawer" title="語音與播放設定" aria-label="語音與播放設定">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"></path>
+            </svg>
+          </button>
+          <button id="btn-theme" type="button" class="icon-btn" title="切換日夜模式" aria-label="切換日夜模式">
+            <svg class="theme-icon theme-icon--sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="theme-icon theme-icon--moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="masthead__meta-row">
+        <span id="masthead-date" class="masthead__date">載入日期中…</span>
+        <span class="masthead__divider" aria-hidden="true">·</span>
+        <span id="masthead-meta" class="masthead__edition">台灣 10 大頭條 + 國際 10 大頭條</span>
+      </div>
+    </header>
+
+    <!-- Hero Player Controls -->
+    <section class="hero-player" aria-label="播報控制面板">
+      <div class="hero-player__primary">
+        <button id="btn-hero-play" type="button" class="hero-play-btn" disabled>
+          <span class="hero-play-btn__icon" id="hero-play-icon" aria-hidden="true">▶</span>
+          <span class="hero-play-btn__label" id="hero-play-label">開始中英文播報</span>
+        </button>
+        <div class="hero-player__status">
+          <p id="hero-summary" class="hero-summary">正在載入今日新聞播報…</p>
+          <p id="hero-voice-hint" class="hero-voice-hint">使用手機內建語音引擎，免下載音檔即可即時雙語朗讀</p>
+        </div>
+      </div>
+
+      <div class="hero-player__controls">
+        <div class="control-group">
+          <span class="control-label">播報語言</span>
+          <div id="mode-control" class="segmented-control" role="group" aria-label="播報語言模式">
+            <button type="button" class="seg-btn is-active" data-mode="bilingual" aria-pressed="true">中英交錯</button>
+            <button type="button" class="seg-btn" data-mode="zh" aria-pressed="false">純中文</button>
+            <button type="button" class="seg-btn" data-mode="en" aria-pressed="false">純英文</button>
+          </div>
+        </div>
+
+        <div class="control-group control-group--scope">
+          <span class="control-label">新聞範圍</span>
+          <div id="scope-control" class="segmented-control" role="group" aria-label="新聞範圍篩選">
+            <button type="button" class="seg-btn is-active" data-scope="all" aria-pressed="true">全部 (20)</button>
+            <button type="button" class="seg-btn" data-scope="taiwan" aria-pressed="false">台灣頭條 (10)</button>
+            <button type="button" class="seg-btn" data-scope="international" aria-pressed="false">國際頭條 (10)</button>
+          </div>
+        </div>
+
+        <div class="control-group control-group--speed">
+          <span class="control-label">語速</span>
+          <button id="btn-speed-cycle" type="button" class="speed-pill" aria-label="切換播報語速">1.0x</button>
+        </div>
+      </div>
+
+      <!-- Collapsible Settings Drawer -->
+      <div id="settings-drawer" class="settings-drawer" hidden>
+        <div class="settings-drawer__grid">
+          <div class="setting-field">
+            <label for="select-voice-zh" class="setting-label">中文語音聲線</label>
+            <div class="setting-row">
+              <select id="select-voice-zh" class="select-control select-control--full"></select>
+              <button id="btn-test-zh" type="button" class="secondary-btn">試聽</button>
+            </div>
+          </div>
+
+          <div class="setting-field">
+            <label for="select-voice-en" class="setting-label">英文語音聲線</label>
+            <div class="setting-row">
+              <select id="select-voice-en" class="select-control select-control--full"></select>
+              <button id="btn-test-en" type="button" class="secondary-btn">試聽</button>
+            </div>
+          </div>
+
+          <div class="setting-field">
+            <span class="setting-label">播報速度</span>
+            <div id="speed-presets" class="speed-presets" role="group" aria-label="選擇播報速度">
+              <button type="button" class="preset-btn" data-rate="0.85">0.85x</button>
+              <button type="button" class="preset-btn is-active" data-rate="1">1.0x</button>
+              <button type="button" class="preset-btn" data-rate="1.15">1.15x</button>
+              <button type="button" class="preset-btn" data-rate="1.25">1.25x</button>
+              <button type="button" class="preset-btn" data-rate="1.5">1.5x</button>
+            </div>
+          </div>
+
+          <div class="setting-field setting-field--inline">
+            <label class="toggle-label" for="toggle-autoscroll">
+              <input id="toggle-autoscroll" type="checkbox" checked>
+              <span>播報時自動捲動至目前新聞</span>
+            </label>
+            <div class="wakelock-row">
+              <span class="setting-label">螢幕防休眠（Wake Lock）：</span>
+              <span id="wakelock-status" class="wakelock-badge">待機中</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Broadcast Script & Interactive Cards -->
+    <main id="broadcast-content" class="broadcast-main">
+      <div id="loading-state" class="state-card">
+        <p class="state-card__title">正在載入今日雙語新聞資料…</p>
+        <p class="state-card__desc">Loading today's bilingual broadcast script.</p>
+      </div>
+
+      <div id="error-state" class="state-card state-card--error" hidden>
+        <p class="state-card__title">無法載入新聞資料</p>
+        <p id="error-state-message" class="state-card__desc">請確認網路連線後再試一次。</p>
+        <button id="btn-retry-load" type="button" class="secondary-btn">重新載入</button>
+      </div>
+
+      <div id="broadcast-body" hidden>
+        <!-- Opening Card -->
+        <article id="card-opening" class="story-card story-card--editorial" data-card-id="opening">
+          <div class="story-card__header">
+            <div class="story-card__meta">
+              <span class="story-badge story-badge--editorial">開場白 · OPENING</span>
+            </div>
+            <button type="button" class="card-play-btn" data-action="play-card" data-item-id="opening" aria-label="播放開場白">
+              <span aria-hidden="true">▶</span> 播報
+            </button>
+          </div>
+          <div id="opening-blocks" class="story-card__blocks"></div>
+        </article>
+
+        <!-- Taiwan Top 10 -->
+        <section id="section-taiwan" class="news-section" aria-labelledby="heading-taiwan">
+          <div class="section-heading">
+            <div>
+              <p class="section-heading__kicker">DOMESTIC HEADLINES</p>
+              <h2 id="heading-taiwan" class="section-heading__title">台灣 10 大頭條新聞</h2>
+            </div>
+            <span class="section-heading__count">TOP 10</span>
+          </div>
+          <div id="taiwan-list" class="news-list"></div>
+        </section>
+
+        <!-- International Top 10 -->
+        <section id="section-international" class="news-section" aria-labelledby="heading-international">
+          <div class="section-heading">
+            <div>
+              <p class="section-heading__kicker">WORLD HEADLINES</p>
+              <h2 id="heading-international" class="section-heading__title">國際 10 大頭條新聞</h2>
+            </div>
+            <span class="section-heading__count">TOP 10</span>
+          </div>
+          <div id="international-list" class="news-list"></div>
+        </section>
+
+        <!-- Closing Card -->
+        <article id="card-closing" class="story-card story-card--editorial" data-card-id="closing">
+          <div class="story-card__header">
+            <div class="story-card__meta">
+              <span class="story-badge story-badge--editorial">結語 · CLOSING</span>
+            </div>
+            <button type="button" class="card-play-btn" data-action="play-card" data-item-id="closing" aria-label="播放結語">
+              <span aria-hidden="true">▶</span> 播報
+            </button>
+          </div>
+          <div id="closing-blocks" class="story-card__blocks"></div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>每日 06:30（Asia/Taipei）自動編播更新 · 採用瀏覽器內建 Web Speech API 離線雙語合成</p>
+    </footer>
+  </div>
+
+  <!-- Sticky Bottom Player Dock -->
+  <aside id="player-dock" class="player-dock" aria-label="隨身播放控制列">
+    <div class="dock-progress" aria-hidden="true">
+      <div id="dock-progress-fill" class="dock-progress__fill" style="width: 0%"></div>
+    </div>
+    <div class="player-dock__inner">
+      <div class="dock-info">
+        <div class="dock-info__top">
+          <span id="dock-status" class="dock-status">準備就緒</span>
+          <span id="dock-counter" class="dock-counter">0 / 0</span>
+        </div>
+        <p id="dock-title" class="dock-title">點擊開始播放今日中英文新聞</p>
+      </div>
+
+      <div class="dock-controls">
+        <button id="btn-prev" type="button" class="dock-btn" aria-label="上一段" title="上一段">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6 5h2v14H6V5Zm3.5 7 10 7V5l-10 7Z"></path>
+          </svg>
+        </button>
+        <button id="btn-play-pause" type="button" class="dock-btn dock-btn--primary" aria-label="播放或暫停" title="播放或暫停">
+          <span id="dock-play-icon" aria-hidden="true">▶</span>
+        </button>
+        <button id="btn-next" type="button" class="dock-btn" aria-label="下一段" title="下一段">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M16 5h2v14h-2V5ZM4.5 19l10-7-10-7v14Z"></path>
+          </svg>
+        </button>
+        <button id="btn-stop" type="button" class="dock-btn" aria-label="停止播放" title="停止播放">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <rect x="6" y="6" width="12" height="12" rx="2"></rect>
+          </svg>
+        </button>
+        <button id="btn-dock-speed" type="button" class="dock-speed-btn" aria-label="調整語速" title="調整語速">1.0x</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

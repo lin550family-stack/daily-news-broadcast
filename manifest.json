@@ -1,0 +1,20 @@
+{
+  "name": "每日雙語新聞播報",
+  "short_name": "雙語新聞",
+  "description": "每日台灣與國際 10 大頭條中英文交錯語音播報播放器",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF8F4",
+  "theme_color": "#B83227",
+  "lang": "zh-Hant-TW",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%23B83227'/%3E%3Cpath d='M96 42a22 22 0 0 0-22 22v34a22 22 0 0 0 44 0V64a22 22 0 0 0-22-22Zm-40 52a8 8 0 0 0-16 0c0 28.4 21 51.9 48 55.5V166H70a8 8 0 0 0 0 16h52a8 8 0 0 0 0-16h-18v-16.5c27-3.6 48-27.1 48-55.5a8 8 0 0 0-16 0 40 40 0 0 1-80 0Z' fill='%23FAF8F4'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
