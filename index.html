@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>每日雙語新聞語音播報 | Daily Bilingual News Broadcast</title>
-  <meta name="description" content="每日台灣 10 大頭條與國際 10 大頭條中英文交錯語音播報播放器，支援手機內建語音朗讀、語速調整、純中文與純英文切換。">
+  <meta name="description" content="每日台灣 10 大頭條與國際 10 大頭條中英文交錯 MP3 雙語新聞播放器，支援 0.75x–2.0x 倍速、手機鎖屏與背景播放、章節時間軸同步高亮與瀏覽器語音自動降級。">
   <meta name="theme-color" content="#B83227">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -23,15 +23,17 @@
       } catch (_) {}
     })();
   </script>
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=3">
 </head>
 <body>
+  <audio id="news-audio" preload="metadata" playsinline></audio>
+
   <div class="page-shell">
     <!-- LINE In-App Browser Notice -->
     <div id="line-banner" class="notice-banner notice-banner--line" role="alert" hidden>
       <div class="notice-banner__body">
         <strong class="notice-banner__title">偵測到 LINE 內建瀏覽器</strong>
-        <p class="notice-banner__desc">LINE 內建視窗可能限制手機語音朗讀，請使用外部瀏覽器（Safari / Chrome）開啟以獲得完整中英文語音播報。</p>
+        <p class="notice-banner__desc">建議使用外部瀏覽器（Safari / Chrome）開啟，以獲得完整的鎖屏控制與背景連續播放體驗。</p>
       </div>
       <a id="btn-open-external" class="notice-banner__cta" href="?openExternalBrowser=1" rel="noopener">用外部瀏覽器開啟</a>
     </div>
@@ -39,8 +41,8 @@
     <!-- Speech API Unsupported Notice -->
     <div id="unsupported-banner" class="notice-banner notice-banner--warn" role="alert" hidden>
       <div class="notice-banner__body">
-        <strong class="notice-banner__title">此瀏覽器不支援語音合成（Web Speech API）</strong>
-        <p class="notice-banner__desc">您仍可完整閱讀今日中英文新聞稿；若需語音播報，建議改用手機 Safari、Chrome 或 Edge 瀏覽器開啟。</p>
+        <strong class="notice-banner__title">當日 MP3 尚未就緒，且此瀏覽器不支援語音合成（Web Speech API）</strong>
+        <p class="notice-banner__desc">您仍可完整閱讀今日中英文新聞稿；待 MP3 音檔產生後或改用 Safari / Chrome 開啟即可收聽。</p>
       </div>
     </div>
 
@@ -90,12 +92,18 @@
       <div class="hero-player__primary">
         <button id="btn-hero-play" type="button" class="hero-play-btn" disabled>
           <span class="hero-play-btn__icon" id="hero-play-icon" aria-hidden="true">▶</span>
-          <span class="hero-play-btn__label" id="hero-play-label">開始中英文播報</span>
+          <span class="hero-play-btn__label" id="hero-play-label">載入音訊中…</span>
         </button>
         <div class="hero-player__status">
           <p id="hero-summary" class="hero-summary">正在載入今日新聞播報…</p>
-          <p id="hero-voice-hint" class="hero-voice-hint">使用手機內建語音引擎，免下載音檔即可即時雙語朗讀</p>
+          <p id="hero-voice-hint" class="hero-voice-hint">正在檢查高音質雙語 MP3 音檔…</p>
         </div>
+      </div>
+
+      <div id="audio-timeline" class="audio-timeline" hidden>
+        <span id="audio-time-current" class="audio-time">00:00</span>
+        <input id="audio-seek" class="audio-seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="音訊播放進度">
+        <span id="audio-time-total" class="audio-time">00:00</span>
       </div>
 
       <div class="hero-player__controls">
@@ -127,7 +135,7 @@
       <div id="settings-drawer" class="settings-drawer" hidden>
         <div class="settings-drawer__grid">
           <div class="setting-field">
-            <label for="select-voice-zh" class="setting-label">中文語音聲線（普通話）</label>
+            <label for="select-voice-zh" class="setting-label">中文語音聲線（降級時使用）</label>
             <div class="setting-row">
               <select id="select-voice-zh" class="select-control select-control--full"></select>
               <button id="btn-test-zh" type="button" class="secondary-btn">試聽</button>
@@ -135,7 +143,7 @@
           </div>
 
           <div class="setting-field">
-            <label for="select-voice-en" class="setting-label">英文語音聲線</label>
+            <label for="select-voice-en" class="setting-label">英文語音聲線（降級時使用）</label>
             <div class="setting-row">
               <select id="select-voice-en" class="select-control select-control--full"></select>
               <button id="btn-test-en" type="button" class="secondary-btn">試聽</button>
@@ -143,13 +151,14 @@
           </div>
 
           <div class="setting-field">
-            <span class="setting-label">播報速度</span>
+            <span class="setting-label">播報速度（0.75x–2.0x）</span>
             <div id="speed-presets" class="speed-presets" role="group" aria-label="選擇播報速度">
-              <button type="button" class="preset-btn" data-rate="0.85">0.85x</button>
+              <button type="button" class="preset-btn" data-rate="0.75">0.75x</button>
               <button type="button" class="preset-btn is-active" data-rate="1">1.0x</button>
-              <button type="button" class="preset-btn" data-rate="1.15">1.15x</button>
               <button type="button" class="preset-btn" data-rate="1.25">1.25x</button>
               <button type="button" class="preset-btn" data-rate="1.5">1.5x</button>
+              <button type="button" class="preset-btn" data-rate="1.75">1.75x</button>
+              <button type="button" class="preset-btn" data-rate="2">2.0x</button>
             </div>
           </div>
 
@@ -234,7 +243,7 @@
     </main>
 
     <footer class="site-footer">
-      <p>每日 06:30（Asia/Taipei）自動編播更新 · 採用瀏覽器內建 Web Speech API 離線雙語合成</p>
+      <p>每日 06:30（Asia/Taipei）自動編播更新 · 雙語 MP3 主播合成（自動支援瀏覽器語音降級）</p>
     </footer>
   </div>
 
@@ -276,6 +285,6 @@
     </div>
   </aside>
 
-  <script src="./app.js?v=2" defer></script>
+  <script src="./app.js?v=3" defer></script>
 </body>
 </html>
