@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "date": "2026-12-07",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-12-07T21:27:00+08:00",
+  "weekday_zh": "星期一",
+  "weekday_en": "Monday",
+  "opening": {
+    "zh": "各位聽眾朋友早安，今天是2026年12月7日星期一，歡迎收聽每日雙語晨間新聞播報。今天我們為您整理了過去24小時台灣與國際最重要的十則焦點頭條，帶您快速掌握市場脈動與全球局勢。",
+    "en": "Good morning, everyone. Today is Monday, December 7, 2026. Welcome to the Daily Bilingual News Broadcast. Here are today's top ten Taiwan headlines and top ten international stories to keep you informed on markets and global affairs."
+  },
+  "taiwan": [
+    {
+      "id": "tw-1",
+      "number": 1,
+      "title_zh": "台股重挫2077點失守39000點 台積電創史上第3大收盤跌點",
+      "title_en": "TAIEX plunges 2,077 points below 39,000 as TSMC logs third-largest drop",
+      "zh": "受美股延長交易新制上路及亞股震盪影響，台股今日開低走低，終場加權指數大跌2077點，失守39000點關卡，創史上收盤第4大跌點。權值股台積電終場大跌120元，創史上第3大收盤跌點，不過在盤中零股交易新制下，散戶仍逢低承接，台積電零股成交金額高居台股之冠。",
+      "en": "Taiwan's benchmark TAIEX tumbled 2,077 points to close below 39,000 today amid regional market volatility and the rollout of extended U.S. trading hours, marking its fourth-largest point drop on record. TSMC fell 120 NT dollars for its third-biggest daily point decline, though retail investors actively bought fractional shares on the dip.",
+      "source": "中央社 CNA"
+    },
+    {
+      "id": "tw-2",
+      "number": 2,
+      "title_zh": "台積電獲准赴日投資18.8億美元 與索尼合設影像感測器公司",
+      "title_en": "TSMC approved for 1.88 billion dollar Japan joint venture with Sony",
+      "zh": "台積電獲准赴日本投資18.8億美元，將與索尼合作設立影像感測器製造公司，預計於2029年正式量產。此舉將進一步深化台日半導體供應鏈合作，並強化高階影像感測晶片的全球產能布局。",
+      "en": "TSMC has received approval to invest 1.88 billion U.S. dollars in Japan to establish an image sensor manufacturing joint venture with Sony. Mass production is slated for 2029, further strengthening semiconductor supply chain ties between Taiwan and Japan.",
+      "source": "中央社 CNA"
+    },
+    {
+      "id": "tw-3",
+      "number": 3,
+      "title_zh": "陸委會確認：禁團令期間仍允許民眾自行規劃赴陸自由行",
+      "title_en": "MAC confirms independent travel to China remains allowed amid group tour ban",
+      "zh": "大陸委員會今日說明，雖然目前仍維持禁止旅行社招攬赴中國大陸旅遊團的規定，但民眾若自行規劃行程或與親友相約前往中國大陸自由行，並不違反相關規範，仍可正常成行。",
+      "en": "Taiwan's Mainland Affairs Council confirmed today that while a ban on travel agency-organized group tours to China remains in effect, independent and self-organized trips by Taiwanese travelers are still permitted.",
+      "source": "Focus Taiwan / 中央社"
+    },
+    {
+      "id": "tw-4",
+      "number": 4,
+      "title_zh": "台北連三天高溫破攝氏30度 12月罕見暖熱恐延續至第4天",
+      "title_en": "Taipei records three straight days above 30 degrees Celsius in December",
+      "zh": "受偏南風與高壓系統影響，台北市區今日連續第3天出現攝氏30度以上高溫，打破12月常見冬涼印象。氣象單位提醒，暖熱天氣明日仍有機會挑戰第4天紀錄，民眾早晚仍應留意日夜溫差。",
+      "en": "Taipei logged temperatures above 30 degrees Celsius for a third consecutive day today in an unusually warm December spell. Forecasters say the warm conditions could extend into a fourth straight day, while advising residents to watch for cooler evening temperatures.",
+      "source": "Focus Taiwan / 中央氣象署"
+    },
+    {
+      "id": "tw-5",
+      "number": 5,
+      "title_zh": "駐泰代表藍夏禮出任外交部政務次長",
+      "title_en": "Taiwan's top envoy to Thailand named new deputy foreign minister",
+      "zh": "政府宣布任命現任駐泰國代表藍夏禮出任外交部政務次長。外交部表示，將借重藍夏禮在東南亞與跨區域外交的豐富歷練，持續推動新南向政策並深化台灣與理念相近國家的實質合作。",
+      "en": "Taiwan has appointed its current representative to Thailand, Lan Hsia-li, as the new deputy minister of foreign affairs. The ministry highlighted his extensive diplomatic experience in Southeast Asia as an asset for advancing regional partnerships.",
+      "source": "Focus Taiwan / 中央社"
+    },
+    {
+      "id": "tw-6",
+      "number": 6,
+      "title_zh": "機師工會籲政府介入協調長榮航空勞資爭議",
+      "title_en": "Pilots' union urges government action over EVA Air labor dispute",
+      "zh": "針對近期長榮航空勞資雙方在執勤條件與人力調度上的爭議，桃園市機師職業工會今日公開呼籲政府主管機關積極介入協調，盼儘速化解歧見，兼顧機組員勞動權益與飛航安全。",
+      "en": "The Taoyuan Union of Pilots called on government authorities today to step in and mediate an ongoing labor dispute with EVA Air. The union stressed the need to protect crew working conditions while maintaining aviation safety.",
+      "source": "Focus Taiwan / 中央社"
+    },
+    {
+      "id": "tw-7",
+      "number": 7,
+      "title_zh": "雲林縣長選票行政驗票啟動 13組法官逐張重驗估需7天",
+      "title_en": "Yunlin magistrate election recount begins with 13 judicial teams",
+      "zh": "雲林地方法院今日起正式展開縣長選舉行政驗票作業，由13組法官各自搭配法院人員與雙方代表共每桌5人逐張核對選票。院方預估整體驗票程序至少需要7天才能完成。",
+      "en": "The Yunlin District Court launched an administrative recount today for the county magistrate election, deploying 13 judicial teams alongside representatives from both sides to inspect ballots one by one. Officials estimate the process will take at least seven days.",
+      "source": "中央社 CNA"
+    },
+    {
+      "id": "tw-8",
+      "number": 8,
+      "title_zh": "迎戰AI建廠需求 經濟部三大模式助廠商取得園區用地",
+      "title_en": "Economics Ministry unveils three land-supply models for AI factory expansion",
+      "zh": "因應全球人工智慧浪潮帶動台灣產業擴廠需求，經濟部產業園區管理局今日表示，將透過開發新園區、既有園區更新與土地調整，以及中央與地方合作開發等三大模式，全力協助廠商解決設廠土地需求。",
+      "en": "To meet surging factory land demand driven by the global AI boom, the Ministry of Economic Affairs announced three land-supply strategies today, including developing new industrial parks, upgrading existing zones, and partnering with local governments.",
+      "source": "NOWnews / 經濟部"
+    },
+    {
+      "id": "tw-9",
+      "number": 9,
+      "title_zh": "世界中學生運動會 台灣代表團累計奪下9面金牌",
+      "title_en": "Taiwan wins 9 gold medals at World School Sport Games in Rio",
+      "zh": "在巴西里約熱內盧舉行的2026年世界中學生運動會進入最後階段，台灣派出112名選手參賽表現亮眼，截至今日已累計奪得9面金牌，駐聖保羅辦事處長也特別到場為台灣小將加油打氣。",
+      "en": "Taiwan's 112-member delegation has captured nine gold medals so far at the 2026 World School Sport Games in Rio de Janeiro, Brazil. Taiwan's diplomatic envoy in Sao Paulo visited the athletes to cheer on their strong performance.",
+      "source": "中央社 CNA"
+    },
+    {
+      "id": "tw-10",
+      "number": 10,
+      "title_zh": "台灣職業棋手許皓鋐奪得國手賽八連霸",
+      "title_en": "Hsu Hao-hung wins eighth straight National Champion Go title",
+      "zh": "台灣頂尖職業圍棋棋士許皓鋐今日在國手賽決賽展現穩定實力，成功衛冕並締造國手賽八連霸紀錄，持續寫下台灣職業圍棋界的亮眼里程碑。",
+      "en": "Taiwanese Go star Hsu Hao-hung secured his eighth consecutive National Champion title today, extending his dominant run in Taiwan's professional Go circuit.",
+      "source": "Focus Taiwan / 中央社"
+    }
+  ],
+  "international": [
+    {
+      "id": "intl-1",
+      "number": 1,
+      "title_zh": "美司法部長力挺黃仁勳 稱無證據顯示輝達涉犯罪",
+      "title_en": "U.S. Attorney General says no evidence of wrongdoing by Jensen Huang or Nvidia",
+      "zh": "針對美國國會近期關注輝達晶片流向與國安調查，美國司法部長今日公開表示，目前沒有證據顯示輝達執行長黃仁勳或輝達公司涉及任何犯罪行為，消息帶動輝達相關合約價格反彈。",
+      "en": "The U.S. Attorney General stated today that there is no evidence of criminal wrongdoing by Nvidia CEO Jensen Huang or the chipmaker amid congressional scrutiny over chip smuggling allegations, helping lift Nvidia shares in early trading.",
+      "source": "中央社 / 經濟日報"
+    },
+    {
+      "id": "intl-2",
+      "number": 2,
+      "title_zh": "最新民調顯示七成美國民眾支持「武力護台」",
+      "title_en": "Poll shows 70 percent of Americans back defending Taiwan militarily",
+      "zh": "美國最新民意調查顯示，高達七成美國受訪民眾支持在台海爆發衝突時動用軍事力量防衛台灣。分析指出，這反映出美國社會對印太地區安全與台灣戰略地位的高度關注。",
+      "en": "A new survey indicates that roughly 70 percent of Americans support using military force to defend Taiwan in the event of a cross-strait conflict, underscoring strong public focus on Indo-Pacific stability.",
+      "source": "中央社 CNA"
+    },
+    {
+      "id": "intl-3",
+      "number": 3,
+      "title_zh": "日相高市早苗擬降食品消費稅 首提「外匯特會」賸餘金當財源",
+      "title_en": "Japan PM Takaichi eyes forex reserve surplus to fund food tax cut",
+      "zh": "日本首相高市早苗今日在參議院表示，為支應每年約5兆日圓的食品消費稅減稅計畫且不發行赤字國債，提議限期2至3年將「外匯資金特別會計」的賸餘金全額撥入一般會計作為財源。",
+      "en": "Japanese Prime Minister Sanae Takaichi proposed tapping surpluses from Japan's foreign exchange special account for two to three years to fund a 5 trillion yen food consumption tax cut without issuing deficit-covering bonds.",
+      "source": "經濟日報 / NHK"
+    },
+    {
+      "id": "intl-4",
+      "number": 4,
+      "title_zh": "美中回溫但日中煞車失靈 分析憂東亞風險升溫",
+      "title_en": "Analysts warn Japan-China friction poses East Asia flashpoint risk",
+      "zh": "國際關係學者今日分析指出，雖然美中近期高層互動氣氛有所回溫，但日本與中國之間卻缺乏有效的危機管控與溝通煞車機制，令人擔憂日中摩擦可能成為東亞區域安全的潛在引爆點。",
+      "en": "Foreign policy analysts warned today that while U.S.-China tensions have shown signs of easing, the lack of guardrails between Tokyo and Beijing risks turning Japan-China friction into a flashpoint in East Asia.",
+      "source": "中央社 CNA"
+    },
+    {
+      "id": "intl-5",
+      "number": 5,
+      "title_zh": "通膨壓力擴大 日本央行料將迎來今年第三度升息",
+      "title_en": "Bank of Japan poised for third rate hike this year amid inflation concerns",
+      "zh": "反映日本國內物價漲幅持續擴大與日圓走勢壓力，市場與日媒今日指出日本銀行預料將再度升息一碼，這將是日本央行今年第三次調升利率，以穩固物價與金融秩序。",
+      "en": "The Bank of Japan is widely expected to raise interest rates by another quarter point, marking its third hike this year as policymakers move to contain persistent inflation pressures.",
+      "source": "經濟日報"
+    },
+    {
+      "id": "intl-6",
+      "number": 6,
+      "title_zh": "美越關稅談判關鍵時刻 河內拍板使館區建86層「川普大樓」",
+      "title_en": "Hanoi approves 86-story Trump Tower amid key U.S.-Vietnam tariff talks",
+      "zh": "在美國與越南進行雙邊關稅談判的關鍵時刻，越南河內市政府今日宣布批准於外交使館區興建樓高86層、約360公尺的「川普大樓」建案，引發國際外交與商界高度關注。",
+      "en": "At a pivotal moment in U.S.-Vietnam tariff negotiations, Hanoi authorities approved plans today to build an 86-story, 360-meter Trump Tower in the city's diplomatic quarter.",
+      "source": "中央社 CNA"
+    },
+    {
+      "id": "intl-7",
+      "number": 7,
+      "title_zh": "澤倫斯基訪英警告：俄國擬以混合式攻擊鎖定英國金融體系",
+      "title_en": "Zelenskyy warns in UK of Russian hybrid attacks targeting British finance",
+      "zh": "烏克蘭總統澤倫斯基在英國訪問期間提出警告，指俄羅斯對英國抱持強烈敵意，近期除散播偽造的英法領袖通話紀錄外，未來更可能發動混合式網路攻擊企圖破壞英國金融體系。",
+      "en": "During a visit to Britain, Ukrainian President Volodymyr Zelenskyy warned that Moscow harbors deep hostility toward London and could launch hybrid cyberattacks aimed at destabilizing the UK financial system.",
+      "source": "經濟日報 / BBC"
+    },
+    {
+      "id": "intl-8",
+      "number": 8,
+      "title_zh": "烏軍總司令：已大幅減緩俄軍頓巴斯推進 前線情勢轉趨樂觀",
+      "title_en": "Ukraine army chief says Russian advance in Donbas significantly slowed",
+      "zh": "烏克蘭武裝部隊總司令德拉帕蒂今日受訪表示，儘管烏軍面臨兵力損耗與星盾衛星通訊設定限制等挑戰，但今年已收復約1200平方公里土地，成功大幅減緩俄軍在頓巴斯地區的攻勢。",
+      "en": "Ukraine's top military commander Mykhailo Drapatyi said Ukrainian forces have reclaimed roughly 1,200 square kilometers this year and significantly slowed Russia's advance in Donbas, despite manpower strain and communications hurdles.",
+      "source": "中央社 / 風傳媒"
+    },
+    {
+      "id": "intl-9",
+      "number": 9,
+      "title_zh": "美軍證實荷莫茲海峽附近墜毀F-16戰機 係遭友軍誤擊",
+      "title_en": "U.S. military says F-16 crash near Strait of Hormuz caused by friendly fire",
+      "zh": "美國軍方今日證實，日前在荷莫茲海峽附近海域墜毀的一架美軍F-16戰機，經初步調查確認是遭另一架美軍飛機誤擊所致，詳細事發經過與責任仍在進一步調查中。",
+      "en": "The U.S. military confirmed today that an American F-16 fighter jet that crashed near the Strait of Hormuz was mistakenly shot down by another U.S. aircraft in a friendly fire incident.",
+      "source": "VOA 美國之音"
+    },
+    {
+      "id": "intl-10",
+      "number": 10,
+      "title_zh": "韓國半導體出口強勁 2027年經濟成長率估達3.9%",
+      "title_en": "South Korea 2027 growth projected at 3.9 percent on semiconductor boom",
+      "zh": "受惠於人工智慧浪潮帶動記憶體與半導體出口暢旺，最新經濟預測將韓國2027年經濟成長率上修至百分之3.9，不過科技業榮景能否順利外溢至整體內需市場仍有待觀察。",
+      "en": "Driven by booming AI-related semiconductor exports, South Korea's economic growth forecast for 2027 has been projected at 3.9 percent, though economists note it remains to be seen whether gains will broaden to domestic sectors.",
+      "source": "中央社 CNA"
+    }
+  ],
+  "closing": {
+    "zh": "以上就是2026年12月7日星期一的每日雙語晨間新聞播報。感謝您的收聽，祝您有個順利美好的一天，我們明天早上同一時間再會。",
+    "en": "That wraps up today's Daily Bilingual News Broadcast for Monday, December 7, 2026. Thank you for listening, have a wonderful day ahead, and we will see you again tomorrow morning."
+  }
+}

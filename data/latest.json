@@ -1,200 +1,200 @@
 {
   "version": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "timezone": "Asia/Taipei",
-  "generated_at": "2026-12-06T19:55:00+08:00",
-  "weekday_zh": "星期日",
-  "weekday_en": "Sunday",
+  "generated_at": "2026-12-07T21:27:00+08:00",
+  "weekday_zh": "星期一",
+  "weekday_en": "Monday",
   "opening": {
-    "zh": "各位聽眾朋友早安，今天是2026年12月6日星期日。歡迎收聽每日雙語晨間新聞播報，帶您掌握台灣與國際最新的十大焦點頭條。",
-    "en": "Good morning, and welcome to your Daily Bilingual News Broadcast for Sunday, December 6, 2026. Here are today's top ten Taiwan and international headlines."
+    "zh": "各位聽眾朋友早安，今天是2026年12月7日星期一，歡迎收聽每日雙語晨間新聞播報。今天我們為您整理了過去24小時台灣與國際最重要的十則焦點頭條，帶您快速掌握市場脈動與全球局勢。",
+    "en": "Good morning, everyone. Today is Monday, December 7, 2026. Welcome to the Daily Bilingual News Broadcast. Here are today's top ten Taiwan headlines and top ten international stories to keep you informed on markets and global affairs."
   },
   "taiwan": [
     {
       "id": "tw-1",
       "number": 1,
-      "title_zh": "輝達加強台灣AI伺服器出口審查，仁寶華碩否認暫停出貨",
-      "title_en": "Compal and Asus Deny Halting Nvidia AI Server Shipments Amid Tighter Export Reviews",
-      "zh": "輝達向美國證管會申請延遲提交季報，並加強審查自台灣出口的AI伺服器以確保符合美國出口管制規範。外媒一度點名仁寶與華碩配合暫停出貨，但兩家台廠今天均嚴正否認，強調營運正常；法人評估，此舉對伺服器組裝廠較有遞延壓力，對台積電及ASIC供應鏈影響有限。",
-      "en": "Nvidia has filed to delay its quarterly report and tightened export-control compliance checks on AI servers shipped from Taiwan. Both Compal and Asus denied foreign media reports that they halted deliveries, confirming operations continue normally, while analysts expect assembly firms to feel any short-term delays more than TSMC or ASIC suppliers.",
+      "title_zh": "台股重挫2077點失守39000點 台積電創史上第3大收盤跌點",
+      "title_en": "TAIEX plunges 2,077 points below 39,000 as TSMC logs third-largest drop",
+      "zh": "受美股延長交易新制上路及亞股震盪影響，台股今日開低走低，終場加權指數大跌2077點，失守39000點關卡，創史上收盤第4大跌點。權值股台積電終場大跌120元，創史上第3大收盤跌點，不過在盤中零股交易新制下，散戶仍逢低承接，台積電零股成交金額高居台股之冠。",
+      "en": "Taiwan's benchmark TAIEX tumbled 2,077 points to close below 39,000 today amid regional market volatility and the rollout of extended U.S. trading hours, marking its fourth-largest point drop on record. TSMC fell 120 NT dollars for its third-biggest daily point decline, though retail investors actively bought fractional shares on the dip.",
       "source": "中央社 CNA"
     },
     {
       "id": "tw-2",
       "number": 2,
-      "title_zh": "台積電亞利桑那五廠動土，重申在美總投資維持2650億美元",
-      "title_en": "TSMC Breaks Ground on Fifth Arizona Fab, Clarifies Total U.S. Investment Remains US$265 Billion",
-      "zh": "台積電位於美國亞利桑那州鳳凰城的第五座晶圓廠正式動土，美國總統川普與超微、蘋果、博通等科技領袖皆出席典禮。針對川普在會中提及3650億美元投資規模，台積電澄清在美整體投資計畫仍維持2650億美元不變；學者也分析，在川普任期內美方對台灣先進晶片的依賴仍難以大幅降低。",
-      "en": "TSMC broke ground on its fifth wafer fabrication plant in Phoenix, Arizona, joined by U.S. President Donald Trump and leaders from Apple, AMD, and Broadcom. Following remarks by Trump citing a higher figure, TSMC clarified its planned U.S. investment remains US$265 billion, while scholars noted Washington's reliance on Taiwan's advanced chipmaking will persist during Trump's term.",
-      "source": "Focus Taiwan / 中央社"
+      "title_zh": "台積電獲准赴日投資18.8億美元 與索尼合設影像感測器公司",
+      "title_en": "TSMC approved for 1.88 billion dollar Japan joint venture with Sony",
+      "zh": "台積電獲准赴日本投資18.8億美元，將與索尼合作設立影像感測器製造公司，預計於2029年正式量產。此舉將進一步深化台日半導體供應鏈合作，並強化高階影像感測晶片的全球產能布局。",
+      "en": "TSMC has received approval to invest 1.88 billion U.S. dollars in Japan to establish an image sensor manufacturing joint venture with Sony. Mass production is slated for 2029, further strengthening semiconductor supply chain ties between Taiwan and Japan.",
+      "source": "中央社 CNA"
     },
     {
       "id": "tw-3",
       "number": 3,
-      "title_zh": "AI雲端拉貨強勁，鴻海前11月營收突破10兆元改寫歷史新高",
-      "title_en": "Hon Hai Cumulative 11-Month Revenue Tops Record NT$10 Trillion on Strong AI Cloud Demand",
-      "zh": "鴻海公布11月營收達新台幣1兆2608億元，年增49.33%，改寫歷年同期新高紀錄。累計今年前11個月營收突破10兆2357億元，年增超過四成一；鴻海表示，受惠AI伺服器與雲端網路產品拉貨動能延續，預期第四季整體營運將比上一季與去年同期強勁成長。",
-      "en": "Hon Hai Precision Industry reported November revenue of NT$1.26 trillion, surging 49.3 percent from a year earlier to a record for the month. Cumulative sales for the first eleven months topped NT$10.24 trillion, and the company projects robust fourth-quarter growth driven by sustained AI server and cloud networking demand.",
+      "title_zh": "陸委會確認：禁團令期間仍允許民眾自行規劃赴陸自由行",
+      "title_en": "MAC confirms independent travel to China remains allowed amid group tour ban",
+      "zh": "大陸委員會今日說明，雖然目前仍維持禁止旅行社招攬赴中國大陸旅遊團的規定，但民眾若自行規劃行程或與親友相約前往中國大陸自由行，並不違反相關規範，仍可正常成行。",
+      "en": "Taiwan's Mainland Affairs Council confirmed today that while a ban on travel agency-organized group tours to China remains in effect, independent and self-organized trips by Taiwanese travelers are still permitted.",
       "source": "Focus Taiwan / 中央社"
     },
     {
       "id": "tw-4",
       "number": 4,
-      "title_zh": "台股盤中零股明起8點半接受委託，美股延長交易同步上路",
-      "title_en": "TWSE Moves Odd-Lot Orders Earlier to 8:30 AM Tomorrow as U.S. Extended Trading Launches",
-      "zh": "台灣證券交易所盤中零股交易新制將於12月7日起正式實施，委託時間提前至上午8時30分，並與整股市場同步於9時開盤。證交所統計盤中零股成交比重今年已提升至4.6%，提醒投資人留意股與張的單位差異；此外，美股延長交易時段也將於台北時間明早10時同步上線。",
-      "en": "Starting December 7, the Taiwan Stock Exchange will accept intraday odd-lot orders earlier at 8:30 AM and open trading at 9:00 AM alongside round-lot sessions, as odd-lot turnover grows to 4.6 percent of market volume. Meanwhile, extended U.S. stock trading hours also launch tomorrow morning at 10:00 AM Taipei time.",
-      "source": "中央社 CNA"
+      "title_zh": "台北連三天高溫破攝氏30度 12月罕見暖熱恐延續至第4天",
+      "title_en": "Taipei records three straight days above 30 degrees Celsius in December",
+      "zh": "受偏南風與高壓系統影響，台北市區今日連續第3天出現攝氏30度以上高溫，打破12月常見冬涼印象。氣象單位提醒，暖熱天氣明日仍有機會挑戰第4天紀錄，民眾早晚仍應留意日夜溫差。",
+      "en": "Taipei logged temperatures above 30 degrees Celsius for a third consecutive day today in an unusually warm December spell. Forecasters say the warm conditions could extend into a fourth straight day, while advising residents to watch for cooler evening temperatures.",
+      "source": "Focus Taiwan / 中央氣象署"
     },
     {
       "id": "tw-5",
       "number": 5,
-      "title_zh": "政院不副署在野黨普發2萬元條例，盼總預算過關春節前發1萬元",
-      "title_en": "Premier Declines to Countersign NT$20,000 Payout Bill, Backs NT$10,000 Pre-Lunar New Year Plan",
-      "zh": "行政院長卓榮泰表示，基於憲政權力分立與財政紀律考量，行政院決定不副署國民黨主導通過的普發新台幣2萬元特別條例。政院呼籲立法院儘速完成明年總預算審查，目標讓歲計與稅收支應的普發1萬元方案，能在農曆春節前順利發放給民眾。",
-      "en": "Premier Cho Jung-tai announced he will not countersign an opposition KMT-backed bill authorizing a NT$20,000 cash handout, arguing the legislation violates fiscal discipline and separation of powers. Instead, the Cabinet urged lawmakers to pass next year's general budget so its tax-revenue-funded NT$10,000 payout can reach households before Lunar New Year.",
-      "source": "Taipei Times / 中央社"
+      "title_zh": "駐泰代表藍夏禮出任外交部政務次長",
+      "title_en": "Taiwan's top envoy to Thailand named new deputy foreign minister",
+      "zh": "政府宣布任命現任駐泰國代表藍夏禮出任外交部政務次長。外交部表示，將借重藍夏禮在東南亞與跨區域外交的豐富歷練，持續推動新南向政策並深化台灣與理念相近國家的實質合作。",
+      "en": "Taiwan has appointed its current representative to Thailand, Lan Hsia-li, as the new deputy minister of foreign affairs. The ministry highlighted his extensive diplomatic experience in Southeast Asia as an asset for advancing regional partnerships.",
+      "source": "Focus Taiwan / 中央社"
     },
     {
       "id": "tw-6",
       "number": 6,
-      "title_zh": "賴總統稱增國防預算是責任非挑釁，明年擴大教召仍維持14天",
-      "title_en": "President Lai Defends Defense Budget Boost as MND Plans More Reservist Training for 2027",
-      "zh": "總統賴清德強調，提升國防預算強化自我防衛能力是台灣人民的共同責任，絕非對中國挑釁；美國總統川普日前也表示將就懸而未決的140億美元對台軍售案做出決定。另外，國防部證實明年將擴大後備軍人教召訓量，但現行14天教召天數不會延長。",
-      "en": "President Lai Ching-te stated that raising Taiwan's defense budget is a shared civic responsibility rather than a provocation, after U.S. President Trump said Washington would soon decide on a pending US$14 billion arms sale to Taiwan. Separately, the Defense Ministry confirmed it will expand reservist numbers in 2027 while keeping the 14-day training format.",
+      "title_zh": "機師工會籲政府介入協調長榮航空勞資爭議",
+      "title_en": "Pilots' union urges government action over EVA Air labor dispute",
+      "zh": "針對近期長榮航空勞資雙方在執勤條件與人力調度上的爭議，桃園市機師職業工會今日公開呼籲政府主管機關積極介入協調，盼儘速化解歧見，兼顧機組員勞動權益與飛航安全。",
+      "en": "The Taoyuan Union of Pilots called on government authorities today to step in and mediate an ongoing labor dispute with EVA Air. The union stressed the need to protect crew working conditions while maintaining aviation safety.",
       "source": "Focus Taiwan / 中央社"
     },
     {
       "id": "tw-7",
       "number": 7,
-      "title_zh": "黃國昌談2028藍白合作要說到做到，陸委會示警北京未統先治策略",
-      "title_en": "TPP Awaits KMT Talks on 2028 Ties as MAC Warns of Beijing's Unification Pressure",
-      "zh": "民眾黨主席黃國昌今天表示，關於2028年大選與國民黨的合作方式，兩黨目前尚未接觸，並強調合作最重要的是說到做到。兩岸方面，陸委會提出最新研析指出，北京當局在未來任期對台恐採取未統先治策略，呼籲政府與社會共同防範跨國滲透與干預風險。",
-      "en": "Taiwan People's Party Chairman Huang Kuo-chang said Sunday his party has not yet held talks with the KMT on 2028 election cooperation, stressing that keeping promises is essential. Meanwhile, Taiwan's Mainland Affairs Council warned Beijing is pursuing a governance-before-unification strategy and urged stronger defenses against cross-border interference.",
-      "source": "中央社 / Focus Taiwan"
+      "title_zh": "雲林縣長選票行政驗票啟動 13組法官逐張重驗估需7天",
+      "title_en": "Yunlin magistrate election recount begins with 13 judicial teams",
+      "zh": "雲林地方法院今日起正式展開縣長選舉行政驗票作業，由13組法官各自搭配法院人員與雙方代表共每桌5人逐張核對選票。院方預估整體驗票程序至少需要7天才能完成。",
+      "en": "The Yunlin District Court launched an administrative recount today for the county magistrate election, deploying 13 judicial teams alongside representatives from both sides to inspect ballots one by one. Officials estimate the process will take at least seven days.",
+      "source": "中央社 CNA"
     },
     {
       "id": "tw-8",
       "number": 8,
-      "title_zh": "衛福部預告明年元旦起健保住院單次自付額上限調高至6.3萬元",
-      "title_en": "Health Ministry Proposes Raising NHI Single-Stay Hospital Copayment Cap to NT$63,000",
-      "zh": "衛福部預告最新草案，擬自2027年元旦起調高健保住院自付額上限，同一疾病單次住院上限由5.7萬元增至6.3萬元，全年累計上限則調升至10.5萬元。衛福部估計將影響約9100名患者，但法定免部分負擔的重大傷病與低收入戶等弱勢族群均不受影響。",
-      "en": "The Ministry of Health and Welfare proposed increasing National Health Insurance hospitalization copayment caps starting January 1, raising the single-stay ceiling from NT$57,000 to NT$63,000 and the annual cap to NT$105,000. Officials estimate roughly 9,100 patients will be affected, while catastrophic illness holders and low-income households remain exempt.",
-      "source": "中央社 CNA"
+      "title_zh": "迎戰AI建廠需求 經濟部三大模式助廠商取得園區用地",
+      "title_en": "Economics Ministry unveils three land-supply models for AI factory expansion",
+      "zh": "因應全球人工智慧浪潮帶動台灣產業擴廠需求，經濟部產業園區管理局今日表示，將透過開發新園區、既有園區更新與土地調整，以及中央與地方合作開發等三大模式，全力協助廠商解決設廠土地需求。",
+      "en": "To meet surging factory land demand driven by the global AI boom, the Ministry of Economic Affairs announced three land-supply strategies today, including developing new industrial parks, upgrading existing zones, and partnering with local governments.",
+      "source": "NOWnews / 經濟部"
     },
     {
       "id": "tw-9",
       "number": 9,
-      "title_zh": "交通部規劃桃機至淡水自駕公車試辦，高捷受惠動漫活動運量創次高",
-      "title_en": "MOTC Plans 32km Airport-to-Tamsui Autonomous Bus Trial; Kaohsiung MRT Hits Near-Record Ridership",
-      "zh": "交通部規劃在桃園國際機場與新北淡水之間推動全長32公里的自駕巴士試辦路線，預計明年提出具體建置方案，串聯北部海岸交通走廊。此外，高雄昨天受大型頒獎典禮與駁二動漫祭人潮帶動，高雄捷運單日運量衝上歷史次高紀錄。",
-      "en": "Taiwan's Transportation Ministry is planning a 32-kilometer autonomous bus trial linking Taoyuan International Airport and New Taipei's Tamsui District, with construction details slated for next year. In southern Taiwan, major entertainment and anime events lifted Kaohsiung MRT's Saturday ridership to its second-highest daily volume on record.",
-      "source": "Focus Taiwan / 中央社"
+      "title_zh": "世界中學生運動會 台灣代表團累計奪下9面金牌",
+      "title_en": "Taiwan wins 9 gold medals at World School Sport Games in Rio",
+      "zh": "在巴西里約熱內盧舉行的2026年世界中學生運動會進入最後階段，台灣派出112名選手參賽表現亮眼，截至今日已累計奪得9面金牌，駐聖保羅辦事處長也特別到場為台灣小將加油打氣。",
+      "en": "Taiwan's 112-member delegation has captured nine gold medals so far at the 2026 World School Sport Games in Rio de Janeiro, Brazil. Taiwan's diplomatic envoy in Sao Paulo visited the athletes to cheer on their strong performance.",
+      "source": "中央社 CNA"
     },
     {
       "id": "tw-10",
       "number": 10,
-      "title_zh": "台北今日高溫30.1度、週一仍偏暖，週二起鋒面東北季風轉雨降溫",
-      "title_en": "Taipei Hits 30.1°C Sunday Ahead of Tuesday Cold Front and Northeast Monsoon",
-      "zh": "受溫暖偏南風影響，台北氣象站今天測得30.1度高溫，週一各地依舊晴暖，台北仍有機會再突破30度、西半部可達31至33度。不過氣象署提醒，週二起鋒面接近加上東北季風增強，北部及東半部將轉為局部有雨且明顯降溫，高溫回落至22至27度。",
-      "en": "Warm southerly winds pushed Taipei temperatures to 30.1 degrees Celsius on Sunday, with another 30-plus degree day expected Monday across western Taiwan. However, the Central Weather Administration forecasts a frontal system and stronger northeast monsoon from Tuesday through Saturday, bringing rain and cooler 22 to 27 degree highs to northern and eastern areas.",
-      "source": "中央社 / 氣象署"
+      "title_zh": "台灣職業棋手許皓鋐奪得國手賽八連霸",
+      "title_en": "Hsu Hao-hung wins eighth straight National Champion Go title",
+      "zh": "台灣頂尖職業圍棋棋士許皓鋐今日在國手賽決賽展現穩定實力，成功衛冕並締造國手賽八連霸紀錄，持續寫下台灣職業圍棋界的亮眼里程碑。",
+      "en": "Taiwanese Go star Hsu Hao-hung secured his eighth consecutive National Champion title today, extending his dominant run in Taiwan's professional Go circuit.",
+      "source": "Focus Taiwan / 中央社"
     }
   ],
   "international": [
     {
       "id": "intl-1",
       "number": 1,
-      "title_zh": "美10月PCE通膨升至3.8%創3年新高，市場預期聯準會下週重啟升息",
-      "title_en": "U.S. Inflation Hits 3-Year High of 3.8%, Fueling Expectations of Fed Rate Hike Next Week",
-      "zh": "美國聯準會偏好的10月通膨指標年增率攀升至3.8%，創下三年來新高，主因受中東戰事推升能源價格、關稅政策及AI資本支出帶動。儘管11月非農就業人數意外小幅下滑，市場普遍預期聯準會主席華許與決策官員在下週例會仍將重啟升息以壓抑通膨。",
-      "en": "The Federal Reserve's preferred inflation gauge rose to a three-year high of 3.8 percent in October, driven by Middle East energy costs, tariffs, and AI investment spending. Even after a surprise dip in November payrolls, markets widely expect Chair Kevin Warsh and Fed policymakers to resume rate hikes at next week's meeting.",
-      "source": "AFP / 中央社"
+      "title_zh": "美司法部長力挺黃仁勳 稱無證據顯示輝達涉犯罪",
+      "title_en": "U.S. Attorney General says no evidence of wrongdoing by Jensen Huang or Nvidia",
+      "zh": "針對美國國會近期關注輝達晶片流向與國安調查，美國司法部長今日公開表示，目前沒有證據顯示輝達執行長黃仁勳或輝達公司涉及任何犯罪行為，消息帶動輝達相關合約價格反彈。",
+      "en": "The U.S. Attorney General stated today that there is no evidence of criminal wrongdoing by Nvidia CEO Jensen Huang or the chipmaker amid congressional scrutiny over chip smuggling allegations, helping lift Nvidia shares in early trading.",
+      "source": "中央社 / 經濟日報"
     },
     {
       "id": "intl-2",
       "number": 2,
-      "title_zh": "Anthropic與OpenAI加速資安轉型，未公開AI模型揭露網路加密弱點",
-      "title_en": "OpenAI and Anthropic Accelerate Encryption Upgrades to H1 2027 After AI Tests Find Flaws",
-      "zh": "人工智慧巨頭Anthropic與OpenAI發表聯合聲明，指出雙方未公開模型在測試中發現既有網路加密數學問題的長期弱點。兩家公司強調現階段對大眾尚無立即威脅，但決定將自家系統升級至抗量子加密防護的時程從數年後大幅提前至2027年上半年。",
-      "en": "AI leaders OpenAI and Anthropic announced they are accelerating internal security migrations to the first half of 2027 after unreleased models uncovered long-standing mathematical weaknesses in online encryption. While stressing there is no immediate public danger, both labs urged faster industry-wide adoption of post-quantum cryptography.",
-      "source": "AP / Reuters / Al Jazeera"
+      "title_zh": "最新民調顯示七成美國民眾支持「武力護台」",
+      "title_en": "Poll shows 70 percent of Americans back defending Taiwan militarily",
+      "zh": "美國最新民意調查顯示，高達七成美國受訪民眾支持在台海爆發衝突時動用軍事力量防衛台灣。分析指出，這反映出美國社會對印太地區安全與台灣戰略地位的高度關注。",
+      "en": "A new survey indicates that roughly 70 percent of Americans support using military force to defend Taiwan in the event of a cross-strait conflict, underscoring strong public focus on Indo-Pacific stability.",
+      "source": "中央社 CNA"
     },
     {
       "id": "intl-3",
       "number": 3,
-      "title_zh": "輝達延遲提交10-Q季報股價重挫8%，供應鏈營收集中風險引熱議",
-      "title_en": "Nvidia Delays Q3 10-Q Filing Amid Governance Probe, Highlighting Chip Supply Concentration",
-      "zh": "輝達向美國證管會申請延遲提交第三季10-Q財報，並承認內部財務控管出現重大缺失及正就高層關係與出口合規進行內部調查，導致週五股價重挫約8%。金融時報分析指出，輝達貢獻台積電與SK海力士近五分之一營收，突顯AI晶片供應鏈過度集中單一客戶的風險。",
-      "en": "Nvidia missed its quarterly 10-Q filing deadline after disclosing material weaknesses in internal controls alongside probes into executive conduct and export compliance, wiping roughly 8 percent off its share price Friday. The Financial Times noted Nvidia accounts for nearly one-fifth of revenue at TSMC and SK Hynix, underscoring customer concentration risks.",
-      "source": "CNBC / Financial Times"
+      "title_zh": "日相高市早苗擬降食品消費稅 首提「外匯特會」賸餘金當財源",
+      "title_en": "Japan PM Takaichi eyes forex reserve surplus to fund food tax cut",
+      "zh": "日本首相高市早苗今日在參議院表示，為支應每年約5兆日圓的食品消費稅減稅計畫且不發行赤字國債，提議限期2至3年將「外匯資金特別會計」的賸餘金全額撥入一般會計作為財源。",
+      "en": "Japanese Prime Minister Sanae Takaichi proposed tapping surpluses from Japan's foreign exchange special account for two to three years to fund a 5 trillion yen food consumption tax cut without issuing deficit-covering bonds.",
+      "source": "經濟日報 / NHK"
     },
     {
       "id": "intl-4",
       "number": 4,
-      "title_zh": "澳洲青少年社媒禁令滿一週年，Meta已移除逾153萬個違規帳號",
-      "title_en": "Meta Removes Over 1.5 Million Youth Accounts One Year After Australia's Social Media Ban",
-      "zh": "澳洲禁止16歲以下青少年使用社群媒體的指標性法案實施滿一週年，Meta今天發布報告指出，過去一年已在臉書與Instagram累計移除超過153萬6000個澳洲青少年帳號。面對監管機構質疑執法漏洞，Meta表示已擴大運用主動式AI偵測與簡化家長通報機制。",
-      "en": "Marking one year since Australia enacted the world's first under-16 social media ban, Meta reported Sunday it has disabled more than 1.53 million Facebook and Instagram accounts held by underage Australians. Facing scrutiny over enforcement gaps, Meta said it is expanding proactive AI age-detection tools and simplifying parent reporting.",
-      "source": "Reuters / 中央社"
+      "title_zh": "美中回溫但日中煞車失靈 分析憂東亞風險升溫",
+      "title_en": "Analysts warn Japan-China friction poses East Asia flashpoint risk",
+      "zh": "國際關係學者今日分析指出，雖然美中近期高層互動氣氛有所回溫，但日本與中國之間卻缺乏有效的危機管控與溝通煞車機制，令人擔憂日中摩擦可能成為東亞區域安全的潛在引爆點。",
+      "en": "Foreign policy analysts warned today that while U.S.-China tensions have shown signs of easing, the lack of guardrails between Tokyo and Beijing risks turning Japan-China friction into a flashpoint in East Asia.",
+      "source": "中央社 CNA"
     },
     {
       "id": "intl-5",
       "number": 5,
-      "title_zh": "失蹤逾12年現曙光，家屬證實馬航MH370印度洋海底搜尋週日重啟",
-      "title_en": "Deep-Sea Search for Missing Flight MH370 Resumes in Southern Indian Ocean After 12 Years",
-      "zh": "馬來西亞航空MH370班機載著239人失蹤超過12年後，罹難者家屬團體證實，海洋探勘公司Ocean Infinity於本週日在南印度洋重啟海底殘骸搜尋行動。該項行動採找不到不收費協議並延長至2027年6月，若成功尋獲殘骸將支付7000萬美元酬金，令家屬期盼解開航空史上最大謎團。",
-      "en": "More than 12 years after Malaysia Airlines Flight MH370 vanished with 239 people aboard, victims' families confirmed seabed exploration firm Ocean Infinity resumed searching the southern Indian Ocean on Sunday. Operating under an extended US$70 million no-find, no-fee contract through June 2027, the effort brings renewed hope for answers.",
-      "source": "AFP / DW / 中央社"
+      "title_zh": "通膨壓力擴大 日本央行料將迎來今年第三度升息",
+      "title_en": "Bank of Japan poised for third rate hike this year amid inflation concerns",
+      "zh": "反映日本國內物價漲幅持續擴大與日圓走勢壓力，市場與日媒今日指出日本銀行預料將再度升息一碼，這將是日本央行今年第三次調升利率，以穩固物價與金融秩序。",
+      "en": "The Bank of Japan is widely expected to raise interest rates by another quarter point, marking its third hike this year as policymakers move to contain persistent inflation pressures.",
+      "source": "經濟日報"
     },
     {
       "id": "intl-6",
       "number": 6,
-      "title_zh": "以軍夜襲加薩宣布擊斃哈瑪斯武裝首腦，荷姆茲海峽局勢持續緊繃",
-      "title_en": "Israel Says Hamas Military Chief Killed in Gaza Strike as Strait of Hormuz Tensions Persist",
-      "zh": "以色列軍方今天宣布，夜間對加薩發動的軍事行動已擊斃哈瑪斯武裝部門首腦斯貝，總理尼坦雅胡重申將持續追擊剩餘領導層，同時聯合國對加薩冬季暴雨淹沒難民帳篷區發出警告。另一方面，荷姆茲海峽接連傳出油輪爆炸與美軍F-16戰機墜海獲救事件，區域航運安全持續受矚目。",
-      "en": "Israel's military announced Sunday it killed Hamas armed wing leader Nafez Sbeih in an overnight Gaza strike, as winter storms again flooded displaced families' tent camps. Separately, Middle East maritime tensions stayed elevated near the Strait of Hormuz following tanker blasts and the rescue of a downed U.S. F-16 pilot.",
-      "source": "Reuters / 中央社"
+      "title_zh": "美越關稅談判關鍵時刻 河內拍板使館區建86層「川普大樓」",
+      "title_en": "Hanoi approves 86-story Trump Tower amid key U.S.-Vietnam tariff talks",
+      "zh": "在美國與越南進行雙邊關稅談判的關鍵時刻，越南河內市政府今日宣布批准於外交使館區興建樓高86層、約360公尺的「川普大樓」建案，引發國際外交與商界高度關注。",
+      "en": "At a pivotal moment in U.S.-Vietnam tariff negotiations, Hanoi authorities approved plans today to build an 86-story, 360-meter Trump Tower in the city's diplomatic quarter.",
+      "source": "中央社 CNA"
     },
     {
       "id": "intl-7",
       "number": 7,
-      "title_zh": "烏克蘭無人機夜襲俄特維爾州工廠，英情報指俄軍陣亡人數已破60萬",
-      "title_en": "Ukrainian Drone Hits Factory in Russia's Tver Oblast; UK Intel Estimates Over 600,000 Russian Dead",
-      "zh": "俄羅斯特維爾州州長表示，當地一座工業設施昨晚遭烏克蘭無人機襲擊引發火警，火勢隨後撲滅且未造成人員傷亡。同日英國情報機構首長指出，俄烏戰爭爆發至今俄軍陣亡人數估計已突破60萬大關，並警告AI技術正被大量用於助長歐洲假訊息攻勢。",
-      "en": "The governor of Russia's Tver Oblast reported Sunday that a nocturnal Ukrainian drone strike sparked a fire at an industrial facility in Redkino before firefighters extinguished the blaze with no casualties. Separately, UK intelligence officials estimated Russian fatalities in Ukraine now exceed 600,000 while warning of growing AI-fueled disinformation.",
-      "source": "Reuters / AP / 中央社"
+      "title_zh": "澤倫斯基訪英警告：俄國擬以混合式攻擊鎖定英國金融體系",
+      "title_en": "Zelenskyy warns in UK of Russian hybrid attacks targeting British finance",
+      "zh": "烏克蘭總統澤倫斯基在英國訪問期間提出警告，指俄羅斯對英國抱持強烈敵意，近期除散播偽造的英法領袖通話紀錄外，未來更可能發動混合式網路攻擊企圖破壞英國金融體系。",
+      "en": "During a visit to Britain, Ukrainian President Volodymyr Zelenskyy warned that Moscow harbors deep hostility toward London and could launch hybrid cyberattacks aimed at destabilizing the UK financial system.",
+      "source": "經濟日報 / BBC"
     },
     {
       "id": "intl-8",
       "number": 8,
-      "title_zh": "雪梨邦代海灘恐攻事件週年，數千民眾在重重警力戒備下齊聚追悼",
-      "title_en": "Thousands Gather at Sydney's Bondi Beach to Mark First Anniversary of Deadly Shooting",
-      "zh": "澳洲雪梨邦代海灘近一年前發生造成15人罹難的嚴重槍擊案，今天依猶太曆舉行一週年悼念活動，現場吸引數千名民眾齊聚追思，當局並出動約1700名警力嚴密維安。澳洲總理艾班尼斯致詞時向受創社群致敬，肯定他們在悲痛中向全國展現出無比堅韌的精神。",
-      "en": "Thousands of mourners gathered at Sydney's Bondi Beach under protection from 1,700 police officers to mark the first anniversary on the Jewish calendar of the Hanukkah mass shooting that killed 15 people. Prime Minister Anthony Albanese addressed the crowd, praising the community's extraordinary strength after unimaginable loss.",
-      "source": "Reuters / 中央社"
+      "title_zh": "烏軍總司令：已大幅減緩俄軍頓巴斯推進 前線情勢轉趨樂觀",
+      "title_en": "Ukraine army chief says Russian advance in Donbas significantly slowed",
+      "zh": "烏克蘭武裝部隊總司令德拉帕蒂今日受訪表示，儘管烏軍面臨兵力損耗與星盾衛星通訊設定限制等挑戰，但今年已收復約1200平方公里土地，成功大幅減緩俄軍在頓巴斯地區的攻勢。",
+      "en": "Ukraine's top military commander Mykhailo Drapatyi said Ukrainian forces have reclaimed roughly 1,200 square kilometers this year and significantly slowed Russia's advance in Donbas, despite manpower strain and communications hurdles.",
+      "source": "中央社 / 風傳媒"
     },
     {
       "id": "intl-9",
       "number": 9,
-      "title_zh": "巴基斯坦礦場遇襲8名人員與7名槍手喪命；福建隧道貨車起火釀26死",
-      "title_en": "15 Dead in Pakistan Mine Attack; Fujian Expressway Tunnel Truck Fire Claims 26 Lives",
-      "zh": "巴基斯坦俾路支省里科迪克礦區營地5日遭武裝分子襲擊並挾持人質，造成包括三名外籍人士在內共8名工作人員及1名士兵喪命，7名襲擊者在交火中全數被擊斃。亞洲另一端，中國福建省瀋海高速一處隧道發生貨車起火意外造成26人死亡、10人住院，當局已展開全省安全大清查。",
-      "en": "Separatist gunmen attacked the Reko Diq mining camp in Pakistan's Balochistan province on December 5, killing eight workers including three foreigners before a firefight left seven militants and one soldier dead. Elsewhere in Asia, a semi-trailer truck fire inside an expressway tunnel in China's Fujian province killed 26 people, prompting provincial safety inspections.",
-      "source": "BBC / AFP / 中央社"
+      "title_zh": "美軍證實荷莫茲海峽附近墜毀F-16戰機 係遭友軍誤擊",
+      "title_en": "U.S. military says F-16 crash near Strait of Hormuz caused by friendly fire",
+      "zh": "美國軍方今日證實，日前在荷莫茲海峽附近海域墜毀的一架美軍F-16戰機，經初步調查確認是遭另一架美軍飛機誤擊所致，詳細事發經過與責任仍在進一步調查中。",
+      "en": "The U.S. military confirmed today that an American F-16 fighter jet that crashed near the Strait of Hormuz was mistakenly shot down by another U.S. aircraft in a friendly fire incident.",
+      "source": "VOA 美國之音"
     },
     {
       "id": "intl-10",
       "number": 10,
-      "title_zh": "首爾高院改判尹錫悅23年徒刑，李在明夫婦正式入住青瓦台恢復運作",
-      "title_en": "Seoul High Court Reduces Ex-President Yoon's Sentence to 23 Years as Lee Moves Into Blue House",
-      "zh": "南韓首爾高等法院針對前總統尹錫悅在2024年下令無人機滲透北韓以製造緊急戒嚴藉口一案做出二審宣判，將刑期由30年減輕至23年；此前南韓大法院也維持前第一夫人金建希收賄案5年徒刑定讞。同時，現任總統李在明夫婦已正式入住青瓦台官邸，使青瓦台在睽違1672天後恢復完整運作。",
-      "en": "Seoul's High Court reduced former South Korean President Yoon Suk Yeol's prison sentence from 30 to 23 years over the 2024 North Korea drone incursion plot tied to his martial law declaration, days after the Supreme Court upheld a five-year term for his wife Kim Keon Hee. Meanwhile, President Lee Jae-myung moved into the Blue House, restoring full presidential operations after 1,672 days.",
-      "source": "AFP / 中央社"
+      "title_zh": "韓國半導體出口強勁 2027年經濟成長率估達3.9%",
+      "title_en": "South Korea 2027 growth projected at 3.9 percent on semiconductor boom",
+      "zh": "受惠於人工智慧浪潮帶動記憶體與半導體出口暢旺，最新經濟預測將韓國2027年經濟成長率上修至百分之3.9，不過科技業榮景能否順利外溢至整體內需市場仍有待觀察。",
+      "en": "Driven by booming AI-related semiconductor exports, South Korea's economic growth forecast for 2027 has been projected at 3.9 percent, though economists note it remains to be seen whether gains will broaden to domestic sectors.",
+      "source": "中央社 CNA"
     }
   ],
   "closing": {
-    "zh": "以上是今天為您整理的台灣與國際二十大重點新聞。感謝您的收聽，祝您今天有個愉快且收穫滿滿的星期日，我們明天早上同一時間再會。",
-    "en": "That concludes today's Taiwan and international headlines. Thank you for listening, have a wonderful Sunday ahead, and we'll see you again tomorrow morning."
+    "zh": "以上就是2026年12月7日星期一的每日雙語晨間新聞播報。感謝您的收聽，祝您有個順利美好的一天，我們明天早上同一時間再會。",
+    "en": "That wraps up today's Daily Bilingual News Broadcast for Monday, December 7, 2026. Thank you for listening, have a wonderful day ahead, and we will see you again tomorrow morning."
   }
 }

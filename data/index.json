@@ -1,7 +1,17 @@
 {
-  "latest": "2026-12-06",
-  "updated_at": "2026-12-06T11:56:02Z",
+  "latest": "2026-12-07",
+  "updated_at": "2026-12-07T13:26:34Z",
   "dates": [
+    {
+      "date": "2026-12-07",
+      "weekday_zh": "星期一",
+      "weekday_en": "Monday",
+      "taiwan_count": 10,
+      "international_count": 10,
+      "lead_zh": "台股重挫2077點失守39000點 台積電創史上第3大收盤跌點",
+      "lead_en": "TAIEX plunges 2,077 points below 39,000 as TSMC logs third-largest drop",
+      "generated_at": "2026-12-07T21:27:00+08:00"
+    },
     {
       "date": "2026-12-06",
       "weekday_zh": "星期日",
