@@ -1,0 +1,59 @@
+name: Build Bilingual News MP3
+
+on:
+  push:
+    branches:
+      - gh-pages
+    paths:
+      - "data/*.json"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Optional YYYY-MM-DD (defaults to data/latest.json)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  build-audio:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout gh-pages
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg and edge-tts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install --no-cache-dir edge-tts
+
+      - name: Synthesize MP3 and chapters JSON
+        run: |
+          if [ -n "${{ github.event.inputs.date }}" ]; then
+            python3 scripts/build_audio.py --date "${{ github.event.inputs.date }}"
+          else
+            python3 scripts/build_audio.py
+          fi
+
+      - name: Commit and push audio to gh-pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add audio/
+          if git diff --cached --quiet; then
+            echo "No audio changes to commit."
+            exit 0
+          fi
+          git commit -m "Build daily news MP3 audio [skip ci]"
+          git pull --rebase origin gh-pages
+          git push origin gh-pages
