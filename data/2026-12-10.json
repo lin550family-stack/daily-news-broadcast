@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "date": "2026-12-10",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-12-10T09:36:00+08:00",
+  "weekday_zh": "星期四",
+  "weekday_en": "Thursday",
+  "opening": {
+    "zh": "各位聽眾朋友早安，今天是2026年12月10日星期四，歡迎收聽每日雙語晨間新聞播報。今天我們為您整理了過去24小時台灣與國際最重要的十則焦點頭條，帶您快速掌握市場脈動與全球局勢。",
+    "en": "Good morning, everyone. Today is Thursday, December 10, 2026. Welcome to the Daily Bilingual News Broadcast. Here are today's top ten Taiwan headlines and top ten international stories to keep you informed on markets and global affairs."
+  },
+  "taiwan": [
+    {
+      "id": "tw-1",
+      "number": 1,
+      "title_zh": "台灣11月出口連37紅寫史上最長紀錄 前11月破8510億美元創新高",
+      "title_en": "Taiwan logs record 37th straight month of export growth as 11-month total tops 851 billion dollars",
+      "zh": "財政部公布最新貿易統計，受惠於人工智慧、高效能運算與雲端服務商機持續拓展，台灣今年前11個月出口總額達8510.2億美元、進口總額6465.5億美元，雙雙創下歷史新高。截至11月出口年增率已連續37個月正成長，寫下史上最長紀錄，財政部預估今年全年出口可望衝破9000億美元大關。",
+      "en": "Taiwan's Ministry of Finance reported that exports reached a record 851.02 billion U.S. dollars in the first eleven months of 2026, fueled by sustained demand for artificial intelligence, high-performance computing, and cloud infrastructure. November marked a record 37th consecutive month of annual export growth, putting full-year exports on track to surpass 900 billion dollars.",
+      "source": "中央社 CNA / 財政部"
+    },
+    {
+      "id": "tw-2",
+      "number": 2,
+      "title_zh": "台股早盤強彈逾700點 台積電除息7元上演秒填息",
+      "title_en": "TAIEX surges over 700 points in morning trade as TSMC instantly fills its 7 NT dollar dividend gap",
+      "zh": "儘管美國聯準會宣布升息一碼，但費城半導體指數勁揚3.29%，加上輝達壓線提交季報帶動股價收紅，台指期夜盤強彈逾千點。台北股市今早開盤大漲475點後買盤持續湧入，盤中漲幅擴大至逾700點，今日除息每股7元的台積電更在開盤後迅速完成秒填息。",
+      "en": "Taiwan stocks rallied sharply this morning, jumping more than 700 points after the Philadelphia Semiconductor Index surged 3.29 percent overnight and Nvidia filed its delayed quarterly report. TSMC, which went ex-dividend today with a 7 NT dollar quarterly payout, immediately filled its dividend gap right after the opening bell.",
+      "source": "中央社 CNA / 自由財經"
+    },
+    {
+      "id": "tw-3",
+      "number": 3,
+      "title_zh": "張忠謀專訪：台積電營運核心留在台灣 美國廠單位成本約為台灣兩倍",
+      "title_en": "Morris Chang says TSMC's core operations will stay in Taiwan, notes US fab costs are double",
+      "zh": "台積電創辦人張忠謀接受哈佛商業評論專訪時表示，台積電正將部分產能擴展至美國、日本與德國，目前亞利桑那廠的單位生產成本約為台灣的兩倍，但台積電的營運核心當然仍會留在台灣。面對外界將台積電視為護國神山的說法，張忠謀則坦言不認為台積電能單獨擋住中國進犯，並強調人工智慧不是泡沫，而是必須妥善掌控的技術。",
+      "en": "In an interview with Harvard Business Review, TSMC founder Morris Chang said the chipmaker's core operations will remain in Taiwan even as it expands manufacturing in the United States, Japan, and Germany, noting that unit costs in Arizona are roughly double those in Taiwan. Chang also said he does not believe TSMC alone can deter a Chinese invasion, while stressing that artificial intelligence is not a bubble.",
+      "source": "中央社 CNA / 哈佛商業評論"
+    },
+    {
+      "id": "tw-4",
+      "number": 4,
+      "title_zh": "台灣高鐵拍板斥資249億元再購12組新車 估2031年初全數上線",
+      "title_en": "Taiwan High Speed Rail approves 24.9 billion NT dollar purchase of 12 more N700ST trains",
+      "zh": "因應旅運量持續攀升、今年日均運量達23.3萬人次，台灣高鐵董事會拍板投入約249億元，再採購12組新世代N700ST列車，預計2031年初全數投入營運。此外，高鐵也評估啟動現有34組700T列車的汰舊換新計畫，初步將以日本東海道新幹線正在研發的S0系車型作為參考方向。",
+      "en": "With average daily ridership reaching 233,000 passengers this year, Taiwan High Speed Rail has approved a 24.9 billion NT dollar deal to buy 12 additional next-generation N700ST trainsets, with all units slated to enter service by early 2031. The operator is also evaluating Japan's upcoming S0 series as a candidate to eventually replace its 34 older 700T trains.",
+      "source": "中央社 CNA / 台灣高鐵"
+    },
+    {
+      "id": "tw-5",
+      "number": 5,
+      "title_zh": "台北上海雙城論壇16日登場 上海台辦正副主任未獲准入境 陸委會稱無卡關",
+      "title_en": "Taiwan approves Shanghai vice mayor for Twin-City Forum, rejects accusations of blocking officials",
+      "zh": "台北上海雙城論壇將於12月16日登場，內政部聯審會審查後同意上海市副市長盧山率團來台，但未核准上海市台辦正副主任入境。針對中國國台辦批評台灣單向卡關，大陸委員會回應指出，政府是綜合評估兩岸局勢與交流必要所作的專業判斷，並不存在刻意阻撓的問題。",
+      "en": "Taiwan's Mainland Affairs Council rejected Beijing's accusations that it is obstructing the Taipei-Shanghai Twin-City Forum scheduled for December 16. While authorities approved Shanghai Vice Mayor Lu Shan to lead the visiting delegation, entry was denied to the director and deputy director of Shanghai's Taiwan Affairs Office based on an overall assessment of cross-strait relations.",
+      "source": "Focus Taiwan / 中央社 CNA"
+    },
+    {
+      "id": "tw-6",
+      "number": 6,
+      "title_zh": "國際報告：亞洲逾九成五人口公民自由受限 僅台灣與日本獲評開放",
+      "title_en": "CIVICUS report ranks Taiwan and Japan as only Asian nations with open civic space",
+      "zh": "國際人權組織世界公民參與聯盟發布最新年度報告指出，亞洲超過百分之95的人口生活在公民自由受到壓抑或封閉的環境中，全亞洲只有台灣與日本的公民活動空間被評為最高等級的開放。報告同時點出，部分亞洲國家近年持續以不當手段限縮言論與集會自由，導致區域整體評等下滑。",
+      "en": "An annual report by global civil society alliance CIVICUS found that more than 95 percent of people in Asia live in countries with restricted or closed civic space. Taiwan and Japan were the only two places in Asia rated open, underscoring Taiwan's strong standing in democratic freedoms across the region.",
+      "source": "中央社 CNA / CIVICUS"
+    },
+    {
+      "id": "tw-7",
+      "number": 7,
+      "title_zh": "賴總統宣布健康台灣深耕計畫投入5年489億元 明年邁入第二階段",
+      "title_en": "President Lai says 48.9 billion NT dollar Healthy Taiwan initiative enters second phase next year",
+      "zh": "總統賴清德表示，健康台灣深耕計畫突破既有健保總額框架，政府額外投入5年新台幣489億元經費，協助醫療體系全面升級。目前第一階段已有255個種子計畫在全台各地陸續展開，並導入人工智慧與智慧醫療應用，明年將正式邁入第二階段擴大推動。",
+      "en": "President Lai Ching-te announced that the five-year, 48.9 billion NT dollar Healthy Taiwan initiative will enter its second phase next year. Funded outside the existing National Health Insurance budget cap, the program has already launched 255 pilot projects nationwide, including hospitals integrating artificial intelligence into clinical care.",
+      "source": "中央社 CNA / 央廣"
+    },
+    {
+      "id": "tw-8",
+      "number": 8,
+      "title_zh": "2027年教召開放查詢 改為一年一次維持14天實戰化訓練",
+      "title_en": "2027 military reserve training lookup opens with annual 14-day combat readiness sessions",
+      "zh": "國防部後備指揮部已開放查詢2027年度後備軍人教育召集資訊，明年起教召頻率調整為一年一次、訓期維持14天，梯次與召訓人數同步增加以強化實戰化訓練。民眾可透過後備軍人網路服務台查詢，若在開放查詢前已排定出國行程，可檢附機票與相關證明文件申請免召。",
+      "en": "Taiwan's Defense Ministry has opened online lookup for 2027 military reserve training schedules, shifting to an annual 14-day combat-focused refresher program with expanded capacity. Reservists who booked overseas travel before the lookup opened may apply for an exemption by submitting flight itineraries and supporting documentation.",
+      "source": "中央社 CNA / 國防部"
+    },
+    {
+      "id": "tw-9",
+      "number": 9,
+      "title_zh": "Google台灣2026年度搜尋榜出爐 世界盃奪冠 Gemini衝上第二名",
+      "title_en": "FIFA World Cup and Gemini top Google's 2026 Year in Search rankings for Taiwan",
+      "zh": "Google公布2026年台灣年度搜尋排行榜，快速竄升關鍵字總榜由2026國際足總世界盃奪下第一名，人工智慧工具Gemini則從去年第五名大幅躍升至第二名，展現台灣民眾對生成式AI的高度關注。第三至五名依序為2026冬季奧運、強烈颱風薔琵以及世界棒球經典賽。",
+      "en": "Google has released its 2026 Year in Search list for Taiwan, with the 2026 FIFA World Cup taking the top spot for trending searches. Google's AI assistant Gemini climbed to second place, followed by the 2026 Winter Olympics, Typhoon Champi, and the World Baseball Classic.",
+      "source": "中央社 CNA / Google"
+    },
+    {
+      "id": "tw-10",
+      "number": 10,
+      "title_zh": "東北季風接力南下 北部與東半部防大雨 15日清晨低溫下探16度",
+      "title_en": "Northeast monsoons bring heavy rain to northern and eastern Taiwan, temperatures to dip to 16 degrees",
+      "zh": "中央氣象署表示，今天起至12日受東北季風與水氣增多影響，基隆北海岸、北部及東半部地區將出現明顯降雨，部分地區須嚴防局部大雨，北台灣全天氣溫約攝氏19至21度，感受濕涼。氣象署提醒，未來一週共有三波東北季風接力南下，其中14日至15日冷空氣較強，15日清晨北部與宜蘭低溫預估下探16度。",
+      "en": "The Central Weather Administration warns that incoming northeast monsoons will bring steady rain and potential heavy downpours to northern and eastern Taiwan through Saturday, keeping northern daytime highs around 19 to 21 degrees Celsius. A stronger wave of cool air next week is expected to push early morning lows in northern Taiwan and Yilan down to 16 degrees on December 15.",
+      "source": "中央社 CNA / 中央氣象署"
+    }
+  ],
+  "international": [
+    {
+      "id": "intl-1",
+      "number": 1,
+      "title_zh": "聯準會無視川普降息施壓 12比0全票升息1碼並暗示明年至少再升兩次",
+      "title_en": "Federal Reserve unanimously hikes rates by a quarter point despite Trump pressure",
+      "zh": "美國聯邦準備理事會不顧總統川普公開施壓要求降息，以12比0全票通過升息1碼，將聯邦資金利率目標區間調升至4%至4.25%，這也是今年三個月內第二度升息。聯準會主席華許表示美國通膨仍然過高但經濟具韌性，決策官員並暗示2027年至少還可能升息兩次，引發川普發文痛批。",
+      "en": "Defying public pressure from President Donald Trump to cut rates, the U.S. Federal Reserve voted 12 to 0 to raise its benchmark interest rate by a quarter percentage point to a range of 4 to 4.25 percent, its second hike in three months. Fed Chair Kevin Warsh said inflation remains too high alongside a resilient economy, as policymakers signaled at least two more hikes in 2027.",
+      "source": "Reuters / AP / 中央社"
+    },
+    {
+      "id": "intl-2",
+      "number": 2,
+      "title_zh": "輝達壓線補交延宕季報 黃仁勳年薪砍至1美元並放棄1.89億美元股權",
+      "title_en": "Nvidia files delayed quarterly report as CEO Jensen Huang takes 1 dollar salary",
+      "zh": "深陷出口管制與公司治理風波的晶片巨頭輝達，在最後期限前向美國證管會補交延宕的10-Q季報，帶動股價尾盤翻紅收漲2.28%。最新申報文件同時揭露，復職的執行長黃仁勳年薪將降至1美元且停發獎金與股權至2028財年，並放棄約1.89億美元未歸屬股權獎勵；輝達也坦言正內部調查一筆運往台灣客戶的出貨是否涉及違規。",
+      "en": "Nvidia met its deadline to submit its delayed quarterly 10-Q filing to the U.S. Securities and Exchange Commission, lifting its shares more than two percent by the close. Filings also revealed that reinstated CEO Jensen Huang's base salary has been cut to one dollar a year through fiscal 2028 while forfeiting about 189 million dollars in unvested equity, as the company reviews whether certain shipments to a customer in Taiwan violated export rules.",
+      "source": "AP / Reuters / 中央社"
+    },
+    {
+      "id": "intl-3",
+      "number": 3,
+      "title_zh": "美國聯邦眾議院一致通過法案 禁止中國製汽車輸美至少至2042年",
+      "title_en": "US House unanimously passes bill banning Chinese vehicles from US market through 2042",
+      "zh": "美國聯邦眾議院以口頭表決一致通過跨黨派的聯網汽車安全法案，以國家安全與保護美國汽車產業為由，禁止中國製造或相關聯網車輛進入美國市場，禁令將至少持續至2042年。相關條文也被納入年度國防授權法案文本，同時規劃加強國會對先進AI晶片出口中國的監督，後續將送交參議院審議。",
+      "en": "The U.S. House of Representatives unanimously passed bipartisan legislation by voice vote to ban Chinese-made vehicles from entering the American market until at least 2042, citing national security and domestic auto industry protection. The House also advanced defense bill language strengthening oversight on advanced AI chip exports to China, with the measures now heading to the Senate.",
+      "source": "Reuters / AP / 中央社"
+    },
+    {
+      "id": "intl-4",
+      "number": 4,
+      "title_zh": "美國聯邦政府停擺進入倒數 國會兩黨為軍費與伊朗動武限制激烈角力",
+      "title_en": "US Congress races to avert Christmas government shutdown over defense spending and Iran curbs",
+      "zh": "美國聯邦政府經費將於12日到期，國會兩黨正加緊協商臨時撥款協議，力求避免政府在耶誕假期前停擺。目前共和黨內部對支出規模仍有分歧，民主黨則要求將限制對伊朗動武的條款納入協議；總統川普警告，若政府關門，美方可能被迫削減駐歐亞美軍部署與對外援助。",
+      "en": "U.S. lawmakers are racing against a Saturday funding deadline to prevent a federal government shutdown ahead of the Christmas holidays. Negotiations remain deadlocked over Republican spending disputes and Democratic demands to include restrictions on military action against Iran, while President Trump warned a shutdown could disrupt U.S. troop deployments overseas.",
+      "source": "AP / 中央社"
+    },
+    {
+      "id": "intl-5",
+      "number": 5,
+      "title_zh": "葉門青年運動飛彈襲擊沙烏地首都王國塔 造成至少13人受傷",
+      "title_en": "Yemen's Houthi rebels strike Riyadh's landmark Kingdom Centre Tower, injuring at least 13",
+      "zh": "葉門獲伊朗支持的叛軍組織青年運動宣稱，向沙烏地阿拉伯首都利雅德地標建築王國塔以及吉達港等目標發動攻擊。這起針對利雅德市中心摩天大樓的襲擊造成建築受損並釀成至少13人受傷，使中東緊張局勢再度急劇升溫，引發國際社會高度關切。",
+      "en": "Yemen's Iran-backed Houthi movement claimed responsibility for missile and drone strikes targeting Saudi Arabia, including Riyadh's iconic Kingdom Centre Tower and Jeddah port. The strike damaged the landmark skyscraper in the Saudi capital and injured at least 13 people, marking a sharp escalation in Middle East hostilities.",
+      "source": "AP / Al Jazeera / Reuters"
+    },
+    {
+      "id": "intl-6",
+      "number": 6,
+      "title_zh": "美國國務卿魯比歐評俄烏戰爭未接近解決 批評澤倫斯基言論忘恩負義",
+      "title_en": "US Secretary of State Marco Rubio says Ukraine war is not close to resolution, rebukes Zelenskyy",
+      "zh": "美國國務卿魯比歐在國務院年終記者會上表示，持續近五年的俄烏戰爭目前並未接近解決方案，看法明顯較白宮特使先前的樂觀說法更為謹慎。針對烏克蘭總統澤倫斯基日前質疑美方是否真心希望烏克蘭獲勝，魯比歐直批這番說法忘恩負義，並強調美國提供給烏克蘭的援助遠超過全球任何國家。",
+      "en": "Speaking at a year-end State Department news conference, U.S. Secretary of State Marco Rubio said the nearly five-year war in Ukraine is not close to a resolution. Rubio also called President Volodymyr Zelenskyy's recent remarks questioning U.S. support ungrateful, stressing that Washington has provided more aid to Ukraine than any other nation.",
+      "source": "AP / 中央社"
+    },
+    {
+      "id": "intl-7",
+      "number": 7,
+      "title_zh": "日本安保戰略修訂原案曝光 傳緊急事態時可決斷容許核武寄港與通過",
+      "title_en": "Japan's draft security strategy reportedly allows exceptions for nuclear weapons transit in emergencies",
+      "zh": "日本共同社獨家披露，日本政府年內修訂的國家安全保障戰略原案內容顯示，雖然仍維持非核三原則作為基本政策方針，但納入在面臨無法保護國民生命與領土的緊急事態時，可由政府嚴正決斷容許核武一時寄港或通過日本領域的例外規定。此舉意在強化美日核嚇阻效能，但也引發外界對日本核裁軍立場動搖的討論。",
+      "en": "Kyodo News reports that Japan's draft revision of its National Security Strategy maintains the country's Three Non-Nuclear Principles in name, but adds an exception allowing the government to permit nuclear weapons to transit or call at Japanese ports during severe national emergencies. The move aims to reinforce U.S. extended nuclear deterrence, though critics warn it could weaken Japan's disarmament diplomacy.",
+      "source": "共同社 Kyodo News / 中央社"
+    },
+    {
+      "id": "intl-8",
+      "number": 8,
+      "title_zh": "迎戰生成式AI時代變革 Spotify宣布全球裁員5%約400人",
+      "title_en": "Spotify lays off 400 employees, cutting 5 percent of workforce amid generative AI shift",
+      "zh": "全球音樂串流巨頭Spotify宣布啟動新一輪組織重組，在全球裁減約百分之5人力、影響約400名員工，並計劃關閉荷蘭辦公室及縮減德國工程團隊規模。兩位共同執行長在內部信中表示，生成式AI正為音樂產業帶來繼盜版與行動化以來最大的變革，公司必須精簡架構、加快決策速度，同時將研發人力集中至全球主要據點。",
+      "en": "Music streaming giant Spotify announced it is laying off roughly 400 employees, or about 5 percent of its global workforce, while proposing to close its Netherlands office and scale back engineering in Germany. Co-CEOs Alex Norstrom and Gustav Soderstrom told staff the restructuring is needed to speed up decision-making as generative AI reshapes the music industry.",
+      "source": "LA Times / WSJ / 中央社"
+    },
+    {
+      "id": "intl-9",
+      "number": 9,
+      "title_zh": "英國監管機關對Meta展開反壟斷調查 疑透過WhatsApp封鎖競爭對手AI代理",
+      "title_en": "UK competition watchdog probes Meta over blocking rival AI agents on WhatsApp",
+      "zh": "英國競爭及市場管理局宣布對科技巨頭Meta展開正式反壟斷調查，釐清Meta是否濫用市場主導地位，限制第三方AI代理透過通訊軟體WhatsApp向英國用戶提供服務，同時獨厚自家剛在英國推出的AI代理Muse。監管機關並通知Meta，考慮在調查期間先行祭出臨時措施要求恢復開放，Meta則反駁當局沒有介入理由。",
+      "en": "The UK Competition and Markets Authority has opened an antitrust investigation into Meta over whether it abused its dominant position by blocking rival artificial intelligence agents from operating on WhatsApp while promoting its own assistant, Muse. Regulators also signaled they may impose interim measures to restore rival access during the probe, a move Meta called unjustified.",
+      "source": "UK CMA / AP / Reuters"
+    },
+    {
+      "id": "intl-10",
+      "number": 10,
+      "title_zh": "SEMI預估全球半導體設備銷售連5年創新高 2028年上看2790億美元",
+      "title_en": "SEMI forecasts five straight years of record chip equipment sales, hitting 279 billion dollars by 2028",
+      "zh": "國際半導體產業協會SEMI發布最新預測，受惠於先進記憶體與先進邏輯晶片投資力道超出預期，2026年全球晶圓廠設備銷售額將大幅成長34.1%，達到1567億美元。SEMI看好全球半導體設備市場將連續五年改寫歷史新高，預計2028年規模可望進一步攀升至2790億美元。",
+      "en": "Industry group SEMI forecasts global wafer fabrication equipment sales will jump 34.1 percent in 2026 to 156.7 billion U.S. dollars, driven by stronger-than-expected spending on advanced memory and logic chips. SEMI projects five consecutive years of record sales, reaching 279 billion dollars by 2028.",
+      "source": "SEMI / 中央社"
+    }
+  ],
+  "closing": {
+    "zh": "以上就是今天2026年12月10日星期四的每日雙語晨間新聞播報，感謝您的收聽。提醒北部與東半部聽眾出門記得攜帶雨具並留意氣溫變化，祝您今天工作順利、有個美好的一天，我們明天早上再會。",
+    "en": "That concludes today's Daily Bilingual News Broadcast for Thursday, December 10, 2026. Thank you for listening. If you are in northern or eastern Taiwan, remember to bring an umbrella today. Have a productive and wonderful day, and we will see you tomorrow morning."
+  }
+}
