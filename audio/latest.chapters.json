@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-07",
-  "audio_url": "audio/2026-12-07.mp3",
-  "duration": 1012.46,
+  "date": "2026-12-10",
+  "audio_url": "audio/2026-12-10.mp3",
+  "duration": 1468.772,
   "zh_voice": "zh-TW-HsiaoChenNeural",
   "en_voice": "en-US-AriaNeural",
-  "generated_at": "2026-12-07T13:28:18Z",
+  "generated_at": "2026-12-10T01:43:16Z",
   "chapters": [
     {
       "index": 0,
@@ -14,10 +14,10 @@
       "section": "opening",
       "lang": "zh",
       "badge": "開場白 · 中文",
-      "title": "2026-12-07 星期一 晨間播報",
+      "title": "2026-12-10 星期四 晨間播報",
       "start": 0.0,
-      "end": 19.296,
-      "duration": 19.296
+      "end": 19.368,
+      "duration": 19.368
     },
     {
       "index": 1,
@@ -26,10 +26,10 @@
       "section": "opening",
       "lang": "en",
       "badge": "Opening · English",
-      "title": "2026-12-07 Monday Morning Briefing",
-      "start": 19.646,
-      "end": 37.862,
-      "duration": 18.216
+      "title": "2026-12-10 Thursday Morning Briefing",
+      "start": 19.718,
+      "end": 38.078,
+      "duration": 18.36
     },
     {
       "index": 2,
@@ -39,8 +39,8 @@
       "lang": "zh",
       "badge": "台灣頭條導言",
       "title": "台灣 10 大頭條新聞",
-      "start": 38.562,
-      "end": 42.978,
+      "start": 38.778,
+      "end": 43.194,
       "duration": 4.416
     },
     {
@@ -51,8 +51,8 @@
       "lang": "en",
       "badge": "Taiwan Intro",
       "title": "Top 10 Taiwan Headlines",
-      "start": 43.328,
-      "end": 47.408,
+      "start": 43.544,
+      "end": 47.624,
       "duration": 4.08
     },
     {
@@ -62,10 +62,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #1 · 中文",
-      "title": "台股重挫2077點失守39000點 台積電創史上第3大收盤跌點",
-      "start": 48.108,
-      "end": 84.06,
-      "duration": 35.952
+      "title": "台灣11月出口連37紅寫史上最長紀錄 前11月破8510億美元創新高",
+      "start": 48.324,
+      "end": 87.324,
+      "duration": 39.0
     },
     {
       "index": 5,
@@ -74,10 +74,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #1 · English",
-      "title": "TAIEX plunges 2,077 points below 39,000 as TSMC logs third-largest drop",
-      "start": 84.41,
-      "end": 118.25,
-      "duration": 33.84
+      "title": "Taiwan logs record 37th straight month of export growth as 11-month total tops 851 billion dollars",
+      "start": 87.674,
+      "end": 124.13,
+      "duration": 36.456
     },
     {
       "index": 6,
@@ -86,10 +86,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #2 · 中文",
-      "title": "台積電獲准赴日投資18.8億美元 與索尼合設影像感測器公司",
-      "start": 118.95,
-      "end": 145.398,
-      "duration": 26.448
+      "title": "台股早盤強彈逾700點 台積電除息7元上演秒填息",
+      "start": 124.83,
+      "end": 157.086,
+      "duration": 32.256
     },
     {
       "index": 7,
@@ -98,10 +98,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #2 · English",
-      "title": "TSMC approved for 1.88 billion dollar Japan joint venture with Sony",
-      "start": 145.748,
-      "end": 171.38,
-      "duration": 25.632
+      "title": "TAIEX surges over 700 points in morning trade as TSMC instantly fills its 7 NT dollar dividend gap",
+      "start": 157.436,
+      "end": 189.812,
+      "duration": 32.376
     },
     {
       "index": 8,
@@ -110,10 +110,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #3 · 中文",
-      "title": "陸委會確認：禁團令期間仍允許民眾自行規劃赴陸自由行",
-      "start": 172.08,
-      "end": 195.456,
-      "duration": 23.376
+      "title": "張忠謀專訪：台積電營運核心留在台灣 美國廠單位成本約為台灣兩倍",
+      "start": 190.512,
+      "end": 228.864,
+      "duration": 38.352
     },
     {
       "index": 9,
@@ -122,10 +122,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #3 · English",
-      "title": "MAC confirms independent travel to China remains allowed amid group tour ban",
-      "start": 195.806,
-      "end": 215.39,
-      "duration": 19.584
+      "title": "Morris Chang says TSMC's core operations will stay in Taiwan, notes US fab costs are double",
+      "start": 229.214,
+      "end": 264.278,
+      "duration": 35.064
     },
     {
       "index": 10,
@@ -134,10 +134,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #4 · 中文",
-      "title": "台北連三天高溫破攝氏30度 12月罕見暖熱恐延續至第4天",
-      "start": 216.09,
-      "end": 242.082,
-      "duration": 25.992
+      "title": "台灣高鐵拍板斥資249億元再購12組新車 估2031年初全數上線",
+      "start": 264.978,
+      "end": 302.49,
+      "duration": 37.512
     },
     {
       "index": 11,
@@ -146,10 +146,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #4 · English",
-      "title": "Taipei records three straight days above 30 degrees Celsius in December",
-      "start": 242.432,
-      "end": 265.496,
-      "duration": 23.064
+      "title": "Taiwan High Speed Rail approves 24.9 billion NT dollar purchase of 12 more N700ST trains",
+      "start": 302.84,
+      "end": 341.096,
+      "duration": 38.256
     },
     {
       "index": 12,
@@ -158,10 +158,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #5 · 中文",
-      "title": "駐泰代表藍夏禮出任外交部政務次長",
-      "start": 266.196,
-      "end": 288.492,
-      "duration": 22.296
+      "title": "台北上海雙城論壇16日登場 上海台辦正副主任未獲准入境 陸委會稱無卡關",
+      "start": 341.796,
+      "end": 375.348,
+      "duration": 33.552
     },
     {
       "index": 13,
@@ -170,10 +170,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #5 · English",
-      "title": "Taiwan's top envoy to Thailand named new deputy foreign minister",
-      "start": 288.842,
-      "end": 310.826,
-      "duration": 21.984
+      "title": "Taiwan approves Shanghai vice mayor for Twin-City Forum, rejects accusations of blocking officials",
+      "start": 375.698,
+      "end": 407.378,
+      "duration": 31.68
     },
     {
       "index": 14,
@@ -182,10 +182,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #6 · 中文",
-      "title": "機師工會籲政府介入協調長榮航空勞資爭議",
-      "start": 311.526,
-      "end": 333.654,
-      "duration": 22.128
+      "title": "國際報告：亞洲逾九成五人口公民自由受限 僅台灣與日本獲評開放",
+      "start": 408.078,
+      "end": 442.014,
+      "duration": 33.936
     },
     {
       "index": 15,
@@ -194,10 +194,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #6 · English",
-      "title": "Pilots' union urges government action over EVA Air labor dispute",
-      "start": 334.004,
-      "end": 354.86,
-      "duration": 20.856
+      "title": "CIVICUS report ranks Taiwan and Japan as only Asian nations with open civic space",
+      "start": 442.364,
+      "end": 469.412,
+      "duration": 27.048
     },
     {
       "index": 16,
@@ -206,10 +206,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #7 · 中文",
-      "title": "雲林縣長選票行政驗票啟動 13組法官逐張重驗估需7天",
-      "start": 355.56,
-      "end": 379.656,
-      "duration": 24.096
+      "title": "賴總統宣布健康台灣深耕計畫投入5年489億元 明年邁入第二階段",
+      "start": 470.112,
+      "end": 502.944,
+      "duration": 32.832
     },
     {
       "index": 17,
@@ -218,10 +218,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #7 · English",
-      "title": "Yunlin magistrate election recount begins with 13 judicial teams",
-      "start": 380.006,
-      "end": 403.262,
-      "duration": 23.256
+      "title": "President Lai says 48.9 billion NT dollar Healthy Taiwan initiative enters second phase next year",
+      "start": 503.294,
+      "end": 535.886,
+      "duration": 32.592
     },
     {
       "index": 18,
@@ -230,10 +230,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #8 · 中文",
-      "title": "迎戰AI建廠需求 經濟部三大模式助廠商取得園區用地",
-      "start": 403.962,
-      "end": 429.378,
-      "duration": 25.416
+      "title": "2027年教召開放查詢 改為一年一次維持14天實戰化訓練",
+      "start": 536.586,
+      "end": 569.73,
+      "duration": 33.144
     },
     {
       "index": 19,
@@ -242,10 +242,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #8 · English",
-      "title": "Economics Ministry unveils three land-supply models for AI factory expansion",
-      "start": 429.728,
-      "end": 452.576,
-      "duration": 22.848
+      "title": "2027 military reserve training lookup opens with annual 14-day combat readiness sessions",
+      "start": 570.08,
+      "end": 600.032,
+      "duration": 29.952
     },
     {
       "index": 20,
@@ -254,10 +254,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #9 · 中文",
-      "title": "世界中學生運動會 台灣代表團累計奪下9面金牌",
-      "start": 453.276,
-      "end": 477.156,
-      "duration": 23.88
+      "title": "Google台灣2026年度搜尋榜出爐 世界盃奪冠 Gemini衝上第二名",
+      "start": 600.732,
+      "end": 633.756,
+      "duration": 33.024
     },
     {
       "index": 21,
@@ -266,10 +266,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #9 · English",
-      "title": "Taiwan wins 9 gold medals at World School Sport Games in Rio",
-      "start": 477.506,
-      "end": 499.874,
-      "duration": 22.368
+      "title": "FIFA World Cup and Gemini top Google's 2026 Year in Search rankings for Taiwan",
+      "start": 634.106,
+      "end": 661.202,
+      "duration": 27.096
     },
     {
       "index": 22,
@@ -278,10 +278,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #10 · 中文",
-      "title": "台灣職業棋手許皓鋐奪得國手賽八連霸",
-      "start": 500.574,
-      "end": 518.838,
-      "duration": 18.264
+      "title": "東北季風接力南下 北部與東半部防大雨 15日清晨低溫下探16度",
+      "start": 661.902,
+      "end": 699.51,
+      "duration": 37.608
     },
     {
       "index": 23,
@@ -290,10 +290,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #10 · English",
-      "title": "Hsu Hao-hung wins eighth straight National Champion Go title",
-      "start": 519.188,
-      "end": 534.716,
-      "duration": 15.528
+      "title": "Northeast monsoons bring heavy rain to northern and eastern Taiwan, temperatures to dip to 16 degrees",
+      "start": 699.86,
+      "end": 731.9,
+      "duration": 32.04
     },
     {
       "index": 24,
@@ -303,8 +303,8 @@
       "lang": "zh",
       "badge": "國際頭條導言",
       "title": "國際 10 大頭條新聞",
-      "start": 535.416,
-      "end": 539.808,
+      "start": 732.6,
+      "end": 736.992,
       "duration": 4.392
     },
     {
@@ -315,8 +315,8 @@
       "lang": "en",
       "badge": "World Intro",
       "title": "Top 10 International Headlines",
-      "start": 540.158,
-      "end": 544.742,
+      "start": 737.342,
+      "end": 741.926,
       "duration": 4.584
     },
     {
@@ -326,10 +326,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #1 · 中文",
-      "title": "美司法部長力挺黃仁勳 稱無證據顯示輝達涉犯罪",
-      "start": 545.442,
-      "end": 567.954,
-      "duration": 22.512
+      "title": "聯準會無視川普降息施壓 12比0全票升息1碼並暗示明年至少再升兩次",
+      "start": 742.626,
+      "end": 779.178,
+      "duration": 36.552
     },
     {
       "index": 27,
@@ -338,10 +338,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #1 · English",
-      "title": "U.S. Attorney General says no evidence of wrongdoing by Jensen Huang or Nvidia",
-      "start": 568.304,
-      "end": 589.76,
-      "duration": 21.456
+      "title": "Federal Reserve unanimously hikes rates by a quarter point despite Trump pressure",
+      "start": 779.528,
+      "end": 811.496,
+      "duration": 31.968
     },
     {
       "index": 28,
@@ -350,10 +350,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #2 · 中文",
-      "title": "最新民調顯示七成美國民眾支持「武力護台」",
-      "start": 590.46,
-      "end": 612.396,
-      "duration": 21.936
+      "title": "輝達壓線補交延宕季報 黃仁勳年薪砍至1美元並放棄1.89億美元股權",
+      "start": 812.196,
+      "end": 851.988,
+      "duration": 39.792
     },
     {
       "index": 29,
@@ -362,10 +362,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #2 · English",
-      "title": "Poll shows 70 percent of Americans back defending Taiwan militarily",
-      "start": 612.746,
-      "end": 632.306,
-      "duration": 19.56
+      "title": "Nvidia files delayed quarterly report as CEO Jensen Huang takes 1 dollar salary",
+      "start": 852.338,
+      "end": 888.914,
+      "duration": 36.576
     },
     {
       "index": 30,
@@ -374,10 +374,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #3 · 中文",
-      "title": "日相高市早苗擬降食品消費稅 首提「外匯特會」賸餘金當財源",
-      "start": 633.006,
-      "end": 657.222,
-      "duration": 24.216
+      "title": "美國聯邦眾議院一致通過法案 禁止中國製汽車輸美至少至2042年",
+      "start": 889.614,
+      "end": 925.662,
+      "duration": 36.048
     },
     {
       "index": 31,
@@ -386,10 +386,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #3 · English",
-      "title": "Japan PM Takaichi eyes forex reserve surplus to fund food tax cut",
-      "start": 657.572,
-      "end": 677.948,
-      "duration": 20.376
+      "title": "US House unanimously passes bill banning Chinese vehicles from US market through 2042",
+      "start": 926.012,
+      "end": 958.052,
+      "duration": 32.04
     },
     {
       "index": 32,
@@ -398,10 +398,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #4 · 中文",
-      "title": "美中回溫但日中煞車失靈 分析憂東亞風險升溫",
-      "start": 678.648,
-      "end": 701.28,
-      "duration": 22.632
+      "title": "美國聯邦政府停擺進入倒數 國會兩黨為軍費與伊朗動武限制激烈角力",
+      "start": 958.752,
+      "end": 991.944,
+      "duration": 33.192
     },
     {
       "index": 33,
@@ -410,10 +410,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #4 · English",
-      "title": "Analysts warn Japan-China friction poses East Asia flashpoint risk",
-      "start": 701.63,
-      "end": 720.878,
-      "duration": 19.248
+      "title": "US Congress races to avert Christmas government shutdown over defense spending and Iran curbs",
+      "start": 992.294,
+      "end": 1022.318,
+      "duration": 30.024
     },
     {
       "index": 34,
@@ -422,10 +422,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #5 · 中文",
-      "title": "通膨壓力擴大 日本央行料將迎來今年第三度升息",
-      "start": 721.578,
-      "end": 742.842,
-      "duration": 21.264
+      "title": "葉門青年運動飛彈襲擊沙烏地首都王國塔 造成至少13人受傷",
+      "start": 1023.018,
+      "end": 1053.258,
+      "duration": 30.24
     },
     {
       "index": 35,
@@ -434,10 +434,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #5 · English",
-      "title": "Bank of Japan poised for third rate hike this year amid inflation concerns",
-      "start": 743.192,
-      "end": 760.616,
-      "duration": 17.424
+      "title": "Yemen's Houthi rebels strike Riyadh's landmark Kingdom Centre Tower, injuring at least 13",
+      "start": 1053.608,
+      "end": 1082.24,
+      "duration": 28.632
     },
     {
       "index": 36,
@@ -446,10 +446,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #6 · 中文",
-      "title": "美越關稅談判關鍵時刻 河內拍板使館區建86層「川普大樓」",
-      "start": 761.316,
-      "end": 784.932,
-      "duration": 23.616
+      "title": "美國國務卿魯比歐評俄烏戰爭未接近解決 批評澤倫斯基言論忘恩負義",
+      "start": 1082.94,
+      "end": 1117.668,
+      "duration": 34.728
     },
     {
       "index": 37,
@@ -458,10 +458,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #6 · English",
-      "title": "Hanoi approves 86-story Trump Tower amid key U.S.-Vietnam tariff talks",
-      "start": 785.282,
-      "end": 804.746,
-      "duration": 19.464
+      "title": "US Secretary of State Marco Rubio says Ukraine war is not close to resolution, rebukes Zelenskyy",
+      "start": 1118.018,
+      "end": 1147.85,
+      "duration": 29.832
     },
     {
       "index": 38,
@@ -470,10 +470,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #7 · 中文",
-      "title": "澤倫斯基訪英警告：俄國擬以混合式攻擊鎖定英國金融體系",
-      "start": 805.446,
-      "end": 828.774,
-      "duration": 23.328
+      "title": "日本安保戰略修訂原案曝光 傳緊急事態時可決斷容許核武寄港與通過",
+      "start": 1148.55,
+      "end": 1185.222,
+      "duration": 36.672
     },
     {
       "index": 39,
@@ -482,10 +482,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #7 · English",
-      "title": "Zelenskyy warns in UK of Russian hybrid attacks targeting British finance",
-      "start": 829.124,
-      "end": 848.468,
-      "duration": 19.344
+      "title": "Japan's draft security strategy reportedly allows exceptions for nuclear weapons transit in emergencies",
+      "start": 1185.572,
+      "end": 1219.292,
+      "duration": 33.72
     },
     {
       "index": 40,
@@ -494,10 +494,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #8 · 中文",
-      "title": "烏軍總司令：已大幅減緩俄軍頓巴斯推進 前線情勢轉趨樂觀",
-      "start": 849.168,
-      "end": 873.576,
-      "duration": 24.408
+      "title": "迎戰生成式AI時代變革 Spotify宣布全球裁員5%約400人",
+      "start": 1219.992,
+      "end": 1257.792,
+      "duration": 37.8
     },
     {
       "index": 41,
@@ -506,10 +506,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #8 · English",
-      "title": "Ukraine army chief says Russian advance in Donbas significantly slowed",
-      "start": 873.926,
-      "end": 895.502,
-      "duration": 21.576
+      "title": "Spotify lays off 400 employees, cutting 5 percent of workforce amid generative AI shift",
+      "start": 1258.142,
+      "end": 1289.846,
+      "duration": 31.704
     },
     {
       "index": 42,
@@ -518,10 +518,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #9 · 中文",
-      "title": "美軍證實荷莫茲海峽附近墜毀F-16戰機 係遭友軍誤擊",
-      "start": 896.202,
-      "end": 918.738,
-      "duration": 22.536
+      "title": "英國監管機關對Meta展開反壟斷調查 疑透過WhatsApp封鎖競爭對手AI代理",
+      "start": 1290.546,
+      "end": 1326.498,
+      "duration": 35.952
     },
     {
       "index": 43,
@@ -530,10 +530,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #9 · English",
-      "title": "U.S. military says F-16 crash near Strait of Hormuz caused by friendly fire",
-      "start": 919.088,
-      "end": 937.736,
-      "duration": 18.648
+      "title": "UK competition watchdog probes Meta over blocking rival AI agents on WhatsApp",
+      "start": 1326.848,
+      "end": 1357.64,
+      "duration": 30.792
     },
     {
       "index": 44,
@@ -542,10 +542,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #10 · 中文",
-      "title": "韓國半導體出口強勁 2027年經濟成長率估達3.9%",
-      "start": 938.436,
-      "end": 962.1,
-      "duration": 23.664
+      "title": "SEMI預估全球半導體設備銷售連5年創新高 2028年上看2790億美元",
+      "start": 1358.34,
+      "end": 1395.252,
+      "duration": 36.912
     },
     {
       "index": 45,
@@ -554,10 +554,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #10 · English",
-      "title": "South Korea 2027 growth projected at 3.9 percent on semiconductor boom",
-      "start": 962.45,
-      "end": 985.49,
-      "duration": 23.04
+      "title": "SEMI forecasts five straight years of record chip equipment sales, hitting 279 billion dollars by 2028",
+      "start": 1395.602,
+      "end": 1430.066,
+      "duration": 34.464
     },
     {
       "index": 46,
@@ -567,9 +567,9 @@
       "lang": "zh",
       "badge": "結語 · 中文",
       "title": "今日新聞播報結語",
-      "start": 986.19,
-      "end": 999.558,
-      "duration": 13.368
+      "start": 1430.766,
+      "end": 1449.87,
+      "duration": 19.104
     },
     {
       "index": 47,
@@ -579,9 +579,9 @@
       "lang": "en",
       "badge": "Closing · English",
       "title": "Broadcast Sign-Off",
-      "start": 999.908,
-      "end": 1012.46,
-      "duration": 12.552
+      "start": 1450.22,
+      "end": 1468.772,
+      "duration": 18.552
     }
   ]
 }
