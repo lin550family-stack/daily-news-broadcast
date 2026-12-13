@@ -1,200 +1,200 @@
 {
   "version": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "timezone": "Asia/Taipei",
-  "generated_at": "2026-12-12T15:05:46+08:00",
-  "weekday_zh": "星期六",
-  "weekday_en": "Saturday",
+  "generated_at": "2026-12-13T19:39:42+08:00",
+  "weekday_zh": "星期日",
+  "weekday_en": "Sunday",
   "opening": {
-    "zh": "各位聽眾朋友早安，今天是2026年12月12日星期六，歡迎收聽每日雙語晨間新聞播報。今天我們為您整理了台灣與國際過去24小時最重要的二十則焦點頭條，帶您掌握最新政經脈動、科技趨勢與全球局勢。",
-    "en": "Good morning, everyone. Today is Saturday, December 12, 2026. Welcome to the Daily Bilingual News Broadcast. Here are today's top ten Taiwan headlines and top ten international stories to keep you up to date on politics, markets, technology, and global affairs."
+    "zh": "大家早安，今天是2026年12月13日星期日。歡迎收聽今天的台英雙語晨間新聞，帶您快速掌握過去24小時台灣與全球的重要焦點。",
+    "en": "Good morning. Today is Sunday, December 13th, 2026. Welcome to your Taiwan Daily Bilingual Morning News Broadcast, bringing you the top domestic and international stories over the past 24 hours."
   },
   "taiwan": [
     {
       "id": "tw-1",
       "number": 1,
-      "title_zh": "台灣智慧國家行動方案出爐 未來10年公私協力投入千億美元建2GW算力",
-      "title_en": "Taiwan unveils Smart Nation Action Plan with 100 billion dollar 2GW AI compute push",
-      "zh": "總統賴清德提出台灣智慧國家行動方案，行政院長卓榮泰今日進一步說明，方案涵蓋建構主權AI基礎建設、強化核心關鍵技術以及促進產業轉型升級三大支柱。政府規劃未來十年透過公私協力帶動一千億美元投資，建置兩百萬瓩規模的先進算力基礎設施，讓大型科技廠與中小微企業都能共享算力資源。",
-      "en": "President Lai Ching-te has unveiled the Taiwan Smart Nation Action Plan, with Premier Cho Jung-tai explaining today that it rests on sovereign AI infrastructure, core technologies, and industrial upgrading. Over the next decade, public-private partnerships aim to mobilize 100 billion U.S. dollars to build 2 gigawatts of advanced computing capacity for both major tech firms and small businesses.",
-      "source": "中央社 CNA / Focus Taiwan"
+      "title_zh": "雙城論壇先遣團抵台踩點 本周三正式登場",
+      "title_en": "Taipei-Shanghai Twin-City Forum Advance Team Arrives in Taiwan",
+      "zh": "台北與上海雙城論壇即將於本周三登場，上海先遣團今天抵達台灣進行準備，下午陸續前往市立動物園及民生水資源中心踩點。本次行程由上海台辦聯絡處官員率隊，兩岸交流與國安互動動向備受各界關注。",
+      "en": "An advance delegation from Shanghai has arrived in Taipei ahead of the upcoming Taipei-Shanghai Twin-City Forum scheduled for Wednesday. The delegation toured the Taipei Zoo and a local water resource center, as cross-strait observers closely monitor the official interactions and security protocols.",
+      "source": "UDN, 公視新聞"
     },
     {
       "id": "tw-2",
       "number": 2,
-      "title_zh": "台股單週重挫逾4100點失守3萬7大關 上市公司市值蒸發逾13兆元",
-      "title_en": "TAIEX drops over 4,100 points in a week, wiping out NT$13.5 trillion in market value",
-      "zh": "受美國科技股賣壓與市場疑慮影響，台北股市週五單日重挫2065.73點，創史上第六大單日跌點，收在36814.39點。證交所統計本週大盤下跌4149.07點、跌幅約一成，全體上市公司市值減少超過13.55兆元，新台幣兌美元匯率則貶收33.096元。",
-      "en": "Dragged down by a sell-off in U.S. tech shares, Taiwan's benchmark Taiex plunged 2,065.73 points on Friday to close at 36,814.39, its sixth-largest single-day point drop on record. Exchange data showed the index fell 10.13 percent for the week, wiping out over 13.55 trillion NT dollars in market capitalization, while the Taiwan dollar weakened to 33.096 against the U.S. dollar.",
-      "source": "中央社 CNA / Focus Taiwan"
+      "title_zh": "今晚鋒面通過轉濕涼 明日北台灣驟降近10度",
+      "title_en": "Cold Front Arrives Tonight, North Taiwan Temperatures to Drop by 10 Degrees",
+      "zh": "中央氣象署表示，今天白天各地溫暖穩定，但入夜後隨著鋒面接近，中部以北將轉為有雨天氣。明日東北季風增強，北台灣氣溫將驟降近10度，未來一週預計有三波冷空氣接力報到，週末更有機會迎來入冬首波大陸冷氣團。",
+      "en": "The Central Weather Administration reports that pleasant daytime conditions will give way to rain in central and northern Taiwan tonight as a cold front moves in. Temperatures in northern Taiwan are forecast to plunge by nearly 10 degrees Celsius on Monday, marking the start of three successive cold air masses this coming week.",
+      "source": "公視新聞, UDN"
     },
     {
       "id": "tw-3",
       "number": 3,
-      "title_zh": "先進半導體需求暢旺 新竹科學園區明年營業額挑戰2.95兆元",
-      "title_en": "Hsinchu Science Park targets NT$2.95 trillion revenue in 2027 on AI chip demand",
-      "zh": "新竹科學園區成立滿46週年，竹科管理局表示，隨著全球人工智慧與高效能運算需求強勁，今年竹科營業額可望達到新台幣2.73兆元，大幅成長逾六成。竹科管理局預期明年成長動能持續穩健，全年營業額將進一步挑戰2.95兆元新高。",
-      "en": "Marking its 46th anniversary, the Hsinchu Science Park Bureau said strong global demand for artificial intelligence and high-performance computing is set to lift the park's revenue over 60 percent this year to 2.73 trillion NT dollars. Officials project steady expansion ahead, with 2027 revenue targeted to reach 2.95 trillion NT dollars.",
-      "source": "中央社 CNA"
+      "title_zh": "賴清德宴請九合一落選戰將 勉勵持續深耕基層",
+      "title_en": "President Lai Hosts Defeated Election Candidates, Urging Deep Local Engagement",
+      "zh": "民進黨主席暨總統賴清德近日宴請沈伯洋等19位九合一選舉落選人，肯定大家在選戰中的辛勞與表現。賴清德強調黨中央將全力協助優秀人才持續深耕基層，沈伯洋則表示未來將專注於國防外交與台北服務，席間並未討論入閣議題。",
+      "en": "President and DPP Chairman Lai Ching-te hosted a dinner for 19 party candidates who were not elected in the recent local elections, praising their campaign efforts. Lai stressed that the party will support them in building long-term grassroots ties, while lawmaker Puma Shen noted he will remain focused on defense, diplomacy, and local community service rather than cabinet positions.",
+      "source": "自由時報, 中央廣播電臺"
     },
     {
       "id": "tw-4",
       "number": 4,
-      "title_zh": "助攻淨零轉型 台灣碳排放交易ETS試行平台正式啟動",
-      "title_en": "Taiwan launches pilot emissions trading platform ahead of 2027 carbon auctions",
-      "zh": "台灣碳權交易所正式啟動台灣總量管制及排放交易試行平台，環境部氣候變遷署長蔡玲儀表示，碳定價機制將把減碳從企業成本轉化為轉型機會。環境部規劃在明年率先啟動試行拍賣，透過碳市場與碳金融協助產業邁向淨零目標。",
-      "en": "The Taiwan Carbon Solution Exchange has launched a pilot platform for Taiwan's cap-and-trade emissions trading system. Climate Change Administration Director-General Tsai Ling-yi said the carbon pricing framework aims to turn decarbonization into an opportunity, with pilot auctions scheduled to begin next year.",
-      "source": "中央社 CNA / Taipei Times"
+      "title_zh": "輝達禁運高階晶片疑流向中企 美出口管制受矚目",
+      "title_en": "Prohibited Nvidia AI Chips Reportedly Reach Chinese Firms, Raising Scrutiny",
+      "zh": "外媒與產業報告指出，輝達受美國管制的先進AI晶片疑透過東南亞轉運偽裝，流入至少6家中國企業手中。該事件引發國際對高科技出口防線漏洞的廣泛討論，相關台廠供應鏈與經銷合規情況也成為市場焦點。",
+      "en": "Recent reports indicate that prohibited advanced Nvidia AI chips have allegedly been smuggled to at least six Chinese firms through Southeast Asian transit routes. The revelations have triggered renewed scrutiny over loopholes in US export controls and placed heightened attention on compliance within Taiwan's tech supply chain.",
+      "source": "自由財經, 經濟日報"
     },
     {
       "id": "tw-5",
       "number": 5,
-      "title_zh": "三班護病比正式入法 醫學中心2027年5月率先上路",
-      "title_en": "Three-shift nurse-to-patient ratios written into law, starting May 2027",
-      "zh": "為改善護理職場環境並維持照護品質，衛福部發布修正醫療機構設置標準部分條文，將急性一般病床三班護病比正式納入法規。新制採取分階段實施，醫學中心將於2027年5月率先上路，區域、地區及離島偏鄉醫院則於2028年起實施。",
-      "en": "To improve nursing working conditions and patient care, Taiwan's Ministry of Health and Welfare has amended regulations to write three-shift nurse-to-patient ratios into law. The rules will roll out in phases, beginning with medical centers in May 2027 and expanding to regional and district hospitals in 2028.",
-      "source": "中央社 CNA"
+      "title_zh": "被動元件龍頭國巨股價重挫 散戶套牢引發市場討論",
+      "title_en": "Yageo Stock Slump Leaves Many Retail Investors Trapped",
+      "zh": "被動元件大廠國巨近期股價跌幅顯著，半年內股東人數暴增逾45萬人，顯示不少散戶逢低進場承接卻面臨套牢窘境。財經專家分析，投資人面對高槓桿或劇烈修正個股應嚴控風險，切勿盲目猜測底部。",
+      "en": "Passive component giant Yageo has experienced a steep decline in share price, even as its shareholder base swelled by over 450,000 retail investors looking to buy the dip. Financial analysts are cautioning the public against catching falling knives and advising strict risk management during intense market corrections.",
+      "source": "Yahoo股市, 今周刊"
     },
     {
       "id": "tw-6",
       "number": 6,
-      "title_zh": "強化後備戰力 國防部2027年起取消教召間隔改為連續4年",
-      "title_en": "Defense Ministry to require 4 consecutive years of reservist training from 2027",
-      "zh": "國防部宣布自2027年起取消教召最少間隔一年的規定，未來後備軍人將依階級、軍職專長與戶籍地等條件選員，最多連續四年接受召集訓練。國防部強調教召並非隨機抽籤，縮短間隔有助於後備部隊維持武器操作與戰備能力。",
-      "en": "Taiwan's Ministry of National Defense announced it will eliminate the one-year gap between reservist refresher training sessions starting in 2027, allowing call-ups for up to four consecutive years. The ministry noted that selection is based on rank, specialty, and residence rather than random draw, aiming to bolster reserve combat readiness.",
-      "source": "中央社 CNA / Focus Taiwan"
+      "title_zh": "華航因應消費習慣與減碳 研議停售機上免稅品",
+      "title_en": "China Airlines Plans to Phase Out In-Flight Duty-Free Sales to Cut Carbon",
+      "zh": "中華航空證實，因應旅客購物習慣轉移至線上以及航空減碳趨勢，正研議停止提供機艙內現貨免稅品銷售，最快預計明年1月正式推行。專家指出，減輕載重能有效降低航空燃油消耗，但長榮與星宇目前暫無跟進計畫。",
+      "en": "China Airlines has confirmed plans to phase out in-cabin duty-free merchandise sales as early as January, citing changing passenger purchasing habits and fuel-saving carbon reduction efforts. Aviation experts note that reducing onboard weight significantly lowers fuel burn, although rivals EVA Air and Starlux have no immediate plans to follow suit.",
+      "source": "公視新聞"
     },
     {
       "id": "tw-7",
       "number": 7,
-      "title_zh": "外交部祝賀以色列新總理上任 並重申持續深化台灣與立陶宛合作",
-      "title_en": "Taiwan greets new Israeli government, defends investment record with Lithuania",
-      "zh": "以色列新任總理艾森科特就任後，外交部今天表達誠摯祝賀，期盼在既有37項合作協議基礎上深化台以各領域實質交流。此外，針對立陶宛官員近日質疑雙邊投資成果，外交部也重申台灣致力推動台立經貿與科技合作的立場。",
-      "en": "Taiwan's Ministry of Foreign Affairs congratulated Israel's new government under Prime Minister Gadi Eisenkot today, voicing hope to expand practical exchanges built on 37 existing bilateral agreements. Separately, Taipei defended its investment record and reaffirmed its commitment to cooperation with Lithuania after a Lithuanian official questioned bilateral ties.",
-      "source": "Focus Taiwan / 中央社 CNA"
+      "title_zh": "三班護病比明年5月分階上路 護理團體質疑跳票",
+      "title_en": "Phased Implementation of Nurse-to-Patient Ratios Sparks Union Criticism",
+      "zh": "衛福部公布三班護病比修正規定，醫學中心將於2027年5月率先施行，但區域及地區醫院則延後至2028年。護理團體批評原先全面入法的承諾跳票，且全院平均算法難以反映第一線缺工，衛福部則說明是考量各級醫院人力調配彈性。",
+      "en": "Taiwan's Ministry of Health and Welfare announced a phased schedule for mandatory nurse-to-patient ratios, beginning with medical centers in May 2027 while regional and community hospitals have been postponed to 2028. Nursing associations expressed disappointment over the delay and calculation methods, while the ministry defended the staggered timeline as necessary for workforce adjustment.",
+      "source": "公視新聞"
     },
     {
       "id": "tw-8",
       "number": 8,
-      "title_zh": "花蓮縣長選舉重新計票完成 雲林縣長驗票作業持續推進",
-      "title_en": "Hualien magistrate vote recount concludes as Yunlin recount nears completion",
-      "zh": "九合一選後驗票進度備受關注，花蓮縣長選舉重新計票作業已完成，張峻陣營表示將依法提起選舉無效訴訟。至於雲林縣長選舉驗票，選委會與法院在尋獲遺失用餘票後持續清點，預計今日完成全部驗票程序。",
-      "en": "Post-election recounts remain in focus across eastern and central Taiwan. In Hualien County, the magistrate race recount has wrapped up, with candidate Chang Chun's camp announcing plans to file a lawsuit seeking to annul the election, while Yunlin County's recount is expected to finish today after misplaced unused ballots were recovered.",
-      "source": "公視新聞 PTS / 中央社 CNA"
+      "title_zh": "北市推雙軌快篩補助 學生疑似食物中毒最高補助2千",
+      "title_en": "Taipei City Launches Rapid Screening Subsidies for Suspected Food Poisoning",
+      "zh": "為防範校園食安風險，台北市教育局與衛生局推出雙軌快篩補助方案。未來學生若食用營養午餐後出現疑似食物中毒症狀，經醫師診斷完成指定檢驗，每人每案最高可獲得2000元實支實付醫療費用補助。",
+      "en": "To strengthen campus food safety, the Taipei City Government has unveiled a dual-track testing subsidy program for students. Under the scheme, students who suffer suspected food poisoning after eating school lunches can receive up to 2,000 New Taiwan dollars to cover doctor visits and diagnostic tests.",
+      "source": "公視新聞"
     },
     {
       "id": "tw-9",
       "number": 9,
-      "title_zh": "台北大巨蛋五大園區設施到位拚明年700萬人次 虎航增飛日本鳥取岡山",
-      "title_en": "Taipei Dome marks full opening eyeing 7 million visits; Tigerair adds Japan flights",
-      "zh": "台北大巨蛋啟用滿三週年並慶祝五大園區設施全面到位，營運團隊預估明年全年造訪人次可望突破700萬。另外在航空觀光方面，台灣虎航宣布計畫增加桃園飛往日本鳥取與岡山的航班，滿足國人赴日旅遊需求。",
-      "en": "Three years after its main stadium opened, Taipei Dome marked the completion of its five major complex facilities and projected over 7 million visits next year. Meanwhile, Tigerair Taiwan announced plans to add more flights between Taoyuan and Japan's Tottori and Okayama prefectures to meet travel demand.",
-      "source": "Focus Taiwan"
+      "title_zh": "民進黨示警赴陸辦身分證3大風險 籲勿犧牲安全自由",
+      "title_en": "DPP Warns Citizens of Risks in Applying for Chinese Identity Documents",
+      "zh": "針對近期傳出有仲介誘使台灣民眾赴中國申領身分證件，民進黨發言團隊提醒國人注意法律、隱私與人身自由等三大風險。相關單位呼籲民眾提高警覺，切勿因短期福利或經商優惠，而失去台灣公民身分及受憲法保障的權利。",
+      "en": "Following reports of brokers encouraging Taiwanese citizens to register for Chinese resident identification cards, the ruling DPP warned the public of serious legal, privacy, and personal safety risks. Officials cautioned that trading Taiwanese citizenship rights and constitutional protections for short-term economic benefits carries severe legal consequences.",
+      "source": "中央社 CNA"
     },
     {
       "id": "tw-10",
       "number": 10,
-      "title_zh": "氣象署發布北海岸與宜蘭豪雨特報 雙子座流星雨14日晚間迎極大期",
-      "title_en": "Heavy rain advisory issued for northern Taiwan; Geminids peak on Dec. 14",
-      "zh": "中央氣象署今日針對基隆北海岸與宜蘭地區發布豪雨或大雨特報，氣象專家吳德榮指出近期受東北季風接力影響，將維持一天回暖、兩天轉涼的週期。另外，台北天文館預報年度壓軸的雙子座流星雨將於14日晚間迎來極大期，每小時上看150顆。",
-      "en": "The Central Weather Administration issued heavy rain advisories for Taiwan's north coast and Yilan today as alternating northeast monsoon surges bring a cycle of one mild day followed by two cooler days. On a brighter note, the Taipei Astronomical Museum says the Geminid meteor shower will peak on the night of December 14, with up to 150 meteors per hour.",
-      "source": "中央社 CNA / Focus Taiwan"
+      "title_zh": "新北耶誕城演唱會熱鬧開唱 巨星接力掀高潮",
+      "title_en": "New Taipei Christmas Star Concert Lights Up the Weekend with Pop Lineup",
+      "zh": "一年一度的新北歡樂耶誕城巨星演唱會週末盛大登場，吸引數萬名民眾湧入市民廣場。包含人氣天團玖壹壹、盧廣仲及多組人氣偶像輪番登台演出，警方與交通局全面啟動疏導機制以維持周邊秩序。",
+      "en": "The annual New Taipei City Christmas Mega Concert brought tens of thousands of spectators to the Citizen Plaza this weekend. Featuring headline performances by popular hip-hop trio Nine One One and singer-songwriter Crowd Lu, local authorities rolled out extensive crowd management and public transit measures to ensure smooth operations.",
+      "source": "NOWnews今日新聞, 中央社 CNA"
     }
   ],
   "international": [
     {
       "id": "intl-1",
       "number": 1,
-      "title_zh": "川普稱普丁同意新年假期俄烏停火 並敲定3404名戰俘交換協議",
-      "title_en": "Trump says Putin agreed to holiday truce in Ukraine and 3,404-prisoner swap",
-      "zh": "美國總統川普發文表示，與俄羅斯總統普丁對話後，俄方同意在12月31日至1月2日及1月6日至8日實施節日停火，並敲定新一波總計3404名俄烏戰俘的交換協議。不過戰火尚未停歇，烏克蘭指控俄羅斯在基輔市中心發動汽車炸彈攻擊造成4人死亡。",
-      "en": "U.S. President Donald Trump announced that Russian President Vladimir Putin agreed to temporary holiday ceasefires around New Year's and Orthodox Christmas, alongside a newly finalized swap of 3,404 prisoners of war split evenly between Russia and Ukraine. Still, violence persisted as Kyiv blamed Moscow for a deadly car bombing in central Kyiv that killed four people.",
-      "source": "中央社 CNA / Reuters"
+      "title_zh": "塞爾維亞軍工廠連環大爆炸 釀13死近1800傷",
+      "title_en": "Devastating Explosions at Serbian Munitions Factory Leave 13 Dead, Hundreds Injured",
+      "zh": "塞爾維亞首都貝爾格勒近郊一間軍工炸藥廠發生嚴重連環爆炸，已造成至少13人死亡、近1800人受傷，周邊民宅震毀嚴重。塞爾維亞政府宣布全國哀悼三天，並緊急疏散數千名居民，當局正深入調查事故起因是否涉及安全疏失或人為破壞。",
+      "en": "A series of massive explosions tore through a munitions factory near the Serbian capital of Belgrade, killing at least 13 people and injuring nearly 1,800 others. The Serbian government has declared three days of national mourning and evacuated thousands of nearby residents while investigating whether the disaster was caused by procedural failure or sabotage.",
+      "source": "BBC World, The Guardian, Reuters"
     },
     {
       "id": "intl-2",
       "number": 2,
-      "title_zh": "歐盟對俄羅斯第22輪制裁達成共識 涵蓋金融軍事與入境限制",
-      "title_en": "EU envoys agree on 22nd Russia sanctions package targeting finance and fighters",
-      "zh": "歐盟各國常駐代表達成共識，通過對俄羅斯的第22輪制裁方案，措施涵蓋金融與軍事領域，並將限制曾參與烏克蘭戰事的俄軍人員入境歐盟以及相關運動員參賽。烏克蘭總統澤倫斯基對此表達感謝，方案預計下週由歐盟正式核准。",
-      "en": "European Union ambassadors have agreed on a 22nd sanctions package against Russia, targeting financial and military sectors while imposing an entry ban on former Russian combatants and restrictions on Russian athletes. Ukrainian President Volodymyr Zelenskyy welcomed the move, which is expected to receive formal EU approval next week.",
-      "source": "中央社 CNA / EUalive"
+      "title_zh": "梁傑財遇害案引發全美反響 上百城市集會悼念討公道",
+      "title_en": "Nationwide Rallies Across US Demand Justice for Slain Asian-American Chef",
+      "zh": "42歲華裔廚師梁傑財在紐約遇襲不幸身亡，引發亞裔社群與各族裔高度重視。全美超過80座城市於本週末同步舉辦紀念日集會與守夜活動，家屬已抵美準備後事，並呼籲全美社會嚴懲凶手、強化大眾交通與公共安全。",
+      "en": "The tragic beating death of 42-year-old Chinese immigrant chef Liang Jie Cai in New York has ignited widespread grief and anger across the United States. Rallies and vigils took place across more than 80 cities on Saturday as his newly arrived family members and community leaders called for accountability and systemic public safety reforms.",
+      "source": "BBC World, 公視新聞"
     },
     {
       "id": "intl-3",
       "number": 3,
-      "title_zh": "美國參議院通過臨時撥款法案 聯邦政府明年3月19日前可免停擺",
-      "title_en": "U.S. Senate passes stopgap funding bill to avert government shutdown until March",
-      "zh": "美國聯邦參議院表決通過臨時撥款法案，隨即送交總統川普簽署生效，讓聯邦政府各機構資金延長至明年3月19日。這項法案在期限前及時過關，成功避免了美國聯邦政府再次陷入停擺危機。",
-      "en": "The U.S. Senate has passed a stopgap funding bill and sent it to President Donald Trump's desk, extending federal government operations through March 19, 2027. The bipartisan vote averts an imminent government shutdown ahead of the holiday recess.",
-      "source": "AP News / 中央社 CNA"
+      "title_zh": "以色列新總理艾森科特就職 特拉維夫挺反兩派集會對峙",
+      "title_en": "New Israeli PM Eisenkot Takes Office Amid Competing Protests in Tel Aviv",
+      "zh": "隨著以色列新總理艾森科特正式接任並組建新政府，數千名支持者與反對派民眾在特拉維夫同日舉行大型集會。前總理納坦雅胡號召右翼支持者抗議新執政聯盟，人質家屬與和平團體則期盼新內閣能盡快促成被扣押人員獲釋並結束衝突。",
+      "en": "Following the inauguration of Israel's new government led by Prime Minister Gadi Eisenkot, thousands of competing protesters gathered on the streets of Tel Aviv. While right-wing demonstrators rallied in response to calls from former Prime Minister Benjamin Netanyahu, hostage families and reform advocates expressed hope that the new leadership could secure the return of captives and stabilize the region.",
+      "source": "The New York Times, 中央社 CNA"
     },
     {
       "id": "intl-4",
       "number": 4,
-      "title_zh": "川普邀請以色列新總理艾森科特訪白宮 雙方尋求修補雙邊關係",
-      "title_en": "Trump invites new Israeli PM Gadi Eisenkot to White House to mend ties",
-      "zh": "隨著前反對派領袖艾森科特接任以色列總理並組成新政府，美國總統川普已邀請他前往白宮會談，盼修補先前緊繃的美以關係。雙方未來將面臨加薩停火進展、約旦河西岸屯墾區衝突以及伊朗核問題等艱鉅決策。",
-      "en": "U.S. President Donald Trump has invited newly inaugurated Israeli Prime Minister Gadi Eisenkot to the White House as both governments work to repair strained bilateral ties. The two leaders face difficult decisions ahead over advancing the Gaza ceasefire, curbing West Bank settler violence, and addressing tensions with Iran.",
-      "source": "AP News / CTV News"
+      "title_zh": "美國G20峰會即將召開 川習互動與貿易議題成焦點",
+      "title_en": "US Hosts G20 Leaders Summit with Trump-Xi Talks and Trade in Focus",
+      "zh": "二十國集團領導人峰會即將在美國佛羅里達州登場，各國領袖已陸續啟程。外界特別關注美國總統川普與中國國家主席習近平的會晤，雙方預計就人工智慧監管、雙邊關稅及地緣安全交換意見，國際市場緊盯會議進展。",
+      "en": "The Group of 20 leaders summit is set to convene in Florida, bringing together global heads of state for critical discussions on the world economy. High on the agenda is a bilateral meeting between US President Donald Trump and Chinese President Xi Jinping, with talks expected to touch upon artificial intelligence governance, trade tariffs, and regional security.",
+      "source": "BBC, The Guardian"
     },
     {
       "id": "intl-5",
       "number": 5,
-      "title_zh": "美議員聽證後批輝達晶片管制漏洞 外媒指美擬限制量子運算技術出口",
-      "title_en": "U.S. lawmaker criticizes Nvidia over chip curbs as Washington weighs quantum export limits",
-      "zh": "美國聯邦眾議員高特海默在國會閉門聽證會後，批評輝達執行長黃仁勳在先進晶片出口議題上將利益置於國家之上，呼籲修補管制漏洞。與此同時，彭博報導美國政府正研擬對量子運算技術實施新的出口管制，Google與IBM等業者備受關注。",
-      "en": "Following a closed-door congressional briefing, U.S. Representative Josh Gottheimer criticized Nvidia CEO Jensen Huang over export control loopholes, alleging the company put profit ahead of national security. Meanwhile, Bloomberg reported that Washington is preparing export curbs on quantum computing technology, affecting firms such as Alphabet and IBM.",
-      "source": "中央社 CNA / Bloomberg"
+      "title_zh": "基輔遭俄軍無人機密集打擊 外交機構面臨安全威脅",
+      "title_en": "Kyiv Endures Intensified Russian Strikes Damaging Embassies and Infrastructure",
+      "zh": "俄羅斯近期加大對烏克蘭首都基輔的飛彈與噴射無人機空襲力度，導致部分外國使館建物受損，市區生活陷入高度警戒。儘管烏軍在部分前線發起反擊，但俄方持續針對能源電網進行飽和攻擊，使當地寒冬民生面臨嚴峻考驗。",
+      "en": "Russia has stepped up missile and jet-powered drone strikes against central Kyiv, causing structural damage to foreign diplomatic missions and power infrastructure. While Ukrainian forces have attempted to counterattack along parts of the frontline, recurring attacks on heating and power systems continue to pose severe hardships as winter sets in.",
+      "source": "NPR World, Reuters"
     },
     {
       "id": "intl-6",
       "number": 6,
-      "title_zh": "Anthropic將入列那斯達克100指數 OpenAI傳營收落後並推新模型強化安全",
-      "title_en": "Anthropic to join Nasdaq 100 on Dec. 21 as OpenAI addresses security and revenue",
-      "zh": "那斯達克交易所宣布人工智慧公司Anthropic將於12月21日開盤前正式納入那斯達克100指數，預料將吸引被動型基金買盤進駐。另一方面，外媒報導OpenAI上月營收低於預期並於上海設立子公司，同時推出新模型以防範AI威脅數位加密防線。",
-      "en": "Nasdaq announced that artificial intelligence firm Anthropic will join the Nasdaq 100 index before markets open on December 21 alongside four other newcomers, a move expected to draw billions in passive fund inflows. Meanwhile, OpenAI reportedly missed revenue targets last month and set up a Shanghai subsidiary while releasing a new model focused on defending encryption.",
-      "source": "Bloomberg / 中央社 CNA"
+      "title_zh": "日本通過新法維持男系繼承 愛子公主無法繼位引發爭議",
+      "title_en": "New Japanese Legislation Reaffirms Male-Only Imperial Succession",
+      "zh": "日本國會通過最新皇室規範法律，明定皇位繼承權維持父系男系血統，使備受民眾愛戴的愛子公主無緣繼承大統。這項修法在日本國內引發不同意見的集會抗議，女性繼承權與皇室血脈延續議題再度成為社會辯論核心。",
+      "en": "Japan's parliament has adopted new legislation reinforcing strict male-only succession for the Chrysanthemum Throne, effectively barring Princess Aiko, the only child of Emperor Naruhito, from reigning. The decision has sparked peaceful demonstrations from public supporters advocating for female imperial succession amidst concerns over the shrinking size of the imperial family.",
+      "source": "NPR World"
     },
     {
       "id": "intl-7",
       "number": 7,
-      "title_zh": "油價跌至8月初以來最低 華爾街科技股反彈暫止全球股市拋售潮",
-      "title_en": "Wall Street halts global sell-off as oil drops to four-month low and AI shares stabilize",
-      "zh": "受市場交易清淡與供應評估影響，國際油價跌至今年8月初以來最低水準，緩解部分通膨壓力。美股科技股隨後跌深反彈、多數指數收紅，暫時止住全球股市連日拋售潮；不過歐洲股市因英國經濟成長停滯而持續承壓收黑。",
-      "en": "Wall Street halted a global equity sell-off as oil prices slid to their lowest level since early August and beaten-down AI and tech shares stabilized. In contrast, European stocks closed lower under pressure from stagnant economic growth data in the United Kingdom.",
-      "source": "AP News / 中央社 CNA"
+      "title_zh": "海地黑幫衝突加劇 國際維和部隊緊急疏散數千居民",
+      "title_en": "International Forces Evacuate Thousands as Gang Battles Escalate in Haiti",
+      "zh": "海地首都太子港周邊城鎮近日再度爆發國際安全部隊與當地黑幫的激烈武裝交火。在聯合國支持的安全部隊護送下，當局已緊急協助數千名婦女與兒童撤離戰火重災區，並設立臨時收容所提供糧食與醫療照護。",
+      "en": "Intense urban warfare between multinational security personnel and armed criminal gangs near Haiti's capital of Port-au-Prince has forced the emergency evacuation of thousands of residents. International forces escorted vulnerable families out of embattled districts to temporary shelters, providing essential food and emergency medical assistance.",
+      "source": "Al Jazeera, Reuters"
     },
     {
       "id": "intl-8",
       "number": 8,
-      "title_zh": "美國馬里蘭州失業保險系統遭網攻癱瘓 州長宣布進入緊急狀態",
-      "title_en": "Maryland becomes first U.S. state to declare emergency over agency cyberattack",
-      "zh": "美國馬里蘭州政府的失業保險系統遭到嚴重網路攻擊被迫離線，州長摩爾宣布全州進入緊急狀態以調動資安資源應變。這是美國史上首次有州政府針對機構遭網攻發布緊急狀態，凸顯各州網路防護經費縮減後的資安隱憂。",
-      "en": "Maryland Governor Wes Moore declared a state of emergency after a cyberattack knocked the state's unemployment insurance portal offline. Maryland is the first U.S. state to invoke emergency powers over cyberattacks targeting government agencies, amid growing concern over reduced federal web security grants.",
-      "source": "AP News / 中央社 CNA"
+      "title_zh": "加拿大與印度完成貿易談判 將削減絕大多數雙邊關稅",
+      "title_en": "Canada and India Conclude Major Trade Accord to Cut Bilateral Tariffs",
+      "zh": "加拿大與印度政府正式宣布完成雙邊全面貿易協定談判，雙方同意削減或完全取消大部分進出口商品的關稅障礙。這項突破性協定預計將顯著推動兩國在農業、高科技以及清潔能源領域的雙向貿易投資合作。",
+      "en": "The governments of Canada and India have successfully concluded negotiations on a comprehensive trade agreement aimed at eliminating or lowering the vast majority of bilateral tariffs. Officials expect the milestone deal to significantly expand commercial ties across agriculture, high technology, and renewable energy sectors.",
+      "source": "BBC World"
     },
     {
       "id": "intl-9",
       "number": 9,
-      "title_zh": "印度總理莫迪逾10年首訪加拿大 會晤卡尼力拚敲定全面貿易協定",
-      "title_en": "India's Modi visits Canada after over a decade, aiming to finalize CEPA trade deal",
-      "zh": "印度總理莫迪展開逾十年來首度對加拿大的訪問，並在多倫多僑界集會上強調印加關係迎來新動能。莫迪今日將在渥太華與加拿大總理卡尼會談，雙方力拚敲定全面經濟夥伴協定，並深化能源、關鍵礦產與國防科技合作。",
-      "en": "Indian Prime Minister Narendra Modi is in Canada on his first visit in more than a decade, hailing a new era in ties two years after diplomatic expulsions. Modi meets Canadian Prime Minister Mark Carney in Ottawa today as both sides seek to finalize a Comprehensive Economic Partnership Agreement and expand energy and critical minerals cooperation.",
-      "source": "AP News / The Hindu"
+      "title_zh": "美國參議院通過臨時撥款法案 化解聯邦政府停擺危機",
+      "title_en": "US Senate Passes Spending Measure to Prevent Federal Government Shutdown",
+      "zh": "美國聯邦參議院在最後期限前順利通過短期綜合預算撥款法案，成功避免政府機構因資金耗盡而關門停擺。美國總統川普隨後證實已簽署法案，確保各聯邦部門與軍事設施在未來數月維持正常運作。",
+      "en": "The United States Senate passed a crucial short-term government funding bill just ahead of the midnight deadline, successfully averting a disruptive federal shutdown. President Donald Trump confirmed the enactment of the measure, guaranteeing that federal agencies, public services, and military operations remain funded in the months ahead.",
+      "source": "BBC World"
     },
     {
       "id": "intl-10",
       "number": 10,
-      "title_zh": "美國密爾瓦基清真寺發生針對穆斯林槍擊案 釀死傷後19歲嫌犯身亡",
-      "title_en": "Targeted shooting at Milwaukee mosque kills 1, wounds 1; 19-year-old suspect dead",
-      "zh": "美國威斯康辛州密爾瓦基一間清真寺發生槍擊事件，警方定調為鎖定穆斯林社群的針對性攻擊，事件造成一人死亡、一人受傷，19歲嫌犯隨後身亡。警方正調查網路流傳的疑似犯嫌直播畫面，並加強當地宗教場所維安。",
-      "en": "Police in Milwaukee say a 19-year-old gunman carried out a targeted attack at a local mosque, killing one person and wounding another before dying at the scene. Authorities are investigating disturbing livestream footage linked to the suspect and have stepped up patrols around houses of worship.",
-      "source": "AP News / 中央社 CNA"
+      "title_zh": "比利時預算協商破局 總理德韋弗宣布請辭",
+      "title_en": "Belgian Prime Minister Bart De Wever Resigns After Budget Talks Collapse",
+      "zh": "比利時總理巴特德韋弗因執政聯盟在國家財政赤字削減方案上無法達成共識，正式宣布辭職。比利時政壇陷入新一輪內閣重組與國會協商，外界關注若僵局持續，該國可能面臨提前舉行國會大選的政治風險。",
+      "en": "Belgian Prime Minister Bart De Wever has tendered his resignation following months of deadlocked negotiations over national budget reforms and deficit reduction. The collapse of talks thrusts the European nation into political uncertainty, with observers warning that failure to form a new coalition could lead to snap parliamentary elections.",
+      "source": "BBC World"
     }
   ],
   "closing": {
-    "zh": "以上就是今天2026年12月12日星期六的早安雙語新聞播報，感謝您的收聽，祝您有個愉快順心的週末假期，我們明天早上見。",
-    "en": "That wraps up today's Daily Bilingual News Broadcast for Saturday, December 12, 2026. Thank you for listening, have a wonderful weekend, and we will see you again tomorrow morning."
+    "zh": "以上是今天的台英雙語晨間新聞。提醒您，今天入夜後鋒面報到，出門請記得攜帶雨具並注意保暖。感謝您的收聽，祝您有個美好平安的週日。",
+    "en": "That concludes today's Taiwan Daily Bilingual Morning News Broadcast. Remember to keep an umbrella and a warm coat handy as a cold front arrives tonight. Thank you for listening, and have a safe and wonderful Sunday."
   }
 }

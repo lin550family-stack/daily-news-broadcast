@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-12",
-  "audio_url": "audio/2026-12-12.mp3",
-  "duration": 1299.308,
+  "date": "2026-12-13",
+  "audio_url": "audio/2026-12-13.mp3",
+  "duration": 1198.172,
   "zh_voice": "zh-TW-HsiaoChenNeural",
   "en_voice": "en-US-AriaNeural",
-  "generated_at": "2026-12-13T11:13:27Z",
+  "generated_at": "2026-12-13T11:42:12Z",
   "chapters": [
     {
       "index": 0,
@@ -14,10 +14,10 @@
       "section": "opening",
       "lang": "zh",
       "badge": "開場白 · 中文",
-      "title": "2026-12-12 星期六 晨間播報",
+      "title": "2026-12-13 星期日 晨間播報",
       "start": 0.0,
-      "end": 20.904,
-      "duration": 20.904
+      "end": 14.16,
+      "duration": 14.16
     },
     {
       "index": 1,
@@ -26,10 +26,10 @@
       "section": "opening",
       "lang": "en",
       "badge": "Opening · English",
-      "title": "2026-12-12 Saturday Morning Briefing",
-      "start": 21.254,
-      "end": 41.558,
-      "duration": 20.304
+      "title": "2026-12-13 Sunday Morning Briefing",
+      "start": 14.51,
+      "end": 29.654,
+      "duration": 15.144
     },
     {
       "index": 2,
@@ -39,8 +39,8 @@
       "lang": "zh",
       "badge": "台灣頭條導言",
       "title": "台灣 10 大頭條新聞",
-      "start": 42.258,
-      "end": 46.674,
+      "start": 30.354,
+      "end": 34.77,
       "duration": 4.416
     },
     {
@@ -51,8 +51,8 @@
       "lang": "en",
       "badge": "Taiwan Intro",
       "title": "Top 10 Taiwan Headlines",
-      "start": 47.024,
-      "end": 51.104,
+      "start": 35.12,
+      "end": 39.2,
       "duration": 4.08
     },
     {
@@ -62,10 +62,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #1 · 中文",
-      "title": "台灣智慧國家行動方案出爐 未來10年公私協力投入千億美元建2GW算力",
-      "start": 51.804,
-      "end": 88.908,
-      "duration": 37.104
+      "title": "雙城論壇先遣團抵台踩點 本周三正式登場",
+      "start": 39.9,
+      "end": 65.412,
+      "duration": 25.512
     },
     {
       "index": 5,
@@ -74,10 +74,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #1 · English",
-      "title": "Taiwan unveils Smart Nation Action Plan with 100 billion dollar 2GW AI compute push",
-      "start": 89.258,
-      "end": 122.858,
-      "duration": 33.6
+      "title": "Taipei-Shanghai Twin-City Forum Advance Team Arrives in Taiwan",
+      "start": 65.762,
+      "end": 90.482,
+      "duration": 24.72
     },
     {
       "index": 6,
@@ -86,10 +86,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #2 · 中文",
-      "title": "台股單週重挫逾4100點失守3萬7大關 上市公司市值蒸發逾13兆元",
-      "start": 123.558,
-      "end": 160.182,
-      "duration": 36.624
+      "title": "今晚鋒面通過轉濕涼 明日北台灣驟降近10度",
+      "start": 91.182,
+      "end": 117.822,
+      "duration": 26.64
     },
     {
       "index": 7,
@@ -98,10 +98,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #2 · English",
-      "title": "TAIEX drops over 4,100 points in a week, wiping out NT$13.5 trillion in market value",
-      "start": 160.532,
-      "end": 202.388,
-      "duration": 41.856
+      "title": "Cold Front Arrives Tonight, North Taiwan Temperatures to Drop by 10 Degrees",
+      "start": 118.172,
+      "end": 144.236,
+      "duration": 26.064
     },
     {
       "index": 8,
@@ -110,10 +110,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #3 · 中文",
-      "title": "先進半導體需求暢旺 新竹科學園區明年營業額挑戰2.95兆元",
-      "start": 203.088,
-      "end": 234.624,
-      "duration": 31.536
+      "title": "賴清德宴請九合一落選戰將 勉勵持續深耕基層",
+      "start": 144.936,
+      "end": 173.04,
+      "duration": 28.104
     },
     {
       "index": 9,
@@ -122,10 +122,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #3 · English",
-      "title": "Hsinchu Science Park targets NT$2.95 trillion revenue in 2027 on AI chip demand",
-      "start": 234.974,
-      "end": 269.15,
-      "duration": 34.176
+      "title": "President Lai Hosts Defeated Election Candidates, Urging Deep Local Engagement",
+      "start": 173.39,
+      "end": 203.99,
+      "duration": 30.6
     },
     {
       "index": 10,
@@ -134,10 +134,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #4 · 中文",
-      "title": "助攻淨零轉型 台灣碳排放交易ETS試行平台正式啟動",
-      "start": 269.85,
-      "end": 298.626,
-      "duration": 28.776
+      "title": "輝達禁運高階晶片疑流向中企 美出口管制受矚目",
+      "start": 204.69,
+      "end": 230.946,
+      "duration": 26.256
     },
     {
       "index": 11,
@@ -146,10 +146,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #4 · English",
-      "title": "Taiwan launches pilot emissions trading platform ahead of 2027 carbon auctions",
-      "start": 298.976,
-      "end": 325.352,
-      "duration": 26.376
+      "title": "Prohibited Nvidia AI Chips Reportedly Reach Chinese Firms, Raising Scrutiny",
+      "start": 231.296,
+      "end": 258.176,
+      "duration": 26.88
     },
     {
       "index": 12,
@@ -158,10 +158,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #5 · 中文",
-      "title": "三班護病比正式入法 醫學中心2027年5月率先上路",
-      "start": 326.052,
-      "end": 356.172,
-      "duration": 30.12
+      "title": "被動元件龍頭國巨股價重挫 散戶套牢引發市場討論",
+      "start": 258.876,
+      "end": 284.748,
+      "duration": 25.872
     },
     {
       "index": 13,
@@ -170,10 +170,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #5 · English",
-      "title": "Three-shift nurse-to-patient ratios written into law, starting May 2027",
-      "start": 356.522,
-      "end": 383.93,
-      "duration": 27.408
+      "title": "Yageo Stock Slump Leaves Many Retail Investors Trapped",
+      "start": 285.098,
+      "end": 311.09,
+      "duration": 25.992
     },
     {
       "index": 14,
@@ -182,10 +182,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #6 · 中文",
-      "title": "強化後備戰力 國防部2027年起取消教召間隔改為連續4年",
-      "start": 384.63,
-      "end": 413.382,
-      "duration": 28.752
+      "title": "華航因應消費習慣與減碳 研議停售機上免稅品",
+      "start": 311.79,
+      "end": 339.102,
+      "duration": 27.312
     },
     {
       "index": 15,
@@ -194,10 +194,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #6 · English",
-      "title": "Defense Ministry to require 4 consecutive years of reservist training from 2027",
-      "start": 413.732,
-      "end": 442.58,
-      "duration": 28.848
+      "title": "China Airlines Plans to Phase Out In-Flight Duty-Free Sales to Cut Carbon",
+      "start": 339.452,
+      "end": 368.756,
+      "duration": 29.304
     },
     {
       "index": 16,
@@ -206,10 +206,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #7 · 中文",
-      "title": "外交部祝賀以色列新總理上任 並重申持續深化台灣與立陶宛合作",
-      "start": 443.28,
-      "end": 472.896,
-      "duration": 29.616
+      "title": "三班護病比明年5月分階上路 護理團體質疑跳票",
+      "start": 369.456,
+      "end": 398.208,
+      "duration": 28.752
     },
     {
       "index": 17,
@@ -218,10 +218,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #7 · English",
-      "title": "Taiwan greets new Israeli government, defends investment record with Lithuania",
-      "start": 473.246,
-      "end": 503.51,
-      "duration": 30.264
+      "title": "Phased Implementation of Nurse-to-Patient Ratios Sparks Union Criticism",
+      "start": 398.558,
+      "end": 429.278,
+      "duration": 30.72
     },
     {
       "index": 18,
@@ -230,10 +230,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #8 · 中文",
-      "title": "花蓮縣長選舉重新計票完成 雲林縣長驗票作業持續推進",
-      "start": 504.21,
-      "end": 531.474,
-      "duration": 27.264
+      "title": "北市推雙軌快篩補助 學生疑似食物中毒最高補助2千",
+      "start": 429.978,
+      "end": 456.018,
+      "duration": 26.04
     },
     {
       "index": 19,
@@ -242,10 +242,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #8 · English",
-      "title": "Hualien magistrate vote recount concludes as Yunlin recount nears completion",
-      "start": 531.824,
-      "end": 559.448,
-      "duration": 27.624
+      "title": "Taipei City Launches Rapid Screening Subsidies for Suspected Food Poisoning",
+      "start": 456.368,
+      "end": 481.712,
+      "duration": 25.344
     },
     {
       "index": 20,
@@ -254,10 +254,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #9 · 中文",
-      "title": "台北大巨蛋五大園區設施到位拚明年700萬人次 虎航增飛日本鳥取岡山",
-      "start": 560.148,
-      "end": 588.156,
-      "duration": 28.008
+      "title": "民進黨示警赴陸辦身分證3大風險 籲勿犧牲安全自由",
+      "start": 482.412,
+      "end": 510.732,
+      "duration": 28.32
     },
     {
       "index": 21,
@@ -266,10 +266,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #9 · English",
-      "title": "Taipei Dome marks full opening eyeing 7 million visits; Tigerair adds Japan flights",
-      "start": 588.506,
-      "end": 616.514,
-      "duration": 28.008
+      "title": "DPP Warns Citizens of Risks in Applying for Chinese Identity Documents",
+      "start": 511.082,
+      "end": 541.01,
+      "duration": 29.928
     },
     {
       "index": 22,
@@ -278,10 +278,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #10 · 中文",
-      "title": "氣象署發布北海岸與宜蘭豪雨特報 雙子座流星雨14日晚間迎極大期",
-      "start": 617.214,
-      "end": 648.462,
-      "duration": 31.248
+      "title": "新北耶誕城演唱會熱鬧開唱 巨星接力掀高潮",
+      "start": 541.71,
+      "end": 566.238,
+      "duration": 24.528
     },
     {
       "index": 23,
@@ -290,10 +290,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #10 · English",
-      "title": "Heavy rain advisory issued for northern Taiwan; Geminids peak on Dec. 14",
-      "start": 648.812,
-      "end": 678.884,
-      "duration": 30.072
+      "title": "New Taipei Christmas Star Concert Lights Up the Weekend with Pop Lineup",
+      "start": 566.588,
+      "end": 593.516,
+      "duration": 26.928
     },
     {
       "index": 24,
@@ -303,8 +303,8 @@
       "lang": "zh",
       "badge": "國際頭條導言",
       "title": "國際 10 大頭條新聞",
-      "start": 679.584,
-      "end": 683.976,
+      "start": 594.216,
+      "end": 598.608,
       "duration": 4.392
     },
     {
@@ -315,8 +315,8 @@
       "lang": "en",
       "badge": "World Intro",
       "title": "Top 10 International Headlines",
-      "start": 684.326,
-      "end": 688.91,
+      "start": 598.958,
+      "end": 603.542,
       "duration": 4.584
     },
     {
@@ -326,10 +326,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #1 · 中文",
-      "title": "川普稱普丁同意新年假期俄烏停火 並敲定3404名戰俘交換協議",
-      "start": 689.61,
-      "end": 722.562,
-      "duration": 32.952
+      "title": "塞爾維亞軍工廠連環大爆炸 釀13死近1800傷",
+      "start": 604.242,
+      "end": 633.546,
+      "duration": 29.304
     },
     {
       "index": 27,
@@ -338,10 +338,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #1 · English",
-      "title": "Trump says Putin agreed to holiday truce in Ukraine and 3,404-prisoner swap",
-      "start": 722.912,
-      "end": 755.24,
-      "duration": 32.328
+      "title": "Devastating Explosions at Serbian Munitions Factory Leave 13 Dead, Hundreds Injured",
+      "start": 633.896,
+      "end": 664.04,
+      "duration": 30.144
     },
     {
       "index": 28,
@@ -350,10 +350,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #2 · 中文",
-      "title": "歐盟對俄羅斯第22輪制裁達成共識 涵蓋金融軍事與入境限制",
-      "start": 755.94,
-      "end": 785.604,
-      "duration": 29.664
+      "title": "梁傑財遇害案引發全美反響 上百城市集會悼念討公道",
+      "start": 664.74,
+      "end": 692.82,
+      "duration": 28.08
     },
     {
       "index": 29,
@@ -362,10 +362,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #2 · English",
-      "title": "EU envoys agree on 22nd Russia sanctions package targeting finance and fighters",
-      "start": 785.954,
-      "end": 814.85,
-      "duration": 28.896
+      "title": "Nationwide Rallies Across US Demand Justice for Slain Asian-American Chef",
+      "start": 693.17,
+      "end": 721.226,
+      "duration": 28.056
     },
     {
       "index": 30,
@@ -374,10 +374,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #3 · 中文",
-      "title": "美國參議院通過臨時撥款法案 聯邦政府明年3月19日前可免停擺",
-      "start": 815.55,
-      "end": 841.974,
-      "duration": 26.424
+      "title": "以色列新總理艾森科特就職 特拉維夫挺反兩派集會對峙",
+      "start": 721.926,
+      "end": 751.23,
+      "duration": 29.304
     },
     {
       "index": 31,
@@ -386,10 +386,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #3 · English",
-      "title": "U.S. Senate passes stopgap funding bill to avert government shutdown until March",
-      "start": 842.324,
-      "end": 865.604,
-      "duration": 23.28
+      "title": "New Israeli PM Eisenkot Takes Office Amid Competing Protests in Tel Aviv",
+      "start": 751.58,
+      "end": 782.348,
+      "duration": 30.768
     },
     {
       "index": 32,
@@ -398,10 +398,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #4 · 中文",
-      "title": "川普邀請以色列新總理艾森科特訪白宮 雙方尋求修補雙邊關係",
-      "start": 866.304,
-      "end": 894.072,
-      "duration": 27.768
+      "title": "美國G20峰會即將召開 川習互動與貿易議題成焦點",
+      "start": 783.048,
+      "end": 809.976,
+      "duration": 26.928
     },
     {
       "index": 33,
@@ -410,10 +410,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #4 · English",
-      "title": "Trump invites new Israeli PM Gadi Eisenkot to White House to mend ties",
-      "start": 894.422,
-      "end": 921.446,
-      "duration": 27.024
+      "title": "US Hosts G20 Leaders Summit with Trump-Xi Talks and Trade in Focus",
+      "start": 810.326,
+      "end": 839.15,
+      "duration": 28.824
     },
     {
       "index": 34,
@@ -422,10 +422,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #5 · 中文",
-      "title": "美議員聽證後批輝達晶片管制漏洞 外媒指美擬限制量子運算技術出口",
-      "start": 922.146,
-      "end": 952.242,
-      "duration": 30.096
+      "title": "基輔遭俄軍無人機密集打擊 外交機構面臨安全威脅",
+      "start": 839.85,
+      "end": 867.45,
+      "duration": 27.6
     },
     {
       "index": 35,
@@ -434,10 +434,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #5 · English",
-      "title": "U.S. lawmaker criticizes Nvidia over chip curbs as Washington weighs quantum export limits",
-      "start": 952.592,
-      "end": 983.864,
-      "duration": 31.272
+      "title": "Kyiv Endures Intensified Russian Strikes Damaging Embassies and Infrastructure",
+      "start": 867.8,
+      "end": 895.568,
+      "duration": 27.768
     },
     {
       "index": 36,
@@ -446,10 +446,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #6 · 中文",
-      "title": "Anthropic將入列那斯達克100指數 OpenAI傳營收落後並推新模型強化安全",
-      "start": 984.564,
-      "end": 1015.812,
-      "duration": 31.248
+      "title": "日本通過新法維持男系繼承 愛子公主無法繼位引發爭議",
+      "start": 896.268,
+      "end": 922.764,
+      "duration": 26.496
     },
     {
       "index": 37,
@@ -458,10 +458,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #6 · English",
-      "title": "Anthropic to join Nasdaq 100 on Dec. 21 as OpenAI addresses security and revenue",
-      "start": 1016.162,
-      "end": 1049.138,
-      "duration": 32.976
+      "title": "New Japanese Legislation Reaffirms Male-Only Imperial Succession",
+      "start": 923.114,
+      "end": 952.49,
+      "duration": 29.376
     },
     {
       "index": 38,
@@ -470,10 +470,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #7 · 中文",
-      "title": "油價跌至8月初以來最低 華爾街科技股反彈暫止全球股市拋售潮",
-      "start": 1049.838,
-      "end": 1078.662,
-      "duration": 28.824
+      "title": "海地黑幫衝突加劇 國際維和部隊緊急疏散數千居民",
+      "start": 953.19,
+      "end": 979.23,
+      "duration": 26.04
     },
     {
       "index": 39,
@@ -482,10 +482,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #7 · English",
-      "title": "Wall Street halts global sell-off as oil drops to four-month low and AI shares stabilize",
-      "start": 1079.012,
-      "end": 1103.396,
-      "duration": 24.384
+      "title": "International Forces Evacuate Thousands as Gang Battles Escalate in Haiti",
+      "start": 979.58,
+      "end": 1007.876,
+      "duration": 28.296
     },
     {
       "index": 40,
@@ -494,10 +494,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #8 · 中文",
-      "title": "美國馬里蘭州失業保險系統遭網攻癱瘓 州長宣布進入緊急狀態",
-      "start": 1104.096,
-      "end": 1131.96,
-      "duration": 27.864
+      "title": "加拿大與印度完成貿易談判 將削減絕大多數雙邊關稅",
+      "start": 1008.576,
+      "end": 1034.472,
+      "duration": 25.896
     },
     {
       "index": 41,
@@ -506,10 +506,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #8 · English",
-      "title": "Maryland becomes first U.S. state to declare emergency over agency cyberattack",
-      "start": 1132.31,
-      "end": 1158.59,
-      "duration": 26.28
+      "title": "Canada and India Conclude Major Trade Accord to Cut Bilateral Tariffs",
+      "start": 1034.822,
+      "end": 1061.438,
+      "duration": 26.616
     },
     {
       "index": 42,
@@ -518,10 +518,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #9 · 中文",
-      "title": "印度總理莫迪逾10年首訪加拿大 會晤卡尼力拚敲定全面貿易協定",
-      "start": 1159.29,
-      "end": 1187.826,
-      "duration": 28.536
+      "title": "美國參議院通過臨時撥款法案 化解聯邦政府停擺危機",
+      "start": 1062.138,
+      "end": 1087.578,
+      "duration": 25.44
     },
     {
       "index": 43,
@@ -530,10 +530,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #9 · English",
-      "title": "India's Modi visits Canada after over a decade, aiming to finalize CEPA trade deal",
-      "start": 1188.176,
-      "end": 1217.96,
-      "duration": 29.784
+      "title": "US Senate Passes Spending Measure to Prevent Federal Government Shutdown",
+      "start": 1087.928,
+      "end": 1114.88,
+      "duration": 26.952
     },
     {
       "index": 44,
@@ -542,10 +542,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #10 · 中文",
-      "title": "美國密爾瓦基清真寺發生針對穆斯林槍擊案 釀死傷後19歲嫌犯身亡",
-      "start": 1218.66,
-      "end": 1247.748,
-      "duration": 29.088
+      "title": "比利時預算協商破局 總理德韋弗宣布請辭",
+      "start": 1115.58,
+      "end": 1140.924,
+      "duration": 25.344
     },
     {
       "index": 45,
@@ -554,10 +554,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #10 · English",
-      "title": "Targeted shooting at Milwaukee mosque kills 1, wounds 1; 19-year-old suspect dead",
-      "start": 1248.098,
-      "end": 1273.322,
-      "duration": 25.224
+      "title": "Belgian Prime Minister Bart De Wever Resigns After Budget Talks Collapse",
+      "start": 1141.274,
+      "end": 1167.962,
+      "duration": 26.688
     },
     {
       "index": 46,
@@ -567,9 +567,9 @@
       "lang": "zh",
       "badge": "結語 · 中文",
       "title": "今日新聞播報結語",
-      "start": 1274.022,
-      "end": 1286.526,
-      "duration": 12.504
+      "start": 1168.662,
+      "end": 1183.326,
+      "duration": 14.664
     },
     {
       "index": 47,
@@ -579,9 +579,9 @@
       "lang": "en",
       "badge": "Closing · English",
       "title": "Broadcast Sign-Off",
-      "start": 1286.876,
-      "end": 1299.308,
-      "duration": 12.432
+      "start": 1183.676,
+      "end": 1198.172,
+      "duration": 14.496
     }
   ]
 }

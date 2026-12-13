@@ -1,7 +1,17 @@
 {
-  "latest": "2026-12-12",
-  "updated_at": "2026-12-12T07:05:46Z",
+  "latest": "2026-12-13",
+  "updated_at": "2026-12-13T11:41:33Z",
   "dates": [
+    {
+      "date": "2026-12-13",
+      "weekday_zh": "星期日",
+      "weekday_en": "Sunday",
+      "taiwan_count": 10,
+      "international_count": 10,
+      "lead_zh": "雙城論壇先遣團抵台踩點 本周三正式登場",
+      "lead_en": "Taipei-Shanghai Twin-City Forum Advance Team Arrives in Taiwan",
+      "generated_at": "2026-12-13T19:39:42+08:00"
+    },
     {
       "date": "2026-12-12",
       "weekday_zh": "星期六",

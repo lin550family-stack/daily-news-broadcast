@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-12-13T19:39:42+08:00",
+  "weekday_zh": "星期日",
+  "weekday_en": "Sunday",
+  "opening": {
+    "zh": "大家早安，今天是2026年12月13日星期日。歡迎收聽今天的台英雙語晨間新聞，帶您快速掌握過去24小時台灣與全球的重要焦點。",
+    "en": "Good morning. Today is Sunday, December 13th, 2026. Welcome to your Taiwan Daily Bilingual Morning News Broadcast, bringing you the top domestic and international stories over the past 24 hours."
+  },
+  "taiwan": [
+    {
+      "id": "tw-1",
+      "number": 1,
+      "title_zh": "雙城論壇先遣團抵台踩點 本周三正式登場",
+      "title_en": "Taipei-Shanghai Twin-City Forum Advance Team Arrives in Taiwan",
+      "zh": "台北與上海雙城論壇即將於本周三登場，上海先遣團今天抵達台灣進行準備，下午陸續前往市立動物園及民生水資源中心踩點。本次行程由上海台辦聯絡處官員率隊，兩岸交流與國安互動動向備受各界關注。",
+      "en": "An advance delegation from Shanghai has arrived in Taipei ahead of the upcoming Taipei-Shanghai Twin-City Forum scheduled for Wednesday. The delegation toured the Taipei Zoo and a local water resource center, as cross-strait observers closely monitor the official interactions and security protocols.",
+      "source": "UDN, 公視新聞"
+    },
+    {
+      "id": "tw-2",
+      "number": 2,
+      "title_zh": "今晚鋒面通過轉濕涼 明日北台灣驟降近10度",
+      "title_en": "Cold Front Arrives Tonight, North Taiwan Temperatures to Drop by 10 Degrees",
+      "zh": "中央氣象署表示，今天白天各地溫暖穩定，但入夜後隨著鋒面接近，中部以北將轉為有雨天氣。明日東北季風增強，北台灣氣溫將驟降近10度，未來一週預計有三波冷空氣接力報到，週末更有機會迎來入冬首波大陸冷氣團。",
+      "en": "The Central Weather Administration reports that pleasant daytime conditions will give way to rain in central and northern Taiwan tonight as a cold front moves in. Temperatures in northern Taiwan are forecast to plunge by nearly 10 degrees Celsius on Monday, marking the start of three successive cold air masses this coming week.",
+      "source": "公視新聞, UDN"
+    },
+    {
+      "id": "tw-3",
+      "number": 3,
+      "title_zh": "賴清德宴請九合一落選戰將 勉勵持續深耕基層",
+      "title_en": "President Lai Hosts Defeated Election Candidates, Urging Deep Local Engagement",
+      "zh": "民進黨主席暨總統賴清德近日宴請沈伯洋等19位九合一選舉落選人，肯定大家在選戰中的辛勞與表現。賴清德強調黨中央將全力協助優秀人才持續深耕基層，沈伯洋則表示未來將專注於國防外交與台北服務，席間並未討論入閣議題。",
+      "en": "President and DPP Chairman Lai Ching-te hosted a dinner for 19 party candidates who were not elected in the recent local elections, praising their campaign efforts. Lai stressed that the party will support them in building long-term grassroots ties, while lawmaker Puma Shen noted he will remain focused on defense, diplomacy, and local community service rather than cabinet positions.",
+      "source": "自由時報, 中央廣播電臺"
+    },
+    {
+      "id": "tw-4",
+      "number": 4,
+      "title_zh": "輝達禁運高階晶片疑流向中企 美出口管制受矚目",
+      "title_en": "Prohibited Nvidia AI Chips Reportedly Reach Chinese Firms, Raising Scrutiny",
+      "zh": "外媒與產業報告指出，輝達受美國管制的先進AI晶片疑透過東南亞轉運偽裝，流入至少6家中國企業手中。該事件引發國際對高科技出口防線漏洞的廣泛討論，相關台廠供應鏈與經銷合規情況也成為市場焦點。",
+      "en": "Recent reports indicate that prohibited advanced Nvidia AI chips have allegedly been smuggled to at least six Chinese firms through Southeast Asian transit routes. The revelations have triggered renewed scrutiny over loopholes in US export controls and placed heightened attention on compliance within Taiwan's tech supply chain.",
+      "source": "自由財經, 經濟日報"
+    },
+    {
+      "id": "tw-5",
+      "number": 5,
+      "title_zh": "被動元件龍頭國巨股價重挫 散戶套牢引發市場討論",
+      "title_en": "Yageo Stock Slump Leaves Many Retail Investors Trapped",
+      "zh": "被動元件大廠國巨近期股價跌幅顯著，半年內股東人數暴增逾45萬人，顯示不少散戶逢低進場承接卻面臨套牢窘境。財經專家分析，投資人面對高槓桿或劇烈修正個股應嚴控風險，切勿盲目猜測底部。",
+      "en": "Passive component giant Yageo has experienced a steep decline in share price, even as its shareholder base swelled by over 450,000 retail investors looking to buy the dip. Financial analysts are cautioning the public against catching falling knives and advising strict risk management during intense market corrections.",
+      "source": "Yahoo股市, 今周刊"
+    },
+    {
+      "id": "tw-6",
+      "number": 6,
+      "title_zh": "華航因應消費習慣與減碳 研議停售機上免稅品",
+      "title_en": "China Airlines Plans to Phase Out In-Flight Duty-Free Sales to Cut Carbon",
+      "zh": "中華航空證實，因應旅客購物習慣轉移至線上以及航空減碳趨勢，正研議停止提供機艙內現貨免稅品銷售，最快預計明年1月正式推行。專家指出，減輕載重能有效降低航空燃油消耗，但長榮與星宇目前暫無跟進計畫。",
+      "en": "China Airlines has confirmed plans to phase out in-cabin duty-free merchandise sales as early as January, citing changing passenger purchasing habits and fuel-saving carbon reduction efforts. Aviation experts note that reducing onboard weight significantly lowers fuel burn, although rivals EVA Air and Starlux have no immediate plans to follow suit.",
+      "source": "公視新聞"
+    },
+    {
+      "id": "tw-7",
+      "number": 7,
+      "title_zh": "三班護病比明年5月分階上路 護理團體質疑跳票",
+      "title_en": "Phased Implementation of Nurse-to-Patient Ratios Sparks Union Criticism",
+      "zh": "衛福部公布三班護病比修正規定，醫學中心將於2027年5月率先施行，但區域及地區醫院則延後至2028年。護理團體批評原先全面入法的承諾跳票，且全院平均算法難以反映第一線缺工，衛福部則說明是考量各級醫院人力調配彈性。",
+      "en": "Taiwan's Ministry of Health and Welfare announced a phased schedule for mandatory nurse-to-patient ratios, beginning with medical centers in May 2027 while regional and community hospitals have been postponed to 2028. Nursing associations expressed disappointment over the delay and calculation methods, while the ministry defended the staggered timeline as necessary for workforce adjustment.",
+      "source": "公視新聞"
+    },
+    {
+      "id": "tw-8",
+      "number": 8,
+      "title_zh": "北市推雙軌快篩補助 學生疑似食物中毒最高補助2千",
+      "title_en": "Taipei City Launches Rapid Screening Subsidies for Suspected Food Poisoning",
+      "zh": "為防範校園食安風險，台北市教育局與衛生局推出雙軌快篩補助方案。未來學生若食用營養午餐後出現疑似食物中毒症狀，經醫師診斷完成指定檢驗，每人每案最高可獲得2000元實支實付醫療費用補助。",
+      "en": "To strengthen campus food safety, the Taipei City Government has unveiled a dual-track testing subsidy program for students. Under the scheme, students who suffer suspected food poisoning after eating school lunches can receive up to 2,000 New Taiwan dollars to cover doctor visits and diagnostic tests.",
+      "source": "公視新聞"
+    },
+    {
+      "id": "tw-9",
+      "number": 9,
+      "title_zh": "民進黨示警赴陸辦身分證3大風險 籲勿犧牲安全自由",
+      "title_en": "DPP Warns Citizens of Risks in Applying for Chinese Identity Documents",
+      "zh": "針對近期傳出有仲介誘使台灣民眾赴中國申領身分證件，民進黨發言團隊提醒國人注意法律、隱私與人身自由等三大風險。相關單位呼籲民眾提高警覺，切勿因短期福利或經商優惠，而失去台灣公民身分及受憲法保障的權利。",
+      "en": "Following reports of brokers encouraging Taiwanese citizens to register for Chinese resident identification cards, the ruling DPP warned the public of serious legal, privacy, and personal safety risks. Officials cautioned that trading Taiwanese citizenship rights and constitutional protections for short-term economic benefits carries severe legal consequences.",
+      "source": "中央社 CNA"
+    },
+    {
+      "id": "tw-10",
+      "number": 10,
+      "title_zh": "新北耶誕城演唱會熱鬧開唱 巨星接力掀高潮",
+      "title_en": "New Taipei Christmas Star Concert Lights Up the Weekend with Pop Lineup",
+      "zh": "一年一度的新北歡樂耶誕城巨星演唱會週末盛大登場，吸引數萬名民眾湧入市民廣場。包含人氣天團玖壹壹、盧廣仲及多組人氣偶像輪番登台演出，警方與交通局全面啟動疏導機制以維持周邊秩序。",
+      "en": "The annual New Taipei City Christmas Mega Concert brought tens of thousands of spectators to the Citizen Plaza this weekend. Featuring headline performances by popular hip-hop trio Nine One One and singer-songwriter Crowd Lu, local authorities rolled out extensive crowd management and public transit measures to ensure smooth operations.",
+      "source": "NOWnews今日新聞, 中央社 CNA"
+    }
+  ],
+  "international": [
+    {
+      "id": "intl-1",
+      "number": 1,
+      "title_zh": "塞爾維亞軍工廠連環大爆炸 釀13死近1800傷",
+      "title_en": "Devastating Explosions at Serbian Munitions Factory Leave 13 Dead, Hundreds Injured",
+      "zh": "塞爾維亞首都貝爾格勒近郊一間軍工炸藥廠發生嚴重連環爆炸，已造成至少13人死亡、近1800人受傷，周邊民宅震毀嚴重。塞爾維亞政府宣布全國哀悼三天，並緊急疏散數千名居民，當局正深入調查事故起因是否涉及安全疏失或人為破壞。",
+      "en": "A series of massive explosions tore through a munitions factory near the Serbian capital of Belgrade, killing at least 13 people and injuring nearly 1,800 others. The Serbian government has declared three days of national mourning and evacuated thousands of nearby residents while investigating whether the disaster was caused by procedural failure or sabotage.",
+      "source": "BBC World, The Guardian, Reuters"
+    },
+    {
+      "id": "intl-2",
+      "number": 2,
+      "title_zh": "梁傑財遇害案引發全美反響 上百城市集會悼念討公道",
+      "title_en": "Nationwide Rallies Across US Demand Justice for Slain Asian-American Chef",
+      "zh": "42歲華裔廚師梁傑財在紐約遇襲不幸身亡，引發亞裔社群與各族裔高度重視。全美超過80座城市於本週末同步舉辦紀念日集會與守夜活動，家屬已抵美準備後事，並呼籲全美社會嚴懲凶手、強化大眾交通與公共安全。",
+      "en": "The tragic beating death of 42-year-old Chinese immigrant chef Liang Jie Cai in New York has ignited widespread grief and anger across the United States. Rallies and vigils took place across more than 80 cities on Saturday as his newly arrived family members and community leaders called for accountability and systemic public safety reforms.",
+      "source": "BBC World, 公視新聞"
+    },
+    {
+      "id": "intl-3",
+      "number": 3,
+      "title_zh": "以色列新總理艾森科特就職 特拉維夫挺反兩派集會對峙",
+      "title_en": "New Israeli PM Eisenkot Takes Office Amid Competing Protests in Tel Aviv",
+      "zh": "隨著以色列新總理艾森科特正式接任並組建新政府，數千名支持者與反對派民眾在特拉維夫同日舉行大型集會。前總理納坦雅胡號召右翼支持者抗議新執政聯盟，人質家屬與和平團體則期盼新內閣能盡快促成被扣押人員獲釋並結束衝突。",
+      "en": "Following the inauguration of Israel's new government led by Prime Minister Gadi Eisenkot, thousands of competing protesters gathered on the streets of Tel Aviv. While right-wing demonstrators rallied in response to calls from former Prime Minister Benjamin Netanyahu, hostage families and reform advocates expressed hope that the new leadership could secure the return of captives and stabilize the region.",
+      "source": "The New York Times, 中央社 CNA"
+    },
+    {
+      "id": "intl-4",
+      "number": 4,
+      "title_zh": "美國G20峰會即將召開 川習互動與貿易議題成焦點",
+      "title_en": "US Hosts G20 Leaders Summit with Trump-Xi Talks and Trade in Focus",
+      "zh": "二十國集團領導人峰會即將在美國佛羅里達州登場，各國領袖已陸續啟程。外界特別關注美國總統川普與中國國家主席習近平的會晤，雙方預計就人工智慧監管、雙邊關稅及地緣安全交換意見，國際市場緊盯會議進展。",
+      "en": "The Group of 20 leaders summit is set to convene in Florida, bringing together global heads of state for critical discussions on the world economy. High on the agenda is a bilateral meeting between US President Donald Trump and Chinese President Xi Jinping, with talks expected to touch upon artificial intelligence governance, trade tariffs, and regional security.",
+      "source": "BBC, The Guardian"
+    },
+    {
+      "id": "intl-5",
+      "number": 5,
+      "title_zh": "基輔遭俄軍無人機密集打擊 外交機構面臨安全威脅",
+      "title_en": "Kyiv Endures Intensified Russian Strikes Damaging Embassies and Infrastructure",
+      "zh": "俄羅斯近期加大對烏克蘭首都基輔的飛彈與噴射無人機空襲力度，導致部分外國使館建物受損，市區生活陷入高度警戒。儘管烏軍在部分前線發起反擊，但俄方持續針對能源電網進行飽和攻擊，使當地寒冬民生面臨嚴峻考驗。",
+      "en": "Russia has stepped up missile and jet-powered drone strikes against central Kyiv, causing structural damage to foreign diplomatic missions and power infrastructure. While Ukrainian forces have attempted to counterattack along parts of the frontline, recurring attacks on heating and power systems continue to pose severe hardships as winter sets in.",
+      "source": "NPR World, Reuters"
+    },
+    {
+      "id": "intl-6",
+      "number": 6,
+      "title_zh": "日本通過新法維持男系繼承 愛子公主無法繼位引發爭議",
+      "title_en": "New Japanese Legislation Reaffirms Male-Only Imperial Succession",
+      "zh": "日本國會通過最新皇室規範法律，明定皇位繼承權維持父系男系血統，使備受民眾愛戴的愛子公主無緣繼承大統。這項修法在日本國內引發不同意見的集會抗議，女性繼承權與皇室血脈延續議題再度成為社會辯論核心。",
+      "en": "Japan's parliament has adopted new legislation reinforcing strict male-only succession for the Chrysanthemum Throne, effectively barring Princess Aiko, the only child of Emperor Naruhito, from reigning. The decision has sparked peaceful demonstrations from public supporters advocating for female imperial succession amidst concerns over the shrinking size of the imperial family.",
+      "source": "NPR World"
+    },
+    {
+      "id": "intl-7",
+      "number": 7,
+      "title_zh": "海地黑幫衝突加劇 國際維和部隊緊急疏散數千居民",
+      "title_en": "International Forces Evacuate Thousands as Gang Battles Escalate in Haiti",
+      "zh": "海地首都太子港周邊城鎮近日再度爆發國際安全部隊與當地黑幫的激烈武裝交火。在聯合國支持的安全部隊護送下，當局已緊急協助數千名婦女與兒童撤離戰火重災區，並設立臨時收容所提供糧食與醫療照護。",
+      "en": "Intense urban warfare between multinational security personnel and armed criminal gangs near Haiti's capital of Port-au-Prince has forced the emergency evacuation of thousands of residents. International forces escorted vulnerable families out of embattled districts to temporary shelters, providing essential food and emergency medical assistance.",
+      "source": "Al Jazeera, Reuters"
+    },
+    {
+      "id": "intl-8",
+      "number": 8,
+      "title_zh": "加拿大與印度完成貿易談判 將削減絕大多數雙邊關稅",
+      "title_en": "Canada and India Conclude Major Trade Accord to Cut Bilateral Tariffs",
+      "zh": "加拿大與印度政府正式宣布完成雙邊全面貿易協定談判，雙方同意削減或完全取消大部分進出口商品的關稅障礙。這項突破性協定預計將顯著推動兩國在農業、高科技以及清潔能源領域的雙向貿易投資合作。",
+      "en": "The governments of Canada and India have successfully concluded negotiations on a comprehensive trade agreement aimed at eliminating or lowering the vast majority of bilateral tariffs. Officials expect the milestone deal to significantly expand commercial ties across agriculture, high technology, and renewable energy sectors.",
+      "source": "BBC World"
+    },
+    {
+      "id": "intl-9",
+      "number": 9,
+      "title_zh": "美國參議院通過臨時撥款法案 化解聯邦政府停擺危機",
+      "title_en": "US Senate Passes Spending Measure to Prevent Federal Government Shutdown",
+      "zh": "美國聯邦參議院在最後期限前順利通過短期綜合預算撥款法案，成功避免政府機構因資金耗盡而關門停擺。美國總統川普隨後證實已簽署法案，確保各聯邦部門與軍事設施在未來數月維持正常運作。",
+      "en": "The United States Senate passed a crucial short-term government funding bill just ahead of the midnight deadline, successfully averting a disruptive federal shutdown. President Donald Trump confirmed the enactment of the measure, guaranteeing that federal agencies, public services, and military operations remain funded in the months ahead.",
+      "source": "BBC World"
+    },
+    {
+      "id": "intl-10",
+      "number": 10,
+      "title_zh": "比利時預算協商破局 總理德韋弗宣布請辭",
+      "title_en": "Belgian Prime Minister Bart De Wever Resigns After Budget Talks Collapse",
+      "zh": "比利時總理巴特德韋弗因執政聯盟在國家財政赤字削減方案上無法達成共識，正式宣布辭職。比利時政壇陷入新一輪內閣重組與國會協商，外界關注若僵局持續，該國可能面臨提前舉行國會大選的政治風險。",
+      "en": "Belgian Prime Minister Bart De Wever has tendered his resignation following months of deadlocked negotiations over national budget reforms and deficit reduction. The collapse of talks thrusts the European nation into political uncertainty, with observers warning that failure to form a new coalition could lead to snap parliamentary elections.",
+      "source": "BBC World"
+    }
+  ],
+  "closing": {
+    "zh": "以上是今天的台英雙語晨間新聞。提醒您，今天入夜後鋒面報到，出門請記得攜帶雨具並注意保暖。感謝您的收聽，祝您有個美好平安的週日。",
+    "en": "That concludes today's Taiwan Daily Bilingual Morning News Broadcast. Remember to keep an umbrella and a warm coat handy as a cold front arrives tonight. Thank you for listening, and have a safe and wonderful Sunday."
+  }
+}
