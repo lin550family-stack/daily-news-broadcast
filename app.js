@@ -99,7 +99,6 @@
     els.lineBanner = $('line-banner');
     els.btnOpenExternal = $('btn-open-external');
     els.unsupportedBanner = $('unsupported-banner');
-    els.dateSelect = $('date-select');
     els.btnSettings = $('btn-settings');
     els.btnTheme = $('btn-theme');
     els.mastheadDate = $('masthead-date');
@@ -1536,57 +1535,7 @@
     }
   }
 
-  function getRequestedDateFromUrl() {
-    try {
-      const params = new URLSearchParams(window.location.search);
-      const qDate = params.get('date');
-      if (qDate && DATE_RE.test(qDate)) return qDate;
-    } catch (_) {}
-
-    const hash = (window.location.hash || '').replace(/^#/, '').trim();
-    if (DATE_RE.test(hash)) return hash;
-    return null;
-  }
-
-  function syncUrlDateParam(dateStr) {
-    try {
-      const url = new URL(window.location.href);
-      if (dateStr) {
-        url.searchParams.set('date', dateStr);
-      }
-      window.history.replaceState({}, '', url.toString());
-    } catch (_) {}
-  }
-
-  function populateDateSelect(indexData, activeDate) {
-    if (!els.dateSelect) return;
-    const dates = Array.isArray(indexData?.dates) ? indexData.dates : [];
-    els.dateSelect.innerHTML = '';
-
-    if (!dates.length) {
-      const opt = document.createElement('option');
-      opt.value = activeDate || '';
-      opt.textContent = activeDate || '今日最新';
-      els.dateSelect.appendChild(opt);
-      return;
-    }
-
-    dates.forEach((entry, idx) => {
-      const opt = document.createElement('option');
-      opt.value = entry.date;
-      const suffix = idx === 0 ? ' · 最新' : '';
-      opt.textContent = `${entry.date} (${entry.weekday_zh || ''})${suffix}`;
-      els.dateSelect.appendChild(opt);
-    });
-
-    if (activeDate && dates.some((d) => d.date === activeDate)) {
-      els.dateSelect.value = activeDate;
-    } else {
-      els.dateSelect.value = dates[0].date;
-    }
-  }
-
-  async function loadBroadcastData(targetDate = null) {
+  async function loadBroadcastData() {
     stopPlayback();
     state.runToken += 1;
     const loadToken = state.runToken;
@@ -1599,31 +1548,11 @@
     if (els.heroVoiceHint) els.heroVoiceHint.textContent = '正在檢查高音質雙語 MP3 音檔…';
 
     try {
-      let indexData = null;
-      try {
-        indexData = await fetchJsonNoCache('./data/index.json');
-        state.indexData = indexData;
-      } catch (_) {
-        indexData = null;
-      }
-
-      const desiredDate = targetDate || getRequestedDateFromUrl() || indexData?.latest || null;
-      let broadcastData = null;
-
-      if (desiredDate && DATE_RE.test(desiredDate)) {
-        try {
-          broadcastData = await fetchJsonNoCache(`./data/${desiredDate}.json`);
-        } catch (_) {
-          broadcastData = await fetchJsonNoCache('./data/latest.json');
-        }
-      } else {
-        broadcastData = await fetchJsonNoCache('./data/latest.json');
-      }
+      const broadcastData = await fetchJsonNoCache('./data/latest.json');
 
       if (loadToken !== state.runToken) return;
 
       state.activeDate = broadcastData.date;
-      populateDateSelect(indexData, broadcastData.date);
       renderBroadcast(broadcastData);
       await setupAudioForDate(broadcastData.date, loadToken);
     } catch (err) {
@@ -1948,15 +1877,8 @@
       savePref(STORAGE_KEYS.autoScroll, state.autoScroll ? 'true' : 'false');
     });
 
-    els.dateSelect.addEventListener('change', (e) => {
-      const selectedDate = e.target.value;
-      if (!DATE_RE.test(selectedDate)) return;
-      syncUrlDateParam(selectedDate);
-      loadBroadcastData(selectedDate);
-    });
-
     els.btnRetryLoad.addEventListener('click', () => {
-      loadBroadcastData(state.activeDate);
+      loadBroadcastData();
     });
 
     els.broadcastBody.addEventListener('click', (e) => {
