@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import json
+import re
 import shutil
 import subprocess
 import sys
@@ -20,6 +21,7 @@ CHANNELS = 1
 DEFAULT_ZH_VOICE = "zh-TW-HsiaoChenNeural"
 DEFAULT_EN_VOICE = "en-US-AriaNeural"
 MAX_CONCURRENT_TTS = 4
+AUDIO_DATE_FILE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})\.(mp3|chapters\.json)$")
 
 
 def build_segments(data: dict[str, Any]) -> list[dict[str, Any]]:
@@ -356,13 +358,29 @@ def build_audio(
         dated_chapters.write_text(chapters_text, encoding="utf-8")
         latest_chapters.write_text(chapters_text, encoding="utf-8")
 
+    removed = prune_old_audio_files(audio_dir, date_str)
+    removed_note = f"; pruned old audio: {', '.join(removed)}" if removed else ""
     size_mb = dated_mp3.stat().st_size / (1024 * 1024)
     print(
         f"Built {dated_mp3} ({size_mb:.2f} MB, {cursor:.1f}s, {len(chapters)} chapters) "
-        f"and {dated_chapters}",
+        f"and {dated_chapters}{removed_note}",
         flush=True,
     )
     return dated_mp3, dated_chapters
+
+
+def prune_old_audio_files(audio_dir: Path, keep_date: str) -> list[str]:
+    """Delete dated MP3 and chapter JSON files other than keep_date."""
+    removed: list[str] = []
+    for path in sorted(audio_dir.iterdir()):
+        match = AUDIO_DATE_FILE_RE.match(path.name)
+        if match and match.group(1) != keep_date:
+            try:
+                path.unlink()
+                removed.append(path.name)
+            except OSError:
+                pass
+    return removed
 
 
 def main() -> int:
