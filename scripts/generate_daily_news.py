@@ -10,6 +10,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -61,10 +62,26 @@ DEFAULT_MODELS = [
     "gemini-3.8-flash",
     "gemini-3.6-flash",
     "gemini-3.5-flash-lite",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite",
 ]
+
+RETRYABLE_HTTP_CODES = {429, 500, 502, 503, 504}
 
 TAG_RE = re.compile(r"<[^>]+>")
 WS_RE = re.compile(r"\s+")
+
+
+def emit_gh_error(message: str) -> None:
+    clean = WS_RE.sub(" ", str(message)).strip()[:600]
+    print(f"::error title=Daily News Generation Failed::{clean}", file=sys.stderr)
+    summary_path = os.environ.get("GITHUB_STEP_SUMMARY", "").strip()
+    if summary_path:
+        try:
+            with open(summary_path, "a", encoding="utf-8") as fh:
+                fh.write(f"### Daily News Generation Failed\n\n```\n{clean}\n```\n")
+        except OSError:
+            pass
 
 
 def strip_html(text: str) -> str:
@@ -246,8 +263,22 @@ Requirements:
 }}"""
 
 
+def normalize_item_ids(raw_payload: dict[str, Any]) -> None:
+    """Fix minor id/number formatting drift before strict schema validation."""
+    for key, prefix in (("taiwan", "tw"), ("international", "intl")):
+        items = raw_payload.get(key)
+        if isinstance(items, list):
+            if len(items) > 10:
+                items = items[:10]
+                raw_payload[key] = items
+            for idx, item in enumerate(items, start=1):
+                if isinstance(item, dict):
+                    item["id"] = f"{prefix}-{idx}"
+                    item["number"] = idx
+
+
 def call_gemini(prompt: str, api_key: str, models: list[str]) -> dict[str, Any]:
-    last_err: Exception | None = None
+    errors: list[str] = []
     for model in models:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         body = {
@@ -257,36 +288,48 @@ def call_gemini(prompt: str, api_key: str, models: list[str]) -> dict[str, Any]:
                 "temperature": 0.3,
             },
         }
-        req = urllib.request.Request(
-            url,
-            data=json.dumps(body).encode("utf-8"),
-            headers={
-                "Content-Type": "application/json",
-                "x-goog-api-key": api_key,
-            },
-            method="POST",
-        )
-        try:
-            print(f"[info] Calling Gemini model: {model}")
-            with urllib.request.urlopen(req, timeout=180) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            candidates = data.get("candidates") or []
-            if not candidates:
-                raise RuntimeError(f"Empty candidates from {model}: {str(data)[:300]}")
-            parts = candidates[0].get("content", {}).get("parts", [])
-            text = "".join(p.get("text", "") for p in parts).strip()
-            if text.startswith("```"):
-                text = re.sub(r"^```(?:json)?\s*", "", text)
-                text = re.sub(r"\s*```$", "", text)
-            return json.loads(text)
-        except urllib.error.HTTPError as exc:
-            err_body = exc.read().decode("utf-8", errors="replace")[:400]
-            print(f"[warn] Model {model} HTTP {exc.code}: {err_body}", file=sys.stderr)
-            last_err = RuntimeError(f"{model} HTTP {exc.code}: {err_body}")
-        except Exception as exc:
-            print(f"[warn] Model {model} failed: {exc}", file=sys.stderr)
-            last_err = exc
-    raise RuntimeError(f"All Gemini models failed: {last_err}")
+        payload_bytes = json.dumps(body).encode("utf-8")
+
+        for retry in range(1, 3):
+            req = urllib.request.Request(
+                url,
+                data=payload_bytes,
+                headers={
+                    "Content-Type": "application/json",
+                    "x-goog-api-key": api_key,
+                },
+                method="POST",
+            )
+            try:
+                print(f"[info] Calling Gemini model: {model} (try {retry}/2)")
+                with urllib.request.urlopen(req, timeout=180) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                candidates = data.get("candidates") or []
+                if not candidates:
+                    raise RuntimeError(f"Empty candidates from {model}: {str(data)[:300]}")
+                parts = candidates[0].get("content", {}).get("parts", [])
+                text = "".join(p.get("text", "") for p in parts).strip()
+                if text.startswith("```"):
+                    text = re.sub(r"^```(?:json)?\s*", "", text)
+                    text = re.sub(r"\s*```$", "", text)
+                return json.loads(text)
+            except urllib.error.HTTPError as exc:
+                err_body = exc.read().decode("utf-8", errors="replace")[:300]
+                msg = f"{model} HTTP {exc.code}: {err_body}"
+                print(f"[warn] {msg}", file=sys.stderr)
+                errors.append(msg)
+                if exc.code in RETRYABLE_HTTP_CODES and retry < 2:
+                    wait_s = 10 * retry
+                    print(f"[info] Retrying {model} after {wait_s}s...", file=sys.stderr)
+                    time.sleep(wait_s)
+                    continue
+                break
+            except Exception as exc:
+                msg = f"{model} error: {exc}"
+                print(f"[warn] {msg}", file=sys.stderr)
+                errors.append(msg)
+                break
+    raise RuntimeError(f"All Gemini models failed: {' | '.join(errors[-3:])}")
 
 
 def main() -> int:
@@ -300,6 +343,15 @@ def main() -> int:
     weekday_zh = WEEKDAY_ZH[now_tpe.weekday()]
     weekday_en = WEEKDAY_EN[now_tpe.weekday()]
     generated_at = now_tpe.isoformat(timespec="seconds")
+
+    repo_root = Path(__file__).resolve().parent.parent
+    existing_today = repo_root / "data" / f"{date_str}.json"
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and existing_today.is_file():
+        print(f"[info] Broadcast for {date_str} already exists ({existing_today}); skipping duplicate schedule run.")
+        args.out.parent.mkdir(parents=True, exist_ok=True)
+        args.out.write_text(existing_today.read_text(encoding="utf-8"), encoding="utf-8")
+        Path("/tmp/skip_line_push").write_text(date_str, encoding="utf-8")
+        return 0
 
     tw_items = gather_news(TAIWAN_FEEDS, max_items=35)
     intl_items = gather_news(INTL_FEEDS, max_items=35)
@@ -337,6 +389,7 @@ def main() -> int:
         raw_payload["generated_at"] = generated_at
         raw_payload["weekday_zh"] = weekday_zh
         raw_payload["weekday_en"] = weekday_en
+        normalize_item_ids(raw_payload)
         try:
             normalized = update_broadcast.validate_and_normalize(raw_payload)
             args.out.parent.mkdir(parents=True, exist_ok=True)
@@ -351,4 +404,8 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        raise SystemExit(main())
+    except Exception as exc:
+        emit_gh_error(str(exc))
+        raise

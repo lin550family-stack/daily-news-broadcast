@@ -38,6 +38,14 @@ def main() -> int:
     parser.add_argument("--publish-failed", action="store_true", help="Append warning that today's web update failed")
     args = parser.parse_args()
 
+    skip_marker = Path("/tmp/skip_line_push")
+    if skip_marker.is_file():
+        print(
+            f"[info] Skipping duplicate LINE push (broadcast already published for "
+            f"{skip_marker.read_text(encoding='utf-8').strip()})."
+        )
+        return 0
+
     token = os.environ.get("LINE_CHANNEL_ACCESS_TOKEN", "").strip()
     user_id = os.environ.get("LINE_USER_ID", "").strip()
     if not token or not user_id:
