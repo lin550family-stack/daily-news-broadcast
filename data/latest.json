@@ -1,103 +1,103 @@
 {
   "version": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "timezone": "Asia/Taipei",
-  "generated_at": "2026-12-14T21:03:49+08:00",
-  "weekday_zh": "星期一",
-  "weekday_en": "Monday",
+  "generated_at": "2026-12-15T06:16:08+08:00",
+  "weekday_zh": "星期二",
+  "weekday_en": "Tuesday",
   "opening": {
-    "zh": "大家早安，今天是2026年12月14日星期一。歡迎收聽今天的台英雙語晨間新聞，帶您快速掌握台灣與全球的最新重要脈動。",
-    "en": "Good morning. Today is Monday, December 14th, 2026. Welcome to Taiwan's Daily Bilingual Morning News Broadcast, bringing you the latest major headlines from across Taiwan and around the world."
+    "zh": "大家早安，今天是2026年12月15日星期二。歡迎收聽早安台灣雙語新聞廣播，為您掌握今晨台灣與全球的重要新聞脈動。",
+    "en": "Good morning. Today is Tuesday, December 15th, 2026. Welcome to Taiwan's Daily Bilingual Morning News Broadcast, bringing you the latest essential updates from Taiwan and around the globe."
   },
   "taiwan": [
     {
       "id": "tw-1",
       "number": 1,
-      "title_zh": "台灣奪五人制棒球世界盃隊史首冠 逆轉勝古巴",
-      "title_en": "Taiwan Wins First-Ever Baseball5 World Cup Championship with Comeback Against Cuba",
-      "zh": "台灣棒球再度寫下歷史新頁。五人制棒球世界盃冠軍戰中，台灣代表隊展現堅強韌性與靈活戰術，最終以二比一逆轉擊敗強敵古巴，不僅粉碎對手的三連霸美夢，也成功奪得隊史首座世界盃冠軍獎盃。",
-      "en": "Taiwan has made baseball history once again on the international stage. In the championship game of the Baseball5 World Cup, Team Taiwan rallied to defeat powerhouse Cuba 2-1, shattering Cuba's hopes for a third consecutive title and securing Taiwan's first-ever championship trophy.",
+      "title_zh": "台灣五人制棒球世界盃逆轉勝古巴 首度奪下世界冠軍",
+      "title_en": "Taiwan Clinches Historic First Title at Baseball5 World Cup Against Cuba",
+      "zh": "台灣棒球再度寫下國際賽事輝煌歷史，我國代表隊在五人制棒球世界盃冠軍戰中發揮韌性，終場以2比1逆轉擊敗尋求三連霸的古巴隊。這不僅成功粉碎古巴的衛冕美夢，更奪下台灣隊史首座五人制棒球世界冠軍金盃。",
+      "en": "Taiwan has made history in international sports after defeating powerhouse Cuba two to one in the Baseball5 World Cup final. The dramatic comeback victory shattered Cuba's bid for a three-peat and secured Taiwan's first ever championship in the tournament.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-2",
       "number": 2,
-      "title_zh": "境外高價招募架設RTK基準站 國防部籲民眾切勿觸法",
-      "title_en": "Defense Minister Warns Public Against Hosting High-Precision RTK Navigation Stations for Overseas Entities",
-      "zh": "針對有境外業者以每年五百美元的報酬，在網路招募台灣民眾於自家屋頂架設RTK衛星定位基準站，國防部長顧立雄表示，相關單位正密切掌握情況。由於該設備精準度可達公分級，可能引發國安情蒐與無人機引導疑慮，官方呼籲民眾切勿裝設以免觸法。",
-      "en": "Defense Minister Wellington Koo has cautioned the public against accepting overseas offers to install RTK satellite base stations on residential rooftops for annual payments of 500 US dollars. Authorities warned that because these devices provide centimeter-level navigation accuracy, they could pose national security risks related to surveillance or drone targeting.",
-      "source": "公視新聞 PTS"
+      "title_zh": "週末挑戰首波大陸冷氣團 低溫下探11度濕冷長達6天",
+      "title_en": "Taiwan Faces Season's First Continental Cold Surge, Plunging to 11 Degrees",
+      "zh": "氣象署提醒，本週末台灣將迎來入冬首波強烈大陸冷氣團挑戰，各地氣溫將大幅滑落，低溫恐下探攝氏11度。受連三波東北季風接力影響，全台將面臨長達6天的濕冷天氣，提醒民眾務必提早做好禦寒準備。",
+      "en": "Taiwan is bracing for its first major continental cold air mass of the winter this weekend, with temperatures expected to drop to around eleven degrees Celsius. Successive waves of the northeast monsoon will bring widespread rain and chilly conditions across the island for up to six straight days.",
+      "source": "東森新聞 / UDN"
     },
     {
       "id": "tw-3",
       "number": 3,
-      "title_zh": "台股反彈守住三萬七千點 外資轉買終止連六賣",
-      "title_en": "Taiwan Stock Index Rebounds Above 37,000 Points as Foreign Investors End Six-Day Selling Streak",
-      "zh": "台股今天早盤一度大漲近千點，終場漲幅收斂，上漲214點並成功守住三萬七千點整數大關。外資也終止連續六個交易日的賣超，反手買超新台幣249億元。分析師指出，近期市場對人工智慧景氣及產業集中度的擔憂，使得亞股波動持續加劇。",
-      "en": "Taiwan stocks rallied on Monday, surging nearly a thousand points intraday before closing up 214 points to stay above the key 37,000-point threshold. Foreign institutional investors snapped a six-day selling streak with net purchases of 24.9 billion New Taiwan dollars, amid ongoing volatility driven by artificial intelligence sector uncertainties.",
+      "title_zh": "境外業者高薪利誘設高精準基準站 國防部警示涉法風險",
+      "title_en": "Defense Ministry Warns Against Installing Foreign-Funded RTK Base Stations",
+      "zh": "近期有境外業者在網路招募台灣民眾，於自家屋頂架設RTK高精準衛星定位基準站，並給予每年五百美元報酬。國防部與國安單位嚴正指出，該設備達公分級精度恐成情蒐或無人機導引漏洞，呼籲國人切勿架設以免觸法。",
+      "en": "Taiwanese authorities are sounding the alarm over foreign firms paying domestic residents five hundred dollars annually to install rooftop RTK satellite positioning stations. The Defense Ministry warned that these centimeter-level precision devices pose serious espionage and drone navigation risks, urging citizens to avoid illicit installations.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-4",
       "number": 4,
-      "title_zh": "花蓮縣長重新計票出爐 游淑貞勝張峻238票維持當選",
-      "title_en": "Hualien Recount Confirms Yu Shu-chen Election Victory with Margin Narrowed to 238 Votes",
-      "zh": "花蓮地方法院公布花蓮縣長選舉重新計票結果，無黨籍候選人張峻拿下6萬2548票，國民黨籍候選人游淑貞獲得6萬2786票，雙方差距縮小為238票，游淑貞依然勝出。張峻委任律師則表示，驗票過程中發現選務違法疏失，後續將正式提起選舉無效之訴。",
-      "en": "The Hualien District Court has finalized the recount for the Hualien county magistrate election, confirming KMT candidate Yu Shu-chen's victory over independent candidate Chang Chun by a narrowed margin of 238 votes. Chang's legal team stated they discovered several procedural irregularities during the recount and plan to file a lawsuit to annul the election results.",
-      "source": "公視新聞 PTS, 中央社 CNA"
+      "title_zh": "南韓爆軍火零件走私案 涉海鯤號魚雷發射管引發關注",
+      "title_en": "South Korean Probe Involves Alleged Smuggling of Submarine Torpedo Tubes to Taiwan",
+      "zh": "南韓媒體報導，有南韓軍火商涉嫌將長達八公尺的潛艦魚雷發射管非法走私至台灣，疑似用於國造潛艦海鯤號建造。此案因涉嫌違反南韓對外貿易法規而引發國際議論，目前我國軍方尚未對此做出正式回應。",
+      "en": "South Korean reports have revealed that an eight-meter submarine torpedo tube was allegedly smuggled into Taiwan, raising speculation about its ties to the indigenous Hai Kun submarine project. The cross-border investigation involves potential violations of trade laws, though Taiwan's military has not officially commented.",
+      "source": "自由時報 / UDN"
     },
     {
       "id": "tw-5",
       "number": 5,
-      "title_zh": "中山大學開發AI模型SPROTify 助力癌症早期精準診斷",
-      "title_en": "National Sun Yat-sen University Develops AI Model SPROTify for Cancer Biomarker Detection",
-      "zh": "國立中山大學精準醫學研究所研究團隊成功開發出人工智慧模型「SPROTify」，能精準辨識人體內的小型蛋白質，這項技術未來有望成為癌症診斷的重要標記，並推動標靶治療研究。研究團隊也已將相關程式碼與資料庫全面開源，供全球學界免費使用。",
-      "en": "A research team from National Sun Yat-sen University has developed an AI machine learning model called SPROTify, capable of accurately identifying small proteins in the human body. Published in the journal New Biotechnology, the open-source model holds strong potential for advancing cancer diagnostics and targeted therapies.",
+      "title_zh": "雙城論壇明日登場 上海踩線團參訪北流北藝中心",
+      "title_en": "Taipei-Shanghai Twin-City Forum Prepares to Open with Cultural Tours",
+      "zh": "台北與上海雙城論壇預定於週三登場，上海先遣工作踩線團已陸續抵台，並於昨日參訪台北流行音樂中心及表演藝術中心。針對上海台辦官員未能入境一事，台北市政府表示雙方皆致力於城市市政實質交流。",
+      "en": "The annual Taipei-Shanghai Twin-City Forum is set to take place on Wednesday, with Shanghai advance teams arriving to inspect venues including the Taipei Music Center and Performing Arts Center. Taipei officials emphasized that the event remains focused on pragmatic municipal exchanges despite entry permit controversies involving certain mainland officials.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-6",
       "number": 6,
-      "title_zh": "全美上百城市亞裔示威悼念梁傑財 台灣家屬赴美奔喪",
-      "title_en": "Asian Communities Across Hundreds of US Cities Hold Rallies for Murdered Chef Liang Jie-cai",
-      "zh": "紐約華裔廚師梁傑財遇害事件在全美引發高度關注，週末有上百座城市發起和平示威，悼念死者並抗議仇恨犯罪與治安惡化。梁傑財在台灣的家屬已經陸續抵達紐約準備出席葬禮，而三名涉案嫌犯預計將在紐約當地時間週一再度出庭應訊。",
-      "en": "Peaceful rallies have taken place across more than a hundred US cities following the fatal beating of New York chef Liang Jie-cai, drawing nationwide attention to hate crimes and public safety. Liang's family members from Taiwan have arrived in New York for his memorial, as three suspects prepare to appear in court again on Monday.",
-      "source": "公視新聞 PTS, Yahoo新聞"
+      "title_zh": "華信航空高花航線載客不佳 明年二月中旬起正式停飛",
+      "title_en": "Mandarin Airlines to Terminate Kaohsiung-Hualien Route in Mid-February",
+      "zh": "華信航空宣布，由於搭乘人數長期僅有個位數，高雄往返花蓮的定期航班將於明年2月11日起正式停飛。停飛後釋出的客機運能將轉為支援離島航線，未來高花兩地交通將以台鐵鐵路為主要替代選項。",
+      "en": "Mandarin Airlines announced that its domestic flight route connecting Kaohsiung and Hualien will be officially discontinued starting February 11th, 2027, due to prolonged single-digit passenger counts. The carrier plans to redirect freed-up aircraft to offshore island routes, leaving rail transit as the primary travel option.",
+      "source": "公視新聞 PTS"
     },
     {
       "id": "tw-7",
       "number": 7,
-      "title_zh": "華信航空明年2月11日起停飛高雄花蓮航線",
-      "title_en": "Mandarin Airlines to Terminate Kaohsiung-Hualien Route on February 11th Next Year",
-      "zh": "華信航空宣布，由於載客率長期低迷且減班後經常只有個位數旅客，高雄往返花蓮航線將於明年2月11日起正式停飛。未來高花交通將以鐵路和公路為主，航空公司釋出的運能則將轉投入離島偏鄉的航空服務。",
-      "en": "Mandarin Airlines has confirmed that its flights between Kaohsiung and Hualien will cease operations starting February 11th next year due to consistently low passenger volume. The carrier stated that the freed-up capacity will be redirected to support flights to Taiwan's offshore islands.",
+      "title_zh": "手搖飲半糖抽驗近九成標示不實 彰化衛生局查出高糖疑慮",
+      "title_en": "Changhua Health Bureau Finds 90 Percent of Half-Sugar Hand-Shaken Drinks Mislabelled",
+      "zh": "彰化縣衛生局公布手搖飲第一波糖分抽驗結果，發現標榜半糖的飲品中，竟有近九成含糖量與標示嚴重不符。甚至有店家半糖飲料的實際含糖量高達全糖的百分之九十五，衛生局與營養師提醒消費者注意長期糖分攝取過量風險。",
+      "en": "A health inspection by Changhua County revealed that nearly ninety percent of hand-shaken beverages marketed as half-sugar failed to match their nutritional labels. Some tested drinks contained sugar levels reaching ninety-five percent of regular full-sugar versions, prompting warnings from health authorities about hidden health risks.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-8",
       "number": 8,
-      "title_zh": "彰化衛生局抽驗手搖飲 近九成半糖飲料含糖量標示不符",
-      "title_en": "Changhua Health Bureau Finds Nearly 90 Percent of Half-Sugar Hand-Shaken Drinks Mislabel Sugar Content",
-      "zh": "彰化縣衛生局公布最新手搖飲品抽驗結果，發現抽檢的半糖飲料中，有近九成實際含糖量與標示嚴重不符。甚至有店家宣稱的半糖飲品，糖分高達全糖的95%。衛生單位提醒民眾，切勿因標榜半糖就過量飲用，以免增加肥胖與心血管疾病風險。",
-      "en": "A recent inspection by the Changhua County Public Health Bureau revealed that nearly 90 percent of hand-shaken beverages labeled as half-sugar failed to match their claimed nutritional values. In extreme cases, drinks marketed as half-sugar contained 95 percent of full-sugar levels, prompting health officials to warn consumers against excess sugar intake.",
+      "title_zh": "健保高診次個案年看657次 醫改團體呼籲提升整合照護",
+      "title_en": "Record Outpatient Visits Highlight Need for Integrated Healthcare in Taiwan",
+      "zh": "健保署最新統計指出，台灣國人平均每年門診就醫達十六點五次，去年最高個案一年就醫高達六百五十七次。醫改團體強調，頻繁就醫不代表浪費資源，呼籲健保署深入了解長者多重慢性病病因，建構全方位整合性醫療。",
+      "en": "Official data shows Taiwanese citizens average sixteen point five outpatient doctor visits each year, with one patient recording an unprecedented six hundred and fifty-seven visits in a single year. Medical reform advocates stressed that high visit rates reflect complex chronic conditions rather than resource abuse, calling for enhanced integrated care.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-9",
       "number": 9,
-      "title_zh": "胰妥讚健保給付門檻明年元旦放寬 估2600名糖友受惠",
-      "title_en": "National Health Insurance to Expand Coverage for Ozempic Starting New Year's Day",
-      "zh": "健保署宣布，自明年元旦起放寬GLP-1類降血糖藥物胰妥讚的健保給付門檻，糖化血色素標準從8.5%下修至8.0%，預計全台將有約2600名糖尿病患者受惠。為配合給付擴大，健保署也同步將每支藥品價格調降302元。",
-      "en": "Taiwan's National Health Insurance Administration announced that insurance eligibility for the GLP-1 drug Ozempic will be broadened starting January 1st next year, lowering the qualifying HbA1c threshold from 8.5 to 8.0 percent. The policy change is expected to benefit approximately 2,600 diabetes patients, while per-unit reimbursement prices will be adjusted downward.",
+      "title_zh": "花蓮縣長重驗票結果維持 國民黨游淑貞勝出238票定案",
+      "title_en": "Hualien Recount Confirms KMT Candidate Yu Shu-chen Wins by 238 Votes",
+      "zh": "花蓮地方法院正式公布花蓮縣長選舉重新計票結果，國民黨候選人游淑貞以六萬兩千七百八十六票，勝過無黨籍候選人張峻的六萬兩千五百四十八票。全案票數差距為二百三十八票，確認維持原選舉結果不變。",
+      "en": "The Hualien District Court concluded its ballot recount for the Hualien magistrate election, verifying that KMT candidate Yu Shu-chen retained her victory with a two hundred and thirty-eight vote margin over independent rival Chang Chun. The official results will be formally submitted to the Central Election Commission.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-10",
       "number": 10,
-      "title_zh": "雙城論壇本週登場 上海踩線團參訪北流北藝中心",
-      "title_en": "Taipei-Shanghai Twin City Forum Set for Wednesday as Advance Delegation Visits Cultural Venues",
-      "zh": "台北與上海的雙城論壇即將於本週三正式登場，上海先遣踩線團已陸續抵台，並於今天前往台北流行音樂中心及表演藝術中心參訪。針對部分上海台辦官員未能獲准入境引發的關注，台北市副市長林奕華表示，台辦主要是行政承辦單位，相關限制大可不必。",
-      "en": "Ahead of the Taipei-Shanghai Twin City Forum this Wednesday, an advance delegation from Shanghai has arrived in Taipei to tour key cultural venues including the Taipei Music Center. Addressing reports that certain Shanghai Taiwan Affairs Office officials were denied entry permits, Taipei Deputy Mayor Lin Yi-hua remarked that such administrative hurdles were unnecessary.",
+      "title_zh": "涉反滲透法前主播交保遭撤銷 高雄高分院裁定發回重審",
+      "title_en": "High Court Overturns Bail Ruling for Former TV Anchor Accused of Espionage",
+      "zh": "前電視台主播林宸佑因涉嫌違反反滲透法遭起訴並求刑十二年，橋頭地院日前裁定交保五十萬元，引發檢方不服抗告。高雄高分院審理後裁定撤銷原交保處分，將全案發回橋頭地方法院重新開庭審理。",
+      "en": "The Kaohsiung branch of the High Court has revoked a fifty-thousand New Taiwan dollar bail granted to former television anchor Lin Chen-yu, who faces espionage charges under the Anti-Infiltration Act. The case has been remanded back to the Ciaotou District Court for reconsideration following an appeal by prosecutors.",
       "source": "公視新聞 PTS"
     }
   ],
@@ -105,96 +105,96 @@
     {
       "id": "intl-1",
       "number": 1,
-      "title_zh": "中國甘肅規模5.8強震釀61死 零下低溫大雪增搜救難度",
-      "title_en": "Magnitude 5.8 Earthquake Strikes Northwest China, Killing at Least 61 Amid Freezing Snow",
-      "zh": "中國甘肅省今天清晨發生規模5.8強震，震源深度僅十公里，造成數千棟房屋倒塌，目前已知造成至少61人罹難、逾百人受傷。災區由於正值嚴冬並持續降雪，氣溫降至零度以下且道路結冰，使得搜救和災民安置工作面臨極大挑戰。",
-      "en": "A shallow magnitude 5.8 earthquake struck Gansu province in northwestern China early Monday, flattening thousands of homes and leaving at least 61 people dead and over a hundred injured. Rescue efforts are facing severe challenges as sub-zero temperatures and heavy snowfall hamper operations in the mountainous disaster zone.",
-      "source": "BBC World, The Guardian, AP News"
+      "title_zh": "以色列新內閣批准啟動十月七日調查 納坦雅胡抨擊政治清算",
+      "title_en": "Israel Cabinet Approves State Inquiry into October 7 Attacks as Netanyahu Objects",
+      "zh": "以色列新總理艾森科特所領導的內閣通過決議，將對2023年10月7日哈瑪斯突襲事件展開全面的國家級調查。這項決定受到受害者家屬普遍支持，但前總理納坦雅胡則強烈抨擊該調查為政治清洗與抹黑手段。",
+      "en": "Israel's newly formed cabinet under Prime Minister Gadi Eisenkot has authorized a formal state commission of inquiry into the October 7th, 2023 Hamas attacks. While bereaved families welcomed the long-awaited investigation into government and military failures, former prime minister Benjamin Netanyahu dismissed it as a politically motivated whitewash.",
+      "source": "BBC World / The Times of Israel"
     },
     {
       "id": "intl-2",
       "number": 2,
-      "title_zh": "佛州G20峰會登場 川普呼籲尊重普丁線上出席",
-      "title_en": "Trump Welcomes World Leaders to Florida G20 Summit, Urging Respectful Stance on Putin",
-      "zh": "由美國總統川普主辦的G20領袖峰會在佛羅里達州展開，會中將聚焦人工智慧與全球貿易政策等關鍵議題。俄羅斯總統普丁本次將透過視訊出席，川普呼籲各國領袖保持尊重，但英國首相柏南已公開表態，將直接在線上會議中就烏克蘭問題向普丁當面施壓。",
-      "en": "US President Donald Trump is hosting the G20 summit in Florida, bringing world leaders together to discuss major global issues including artificial intelligence. With Russian President Vladimir Putin participating virtually, Trump urged attendees to remain respectful, though UK Prime Minister Andy Burnham pledged to directly challenge Putin over Ukraine during proceedings.",
-      "source": "NPR World, NBC News, BBC World"
+      "title_zh": "G20峰會領袖敦促蒲亭停火 俄宣布耶誕新年短暫停戰",
+      "title_en": "G20 Leaders Confront Putin as Russia Confirms Brief Holiday Ceasefires",
+      "zh": "在美國佛州舉行的G20領袖峰會上，多國領導人向透過視訊出席的俄羅斯總統蒲亭強烈施壓，要求其立即停止烏克蘭戰爭。俄羅斯方面隨後證實將在耶誕節與新年期間實施六天的短期停火，但西方各國重申唯有持久和平才是解方。",
+      "en": "World leaders gathered at the G20 summit in Florida confronted Russian President Vladimir Putin via video link, demanding an immediate end to the conflict in Ukraine. While Moscow confirmed temporary holiday ceasefires for Christmas and the New Year totaling six days, international leaders insisted on a permanent peace resolution.",
+      "source": "The Guardian / BBC World"
     },
     {
       "id": "intl-3",
       "number": 3,
-      "title_zh": "以色列新總理艾森科特上任 啟動10月7日攻擊事件獨立調查",
-      "title_en": "Israeli Prime Minister Eisenkot Takes Office, Approving Long-Delayed Probe into Oct 7 Failures",
-      "zh": "以色列新總理艾森科特正式上任後，內閣迅速拍板展開對2023年10月7日哈瑪斯突襲事件的獨立調查，檢討軍方與情報系統失誤。此外，艾森科特也展開重啟與西方關係的穿梭外交，並計劃前往美國海湖莊園與川普會面。",
-      "en": "Israel's new government led by Prime Minister Gadi Eisenkot has authorized an independent investigation into the intelligence and defense failures surrounding the October 7th attacks. Breaking with previous leadership policies, Eisenkot is also preparing to visit Mar-a-Lago for bilateral talks with US President Donald Trump.",
-      "source": "NPR World, BBC World, Axios"
+      "title_zh": "英相指控俄對英能源網路發動網攻 國防面臨戰備調整",
+      "title_en": "UK Accuses Russia of Energy Cyberattack Amid Defence Modernization Challenges",
+      "zh": "英國政府公開指控俄羅斯情報機構在今年夏天對英國能源基礎設施發動惡意網路攻擊，成為兩國首度公開確認的重大能源網攻。同時英國國防首長也向國會示警，在新舊軍事裝備汰換的過渡期中，部分國防戰備能力將面臨嚴峻考驗。",
+      "en": "British officials have publicly accused Russian state-backed hackers of targeting the UK's energy grid in a critical cyberattack earlier this year. Meanwhile, the UK armed forces chief warned that domestic military capabilities will experience temporary vulnerabilities as legacy equipment is phased out before new systems are deployed.",
+      "source": "AP News / BBC World"
     },
     {
       "id": "intl-4",
       "number": 4,
-      "title_zh": "Meta旗下IG、臉書及WhatsApp大規模當機 現已全面修復",
-      "title_en": "Meta Resolves Widespread Global Outage Affecting Instagram, Facebook, and WhatsApp",
-      "zh": "社群科技巨頭Meta旗下的Instagram、Facebook與WhatsApp，今天在全球多個地區發生突發性服務中斷，導致數萬名用戶無法正常使用與登入。Meta發言人隨後發表聲明，向受影響的用戶致歉，並表示相關技術故障已在最短時間內全面排除。",
-      "en": "Meta platforms including Instagram, Facebook, and WhatsApp experienced a sudden global outage on Monday, leaving tens of thousands of users temporarily unable to access their feeds or send messages. A Meta spokesperson apologized for the disruption and confirmed that technical teams had quickly resolved the underlying issue.",
-      "source": "BBC Business, The Guardian World"
+      "title_zh": "巴西亞馬遜守護者首領勞尼逝世 享壽94歲全球哀悼",
+      "title_en": "Global Champion of Amazon Rainforest Chief Raoni Passes Away at 94",
+      "zh": "數十年來致力於捍衛亞馬遜雨林與原住民土地權益的巴西傳奇領袖勞尼於巴西逝世，享壽94歲。勞尼以標誌性的黃色羽冠與唇盤形象聞名全球，他的辭世被聯合國與國際環保組織視為全球環境守護運動的巨大損失。",
+      "en": "Chief Raoni Metuktire, the iconic Brazilian Indigenous leader who brought global attention to the defense of the Amazon rainforest, has passed away at the estimated age of 94. Renowned worldwide for his traditional yellow headdress and lip plate, his decades of advocacy left a lasting legacy for Indigenous rights and conservation.",
+      "source": "The Guardian World / NPR World"
     },
     {
       "id": "intl-5",
       "number": 5,
-      "title_zh": "加拿大倡議中型國家經濟自主 敲定與印度全面貿易協定",
-      "title_en": "Canada Secures Comprehensive Trade Pact with India to Build Economic Resilience",
-      "zh": "面對美國關稅政策帶來的全球貿易變局，加拿大總理卡尼在出席G20峰會期間，積極倡議中型經濟體加強互助合作以降低對大國的依賴。加拿大已正式與印度完成全面貿易協定談判，為面對貿易壓力的各國提供了多元布局的借鏡。",
-      "en": "At the G20 summit, Canadian Prime Minister Mark Carney championed economic autonomy for mid-sized powers seeking to mitigate exposure to shifting trade and tariff pressures. Marking a major diplomatic milestone, Canada concluded negotiations on a comprehensive trade agreement with India to diversify its commercial partnerships.",
+      "title_zh": "加拿大推動經貿自主避美關稅 與印度達成全面貿易協定",
+      "title_en": "Canada Concludes Comprehensive Trade Deal with India to Bolster Autonomy",
+      "zh": "為降低對單一大國的依賴並因應潛在關稅衝擊，加拿大總理卡尼於G20峰會倡議中型國家深化經貿結盟。加拿大政府宣布已正式與印度完成全面貿易協定談判，期盼藉由多元化供應鏈強化國家經濟自主。",
+      "en": "Faced with looming tariff pressures and trade uncertainty, Canadian Prime Minister Mark Carney championed economic resilience among mid-sized powers during the G20 summit. Canada announced the successful conclusion of comprehensive trade agreement negotiations with India, aimed at diversifying international supply chains.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "intl-6",
       "number": 6,
-      "title_zh": "英國指控俄國對其能源系統發動重大網路攻擊 揚言反制",
-      "title_en": "UK Accuses Russian State Hackers of Launching Major Cyberattack on Energy Infrastructure",
-      "zh": "英國政府公開指控俄羅斯聯邦安全局旗下駭客組織，對英國能源系統發動了前所未有的重大網路攻擊。英國首相對此承諾將採取強硬回應，英國軍方高層也示警，俄羅斯正在加劇對歐洲的混合戰行動，各國必須全面提升關鍵基礎設施的防護力。",
-      "en": "The United Kingdom has formally accused hackers linked to Russia's Federal Security Service of launching a major cyberattack against British energy systems. Prime Minister Andy Burnham promised a robust response, while UK defense officials warned that Moscow is escalating hybrid warfare tactics across Europe.",
-      "source": "The Guardian World, Reuters, BBC World"
+      "title_zh": "國際執法打擊勒索軟體Akira 查封300台伺服器破案",
+      "title_en": "Multinational Police Operation Takes Down Akira Ransomware Infrastructure",
+      "zh": "美國聯邦調查局與歐洲多國執法機構聯手出擊，成功瓦解針對全球醫院、學校與金融機構發動攻擊的知名勒索軟體集團Akira。行動中共查封超過三百台海外伺服器與相關網域，並扣押數百萬歐元非法加密資產。",
+      "en": "A coordinated international law enforcement operation has dismantled the infrastructure behind the Akira ransomware gang, which targeted schools, hospitals, and banks worldwide. Authorities seized over three hundred servers and domains across multiple jurisdictions, alongside millions of euros in illicit digital assets.",
+      "source": "BleepingComputer / Reuters"
     },
     {
       "id": "intl-7",
       "number": 7,
-      "title_zh": "日本法院判處跨境強盜集團首腦「魯夫」渡邊優樹死刑",
-      "title_en": "Tokyo Court Sentences 'Luffy' Robbery Ring Boss Yuki Watanabe to Death",
-      "zh": "日本東京地方法院今天針對震驚全日的跨境連續強盜殺人案作出宣判，認定化名「魯夫」的主謀渡邊優樹在菲律賓遠端遙控犯案，罪行極其重大且毫無悔意，依法判處死刑。該犯罪組織透過社群軟體招募年輕人犯下多起重大刑案，引發日本社會深刻檢討。",
-      "en": "A Tokyo court has sentenced Yuki Watanabe, the mastermind behind the notorious 'Luffy' crime syndicate, to death for orchestrating a series of violent nationwide robberies and murders from the Philippines. Judges ruled that Watanabe played an undeniable supervisory role in the lethal crimes, which had relied on recruiting youths online.",
-      "source": "AP News, CBS News, NHK"
+      "title_zh": "塞爾維亞炸藥廠致命爆炸致14死 逾兩千棟建築毀損",
+      "title_en": "Deadly Explosives Factory Blasts in Serbia Leave 14 Dead and Thousands Displaced",
+      "zh": "塞爾維亞一家國營炸藥工廠日前發生一系列毀滅性大爆炸，造成至少十四人死亡、數十人受傷。衛星空照圖與現場鑑識顯示，周遭有超過兩千棟民宅與建築遭到嚴重損毀，官方目前正全力調查爆炸原因與是否有疏失責任。",
+      "en": "A series of massive explosions at a state-run explosives factory in Serbia killed at least fourteen people and left dozens injured. Satellite imagery and emergency officials confirmed that more than two thousand surrounding buildings suffered severe structural damage as investigators work to determine the cause of the disaster.",
+      "source": "The Guardian World / BBC World"
     },
     {
       "id": "intl-8",
       "number": 8,
-      "title_zh": "英國石油BP斥資36億美元出清北海資產 結束60年開採歷史",
-      "title_en": "BP Agrees 3.6-Billion-Dollar North Sea Exit, Ending 60 Years of Operations",
-      "zh": "英國能源巨頭英國石油公司宣布以36億美元的價格出售其位於北海的油氣資產，正式結束長達六十年的開採歷史。這項重大交易象徵傳統石油巨頭加速能源資產轉型，預料將在英國引發關於國家能源安全與油氣產業未來的廣泛辯論。",
-      "en": "Energy giant BP has finalized a 3.6-billion-dollar deal to divest its North Sea oil and gas assets, drawing the curtain on six decades of extraction in the basin. The landmark departure is expected to ignite fresh policy debates across Britain regarding the future of domestic energy supplies and decarbonization strategies.",
-      "source": "BBC Business"
+      "title_zh": "中國甘肅清晨發生5.8強震 造成61死百餘人受傷",
+      "title_en": "Magnitude 5.8 Earthquake in China's Gansu Province Kills at Least 61",
+      "zh": "中國甘肅省昨日清晨發生芮氏規模5.8的淺層強震，災情波及鄰近的寧夏地區，已造成至少六十一人罹難、上百人受傷。災區目前因持續降雪與酷寒低溫嚴重阻礙搜救進度，多達六千棟民房受損，災民安置備受考驗。",
+      "en": "A shallow magnitude five point eight earthquake struck China's Gansu province and neighboring regions, killing at least sixty-one people and injuring over one hundred. Rescuers are battling freezing temperatures and heavy snow to locate survivors, with more than six thousand homes damaged across the mountainous disaster zone.",
+      "source": "公視新聞 PTS"
     },
     {
       "id": "intl-9",
       "number": 9,
-      "title_zh": "索馬利亞國家航空停飛35年後重新起航 首飛奈洛比",
-      "title_en": "Somali Airlines Takes to the Skies Again 35 Years After Civil War Outbreak",
-      "zh": "在索馬利亞爆發內戰停航長達35年之後，索馬利亞國家航空公司今天在首都摩加迪休國際機場舉行隆重複航儀式，首班客機順利飛往肯亞首都奈洛比。這項復航被視為該國戰後重建以及恢復區域經貿交通的重要象徵。",
-      "en": "Somali Airlines has resumed scheduled passenger service for the first time in 35 years, following an inaugural flight from Mogadishu to Nairobi on Monday. The reopening of the national flag carrier marks a momentous milestone in Somalia's gradual post-war recovery and civil aviation restoration.",
+      "title_zh": "歐洲央行新版歐元紙幣出爐 翠鳥白鸛自然圖樣雀屏中選",
+      "title_en": "European Central Bank Unveils Wildlife Design for Next-Generation Euro Banknotes",
+      "zh": "歐洲中央銀行宣布新一代歐元紙幣的設計競賽結果，以歐洲水域空中的白鸛、翠鳥等野生鳥類為主題的設計拔得頭籌。這套充滿自然生態意象的全新紙幣預計將於2031年正式發行流通，象徵歐洲永續與自然多樣性。",
+      "en": "The European Central Bank has announced the winning theme for its redesigned euro banknotes, featuring native wildlife such as kingfishers and white storks soaring over European rivers. Expected to enter public circulation by 2031, the updated banknotes emphasize biodiversity and environmental sustainability.",
       "source": "The Guardian World"
     },
     {
       "id": "intl-10",
       "number": 10,
-      "title_zh": "日本2026年度漢字出爐 「嵐」字奪冠呼應人氣男團活動終止",
-      "title_en": "Japan Selects 'Arashi' as 2026 Kanji of the Year Marking Boy Band's Final Activities",
-      "zh": "日本漢字能力檢定協會今天在京都清水寺公布2026年日本年度漢字，最終由代表暴風雨或山嵐的「嵐」字拔得頭籌。評選結果主要呼應了日本國民天團「嵐」宣布正式終止團體活動的消息，同時也反映了過去一年全球政治與經濟局勢的風雲變幻。",
-      "en": "Japan has unveiled 'Arashi' as its Kanji of the Year for 2026 during the annual ceremony at Kiyomizu Temple in Kyoto. The winning character reflects the public impact of the iconic pop group Arashi concluding its group activities, while also symbolizing turbulent weather and geopolitical storms throughout the past year.",
-      "source": "公視新聞 PTS"
+      "title_zh": "美股四大指數重挫 道瓊下跌近五百點費半跌逾百分之三",
+      "title_en": "Wall Street Sinks as Dow Drops Nearly 500 Points and Tech Shares Falter",
+      "zh": "受到市場對人工智慧資本支出前景疑慮再起，以及金融銀行股走弱影響，華爾街股市全面收黑。道瓊工業指數終場重挫四百九十四點，費城半導體指數跌幅逾百分之三，台積電美股ADR亦受到拖累下跌超過百分之二。",
+      "en": "US markets dropped sharply as renewed skepticism over artificial intelligence investments combined with weakness in banking stocks weighed on investor sentiment. The Dow fell nearly five hundred points, while the semiconductor benchmark slid over three percent, pulling TSMC's American Depositary Receipts down more than two percent.",
+      "source": "Yahoo新聞 / 鉅亨網"
     }
   ],
   "closing": {
-    "zh": "以上是今天早上的台英雙語晨間新聞。感謝您的收聽，祝您本週工作順利、心情愉快，我們明天同一時間再會！",
-    "en": "That concludes this morning's bilingual news broadcast. Thank you for listening. We wish you a productive and wonderful week ahead, and we look forward to bringing you the news again tomorrow morning."
+    "zh": "以上是今天的早安台灣雙語新聞廣播，感謝您的收聽。出門請記得添衣保暖並攜帶雨具，祝您度過充實愉快的一天，我們明天見！",
+    "en": "That concludes today's broadcast of Taiwan's Daily Bilingual Morning News. Thank you for listening. Stay warm, remember your umbrella, and have a productive Tuesday. See you tomorrow!"
   }
 }

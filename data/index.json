@@ -1,16 +1,16 @@
 {
-  "latest": "2026-12-14",
-  "updated_at": "2026-12-14T13:04:44Z",
+  "latest": "2026-12-15",
+  "updated_at": "2026-12-14T22:17:12Z",
   "dates": [
     {
-      "date": "2026-12-14",
-      "weekday_zh": "星期一",
-      "weekday_en": "Monday",
+      "date": "2026-12-15",
+      "weekday_zh": "星期二",
+      "weekday_en": "Tuesday",
       "taiwan_count": 10,
       "international_count": 10,
-      "lead_zh": "台灣奪五人制棒球世界盃隊史首冠 逆轉勝古巴",
-      "lead_en": "Taiwan Wins First-Ever Baseball5 World Cup Championship with Comeback Against Cuba",
-      "generated_at": "2026-12-14T21:03:49+08:00"
+      "lead_zh": "台灣五人制棒球世界盃逆轉勝古巴 首度奪下世界冠軍",
+      "lead_en": "Taiwan Clinches Historic First Title at Baseball5 World Cup Against Cuba",
+      "generated_at": "2026-12-15T06:16:08+08:00"
     }
   ]
 }

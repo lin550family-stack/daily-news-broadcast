@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-14",
-  "audio_url": "audio/2026-12-14.mp3",
-  "duration": 1262.54,
+  "date": "2026-12-15",
+  "audio_url": "audio/2026-12-15.mp3",
+  "duration": 1180.34,
   "zh_voice": "zh-TW-HsiaoChenNeural",
   "en_voice": "en-US-AriaNeural",
-  "generated_at": "2026-12-14T13:05:40Z",
+  "generated_at": "2026-12-14T22:18:02Z",
   "chapters": [
     {
       "index": 0,
@@ -14,10 +14,10 @@
       "section": "opening",
       "lang": "zh",
       "badge": "開場白 · 中文",
-      "title": "2026-12-14 星期一 晨間播報",
+      "title": "2026-12-15 星期二 晨間播報",
       "start": 0.0,
-      "end": 13.104,
-      "duration": 13.104
+      "end": 13.008,
+      "duration": 13.008
     },
     {
       "index": 1,
@@ -26,10 +26,10 @@
       "section": "opening",
       "lang": "en",
       "badge": "Opening · English",
-      "title": "2026-12-14 Monday Morning Briefing",
-      "start": 13.454,
-      "end": 28.166,
-      "duration": 14.712
+      "title": "2026-12-15 Tuesday Morning Briefing",
+      "start": 13.358,
+      "end": 27.566,
+      "duration": 14.208
     },
     {
       "index": 2,
@@ -39,8 +39,8 @@
       "lang": "zh",
       "badge": "台灣頭條導言",
       "title": "台灣 10 大頭條新聞",
-      "start": 28.866,
-      "end": 33.282,
+      "start": 28.266,
+      "end": 32.682,
       "duration": 4.416
     },
     {
@@ -51,8 +51,8 @@
       "lang": "en",
       "badge": "Taiwan Intro",
       "title": "Top 10 Taiwan Headlines",
-      "start": 33.632,
-      "end": 37.712,
+      "start": 33.032,
+      "end": 37.112,
       "duration": 4.08
     },
     {
@@ -62,10 +62,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #1 · 中文",
-      "title": "台灣奪五人制棒球世界盃隊史首冠 逆轉勝古巴",
-      "start": 38.412,
-      "end": 62.892,
-      "duration": 24.48
+      "title": "台灣五人制棒球世界盃逆轉勝古巴 首度奪下世界冠軍",
+      "start": 37.812,
+      "end": 64.404,
+      "duration": 26.592
     },
     {
       "index": 5,
@@ -74,10 +74,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #1 · English",
-      "title": "Taiwan Wins First-Ever Baseball5 World Cup Championship with Comeback Against Cuba",
-      "start": 63.242,
-      "end": 89.186,
-      "duration": 25.944
+      "title": "Taiwan Clinches Historic First Title at Baseball5 World Cup Against Cuba",
+      "start": 64.754,
+      "end": 87.554,
+      "duration": 22.8
     },
     {
       "index": 6,
@@ -86,10 +86,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #2 · 中文",
-      "title": "境外高價招募架設RTK基準站 國防部籲民眾切勿觸法",
-      "start": 89.886,
-      "end": 119.982,
-      "duration": 30.096
+      "title": "週末挑戰首波大陸冷氣團 低溫下探11度濕冷長達6天",
+      "start": 88.254,
+      "end": 114.822,
+      "duration": 26.568
     },
     {
       "index": 7,
@@ -98,10 +98,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #2 · English",
-      "title": "Defense Minister Warns Public Against Hosting High-Precision RTK Navigation Stations for Overseas Entities",
-      "start": 120.332,
-      "end": 152.108,
-      "duration": 31.776
+      "title": "Taiwan Faces Season's First Continental Cold Surge, Plunging to 11 Degrees",
+      "start": 115.172,
+      "end": 140.372,
+      "duration": 25.2
     },
     {
       "index": 8,
@@ -110,10 +110,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #3 · 中文",
-      "title": "台股反彈守住三萬七千點 外資轉買終止連六賣",
-      "start": 152.808,
-      "end": 184.008,
-      "duration": 31.2
+      "title": "境外業者高薪利誘設高精準基準站 國防部警示涉法風險",
+      "start": 141.072,
+      "end": 168.336,
+      "duration": 27.264
     },
     {
       "index": 9,
@@ -122,10 +122,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #3 · English",
-      "title": "Taiwan Stock Index Rebounds Above 37,000 Points as Foreign Investors End Six-Day Selling Streak",
-      "start": 184.358,
-      "end": 217.142,
-      "duration": 32.784
+      "title": "Defense Ministry Warns Against Installing Foreign-Funded RTK Base Stations",
+      "start": 168.686,
+      "end": 197.462,
+      "duration": 28.776
     },
     {
       "index": 10,
@@ -134,10 +134,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #4 · 中文",
-      "title": "花蓮縣長重新計票出爐 游淑貞勝張峻238票維持當選",
-      "start": 217.842,
-      "end": 252.258,
-      "duration": 34.416
+      "title": "南韓爆軍火零件走私案 涉海鯤號魚雷發射管引發關注",
+      "start": 198.162,
+      "end": 224.346,
+      "duration": 26.184
     },
     {
       "index": 11,
@@ -146,10 +146,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #4 · English",
-      "title": "Hualien Recount Confirms Yu Shu-chen Election Victory with Margin Narrowed to 238 Votes",
-      "start": 252.608,
-      "end": 283.832,
-      "duration": 31.224
+      "title": "South Korean Probe Involves Alleged Smuggling of Submarine Torpedo Tubes to Taiwan",
+      "start": 224.696,
+      "end": 252.272,
+      "duration": 27.576
     },
     {
       "index": 12,
@@ -158,10 +158,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #5 · 中文",
-      "title": "中山大學開發AI模型SPROTify 助力癌症早期精準診斷",
-      "start": 284.532,
-      "end": 314.868,
-      "duration": 30.336
+      "title": "雙城論壇明日登場 上海踩線團參訪北流北藝中心",
+      "start": 252.972,
+      "end": 278.964,
+      "duration": 25.992
     },
     {
       "index": 13,
@@ -170,10 +170,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #5 · English",
-      "title": "National Sun Yat-sen University Develops AI Model SPROTify for Cancer Biomarker Detection",
-      "start": 315.218,
-      "end": 344.81,
-      "duration": 29.592
+      "title": "Taipei-Shanghai Twin-City Forum Prepares to Open with Cultural Tours",
+      "start": 279.314,
+      "end": 307.826,
+      "duration": 28.512
     },
     {
       "index": 14,
@@ -182,10 +182,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #6 · 中文",
-      "title": "全美上百城市亞裔示威悼念梁傑財 台灣家屬赴美奔喪",
-      "start": 345.51,
-      "end": 374.262,
-      "duration": 28.752
+      "title": "華信航空高花航線載客不佳 明年二月中旬起正式停飛",
+      "start": 308.526,
+      "end": 334.374,
+      "duration": 25.848
     },
     {
       "index": 15,
@@ -194,10 +194,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #6 · English",
-      "title": "Asian Communities Across Hundreds of US Cities Hold Rallies for Murdered Chef Liang Jie-cai",
-      "start": 374.612,
-      "end": 402.308,
-      "duration": 27.696
+      "title": "Mandarin Airlines to Terminate Kaohsiung-Hualien Route in Mid-February",
+      "start": 334.724,
+      "end": 362.444,
+      "duration": 27.72
     },
     {
       "index": 16,
@@ -206,10 +206,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #7 · 中文",
-      "title": "華信航空明年2月11日起停飛高雄花蓮航線",
-      "start": 403.008,
-      "end": 429.096,
-      "duration": 26.088
+      "title": "手搖飲半糖抽驗近九成標示不實 彰化衛生局查出高糖疑慮",
+      "start": 363.144,
+      "end": 391.536,
+      "duration": 28.392
     },
     {
       "index": 17,
@@ -218,10 +218,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #7 · English",
-      "title": "Mandarin Airlines to Terminate Kaohsiung-Hualien Route on February 11th Next Year",
-      "start": 429.446,
-      "end": 454.382,
-      "duration": 24.936
+      "title": "Changhua Health Bureau Finds 90 Percent of Half-Sugar Hand-Shaken Drinks Mislabelled",
+      "start": 391.886,
+      "end": 418.31,
+      "duration": 26.424
     },
     {
       "index": 18,
@@ -230,10 +230,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #8 · 中文",
-      "title": "彰化衛生局抽驗手搖飲 近九成半糖飲料含糖量標示不符",
-      "start": 455.082,
-      "end": 486.474,
-      "duration": 31.392
+      "title": "健保高診次個案年看657次 醫改團體呼籲提升整合照護",
+      "start": 419.01,
+      "end": 446.778,
+      "duration": 27.768
     },
     {
       "index": 19,
@@ -242,10 +242,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #8 · English",
-      "title": "Changhua Health Bureau Finds Nearly 90 Percent of Half-Sugar Hand-Shaken Drinks Mislabel Sugar Content",
-      "start": 486.824,
-      "end": 517.016,
-      "duration": 30.192
+      "title": "Record Outpatient Visits Highlight Need for Integrated Healthcare in Taiwan",
+      "start": 447.128,
+      "end": 475.352,
+      "duration": 28.224
     },
     {
       "index": 20,
@@ -254,10 +254,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #9 · 中文",
-      "title": "胰妥讚健保給付門檻明年元旦放寬 估2600名糖友受惠",
-      "start": 517.716,
-      "end": 547.548,
-      "duration": 29.832
+      "title": "花蓮縣長重驗票結果維持 國民黨游淑貞勝出238票定案",
+      "start": 476.052,
+      "end": 503.604,
+      "duration": 27.552
     },
     {
       "index": 21,
@@ -266,10 +266,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #9 · English",
-      "title": "National Health Insurance to Expand Coverage for Ozempic Starting New Year's Day",
-      "start": 547.898,
-      "end": 579.578,
-      "duration": 31.68
+      "title": "Hualien Recount Confirms KMT Candidate Yu Shu-chen Wins by 238 Votes",
+      "start": 503.954,
+      "end": 530.138,
+      "duration": 26.184
     },
     {
       "index": 22,
@@ -278,10 +278,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #10 · 中文",
-      "title": "雙城論壇本週登場 上海踩線團參訪北流北藝中心",
-      "start": 580.278,
-      "end": 610.614,
-      "duration": 30.336
+      "title": "涉反滲透法前主播交保遭撤銷 高雄高分院裁定發回重審",
+      "start": 530.838,
+      "end": 557.238,
+      "duration": 26.4
     },
     {
       "index": 23,
@@ -290,10 +290,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #10 · English",
-      "title": "Taipei-Shanghai Twin City Forum Set for Wednesday as Advance Delegation Visits Cultural Venues",
-      "start": 610.964,
-      "end": 642.092,
-      "duration": 31.128
+      "title": "High Court Overturns Bail Ruling for Former TV Anchor Accused of Espionage",
+      "start": 557.588,
+      "end": 583.628,
+      "duration": 26.04
     },
     {
       "index": 24,
@@ -303,8 +303,8 @@
       "lang": "zh",
       "badge": "國際頭條導言",
       "title": "國際 10 大頭條新聞",
-      "start": 642.792,
-      "end": 647.184,
+      "start": 584.328,
+      "end": 588.72,
       "duration": 4.392
     },
     {
@@ -315,8 +315,8 @@
       "lang": "en",
       "badge": "World Intro",
       "title": "Top 10 International Headlines",
-      "start": 647.534,
-      "end": 652.118,
+      "start": 589.07,
+      "end": 593.654,
       "duration": 4.584
     },
     {
@@ -326,10 +326,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #1 · 中文",
-      "title": "中國甘肅規模5.8強震釀61死 零下低溫大雪增搜救難度",
-      "start": 652.818,
-      "end": 682.674,
-      "duration": 29.856
+      "title": "以色列新內閣批准啟動十月七日調查 納坦雅胡抨擊政治清算",
+      "start": 594.354,
+      "end": 621.234,
+      "duration": 26.88
     },
     {
       "index": 27,
@@ -338,10 +338,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #1 · English",
-      "title": "Magnitude 5.8 Earthquake Strikes Northwest China, Killing at Least 61 Amid Freezing Snow",
-      "start": 683.024,
-      "end": 712.376,
-      "duration": 29.352
+      "title": "Israel Cabinet Approves State Inquiry into October 7 Attacks as Netanyahu Objects",
+      "start": 621.584,
+      "end": 651.632,
+      "duration": 30.048
     },
     {
       "index": 28,
@@ -350,10 +350,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #2 · 中文",
-      "title": "佛州G20峰會登場 川普呼籲尊重普丁線上出席",
-      "start": 713.076,
-      "end": 743.484,
-      "duration": 30.408
+      "title": "G20峰會領袖敦促蒲亭停火 俄宣布耶誕新年短暫停戰",
+      "start": 652.332,
+      "end": 680.796,
+      "duration": 28.464
     },
     {
       "index": 29,
@@ -362,10 +362,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #2 · English",
-      "title": "Trump Welcomes World Leaders to Florida G20 Summit, Urging Respectful Stance on Putin",
-      "start": 743.834,
-      "end": 775.082,
-      "duration": 31.248
+      "title": "G20 Leaders Confront Putin as Russia Confirms Brief Holiday Ceasefires",
+      "start": 681.146,
+      "end": 708.53,
+      "duration": 27.384
     },
     {
       "index": 30,
@@ -374,10 +374,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #3 · 中文",
-      "title": "以色列新總理艾森科特上任 啟動10月7日攻擊事件獨立調查",
-      "start": 775.782,
-      "end": 804.438,
-      "duration": 28.656
+      "title": "英相指控俄對英能源網路發動網攻 國防面臨戰備調整",
+      "start": 709.23,
+      "end": 737.406,
+      "duration": 28.176
     },
     {
       "index": 31,
@@ -386,10 +386,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #3 · English",
-      "title": "Israeli Prime Minister Eisenkot Takes Office, Approving Long-Delayed Probe into Oct 7 Failures",
-      "start": 804.788,
-      "end": 833.612,
-      "duration": 28.824
+      "title": "UK Accuses Russia of Energy Cyberattack Amid Defence Modernization Challenges",
+      "start": 737.756,
+      "end": 765.62,
+      "duration": 27.864
     },
     {
       "index": 32,
@@ -398,10 +398,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #4 · 中文",
-      "title": "Meta旗下IG、臉書及WhatsApp大規模當機 現已全面修復",
-      "start": 834.312,
-      "end": 862.416,
-      "duration": 28.104
+      "title": "巴西亞馬遜守護者首領勞尼逝世 享壽94歲全球哀悼",
+      "start": 766.32,
+      "end": 793.92,
+      "duration": 27.6
     },
     {
       "index": 33,
@@ -410,10 +410,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #4 · English",
-      "title": "Meta Resolves Widespread Global Outage Affecting Instagram, Facebook, and WhatsApp",
-      "start": 862.766,
-      "end": 890.294,
-      "duration": 27.528
+      "title": "Global Champion of Amazon Rainforest Chief Raoni Passes Away at 94",
+      "start": 794.27,
+      "end": 822.71,
+      "duration": 28.44
     },
     {
       "index": 34,
@@ -422,10 +422,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #5 · 中文",
-      "title": "加拿大倡議中型國家經濟自主 敲定與印度全面貿易協定",
-      "start": 890.994,
-      "end": 918.546,
-      "duration": 27.552
+      "title": "加拿大推動經貿自主避美關稅 與印度達成全面貿易協定",
+      "start": 823.41,
+      "end": 849.114,
+      "duration": 25.704
     },
     {
       "index": 35,
@@ -434,10 +434,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #5 · English",
-      "title": "Canada Secures Comprehensive Trade Pact with India to Build Economic Resilience",
-      "start": 918.896,
-      "end": 946.904,
-      "duration": 28.008
+      "title": "Canada Concludes Comprehensive Trade Deal with India to Bolster Autonomy",
+      "start": 849.464,
+      "end": 876.2,
+      "duration": 26.736
     },
     {
       "index": 36,
@@ -446,10 +446,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #6 · 中文",
-      "title": "英國指控俄國對其能源系統發動重大網路攻擊 揚言反制",
-      "start": 947.604,
-      "end": 976.74,
-      "duration": 29.136
+      "title": "國際執法打擊勒索軟體Akira 查封300台伺服器破案",
+      "start": 876.9,
+      "end": 903.252,
+      "duration": 26.352
     },
     {
       "index": 37,
@@ -458,10 +458,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #6 · English",
-      "title": "UK Accuses Russian State Hackers of Launching Major Cyberattack on Energy Infrastructure",
-      "start": 977.09,
-      "end": 1003.922,
-      "duration": 26.832
+      "title": "Multinational Police Operation Takes Down Akira Ransomware Infrastructure",
+      "start": 903.602,
+      "end": 930.986,
+      "duration": 27.384
     },
     {
       "index": 38,
@@ -470,10 +470,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #7 · 中文",
-      "title": "日本法院判處跨境強盜集團首腦「魯夫」渡邊優樹死刑",
-      "start": 1004.622,
-      "end": 1035.342,
-      "duration": 30.72
+      "title": "塞爾維亞炸藥廠致命爆炸致14死 逾兩千棟建築毀損",
+      "start": 931.686,
+      "end": 959.478,
+      "duration": 27.792
     },
     {
       "index": 39,
@@ -482,10 +482,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #7 · English",
-      "title": "Tokyo Court Sentences 'Luffy' Robbery Ring Boss Yuki Watanabe to Death",
-      "start": 1035.692,
-      "end": 1063.124,
-      "duration": 27.432
+      "title": "Deadly Explosives Factory Blasts in Serbia Leave 14 Dead and Thousands Displaced",
+      "start": 959.828,
+      "end": 986.348,
+      "duration": 26.52
     },
     {
       "index": 40,
@@ -494,10 +494,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #8 · 中文",
-      "title": "英國石油BP斥資36億美元出清北海資產 結束60年開採歷史",
-      "start": 1063.824,
-      "end": 1093.032,
-      "duration": 29.208
+      "title": "中國甘肅清晨發生5.8強震 造成61死百餘人受傷",
+      "start": 987.048,
+      "end": 1014.336,
+      "duration": 27.288
     },
     {
       "index": 41,
@@ -506,10 +506,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #8 · English",
-      "title": "BP Agrees 3.6-Billion-Dollar North Sea Exit, Ending 60 Years of Operations",
-      "start": 1093.382,
-      "end": 1122.446,
-      "duration": 29.064
+      "title": "Magnitude 5.8 Earthquake in China's Gansu Province Kills at Least 61",
+      "start": 1014.686,
+      "end": 1041.71,
+      "duration": 27.024
     },
     {
       "index": 42,
@@ -518,10 +518,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #9 · 中文",
-      "title": "索馬利亞國家航空停飛35年後重新起航 首飛奈洛比",
-      "start": 1123.146,
-      "end": 1150.386,
-      "duration": 27.24
+      "title": "歐洲央行新版歐元紙幣出爐 翠鳥白鸛自然圖樣雀屏中選",
+      "start": 1042.41,
+      "end": 1069.506,
+      "duration": 27.096
     },
     {
       "index": 43,
@@ -530,10 +530,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #9 · English",
-      "title": "Somali Airlines Takes to the Skies Again 35 Years After Civil War Outbreak",
-      "start": 1150.736,
-      "end": 1177.208,
-      "duration": 26.472
+      "title": "European Central Bank Unveils Wildlife Design for Next-Generation Euro Banknotes",
+      "start": 1069.856,
+      "end": 1097.504,
+      "duration": 27.648
     },
     {
       "index": 44,
@@ -542,10 +542,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #10 · 中文",
-      "title": "日本2026年度漢字出爐 「嵐」字奪冠呼應人氣男團活動終止",
-      "start": 1177.908,
-      "end": 1208.364,
-      "duration": 30.456
+      "title": "美股四大指數重挫 道瓊下跌近五百點費半跌逾百分之三",
+      "start": 1098.204,
+      "end": 1125.54,
+      "duration": 27.336
     },
     {
       "index": 45,
@@ -554,10 +554,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #10 · English",
-      "title": "Japan Selects 'Arashi' as 2026 Kanji of the Year Marking Boy Band's Final Activities",
-      "start": 1208.714,
-      "end": 1237.25,
-      "duration": 28.536
+      "title": "Wall Street Sinks as Dow Drops Nearly 500 Points and Tech Shares Falter",
+      "start": 1125.89,
+      "end": 1152.938,
+      "duration": 27.048
     },
     {
       "index": 46,
@@ -567,9 +567,9 @@
       "lang": "zh",
       "badge": "結語 · 中文",
       "title": "今日新聞播報結語",
-      "start": 1237.95,
-      "end": 1249.422,
-      "duration": 11.472
+      "start": 1153.638,
+      "end": 1166.214,
+      "duration": 12.576
     },
     {
       "index": 47,
@@ -579,9 +579,9 @@
       "lang": "en",
       "badge": "Closing · English",
       "title": "Broadcast Sign-Off",
-      "start": 1249.772,
-      "end": 1262.54,
-      "duration": 12.768
+      "start": 1166.564,
+      "end": 1180.34,
+      "duration": 13.776
     }
   ]
 }
