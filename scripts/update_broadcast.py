@@ -17,7 +17,7 @@ HEADING_RE = re.compile(r"^\s{0,3}#{1,6}\s+", re.MULTILINE)
 BULLET_RE = re.compile(r"^\s*[-*]\s+", re.MULTILINE)
 MULTI_SPACE_RE = re.compile(r"[ \t]{2,}")
 
-MAX_ARCHIVE_DAYS = 90
+MAX_ARCHIVE_DAYS = 1
 
 
 def clean_speech_text(value: str) -> str:
@@ -169,6 +169,19 @@ def update_index(data_dir: Path, payload: dict[str, Any]) -> dict[str, Any]:
     return index_obj
 
 
+def prune_old_data_files(data_dir: Path, keep_date: str) -> list[str]:
+    """Delete dated broadcast JSON files other than keep_date."""
+    removed: list[str] = []
+    for path in sorted(data_dir.glob("*.json")):
+        if DATE_RE.match(path.stem) and path.stem != keep_date:
+            try:
+                path.unlink()
+                removed.append(path.name)
+            except OSError:
+                pass
+    return removed
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="Validate and publish daily bilingual news broadcast JSON."
@@ -214,9 +227,11 @@ def main() -> int:
     if index_obj["latest"] == normalized["date"] or not latest_path.exists():
         write_json(latest_path, normalized)
 
+    removed = prune_old_data_files(data_dir, index_obj["latest"])
+    removed_note = f"; pruned old data: {', '.join(removed)}" if removed else ""
     print(
         f"Published {normalized['date']} -> {dated_path}, {latest_path}, {data_dir / 'index.json'} "
-        f"(archive days: {len(index_obj['dates'])})"
+        f"(archive days: {len(index_obj['dates'])}{removed_note})"
     )
     return 0
 
