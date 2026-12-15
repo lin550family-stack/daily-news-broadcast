@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "date": "2026-12-16",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-12-16T06:16:20+08:00",
+  "weekday_zh": "星期三",
+  "weekday_en": "Wednesday",
+  "opening": {
+    "zh": "早安，今天是2026年12月16日星期三。歡迎收聽今天的台英雙語晨間新聞廣播，為您掌握國內外重要脈動與最新局勢。",
+    "en": "Good morning. Today is Wednesday, December 16th, 2026. Welcome to your Daily Bilingual Morning News Broadcast, bringing you the essential domestic and global updates for today."
+  },
+  "taiwan": [
+    {
+      "id": "tw-1",
+      "number": 1,
+      "title_zh": "雙城論壇台北登場 上海副市長盧山率團抵台交流",
+      "title_en": "Taipei-Shanghai Twin-City Forum Begins as Shanghai Vice Mayor Arrives in Taiwan",
+      "zh": "台北上海雙城論壇今天正式登場，上海市副市長盧山率領訪問團於昨天抵達台北，隨即前往民生水資源中心及台北市立動物園參訪。台北市長蔣萬安昨晚設宴歡迎訪團，雙方期盼在城市市政與文化交流上持續維持穩定互動。",
+      "en": "The Taipei-Shanghai Twin-City Forum officially opens today following the arrival of a Shanghai delegation led by Vice Mayor Lu Shan yesterday. During the visit, the delegation toured the Minsheng Water Reclamation Center and the Taipei Zoo. Taipei Mayor Chiang Wan-an hosted a welcome banquet, expressing hopes for continued stable municipal and cultural exchanges.",
+      "source": "公視新聞 / UDN"
+    },
+    {
+      "id": "tw-2",
+      "number": 2,
+      "title_zh": "科技股回神台積電ADR翻紅 台指期夜盤攻上36000點大關",
+      "title_en": "Tech Stocks Rebound Pushes TSMC ADR and Night Futures Past 36,000 Mark",
+      "zh": "受美股甲骨文財報與科技股反彈激勵，台積電ADR翻紅走揚，帶動台指期夜盤強勁反彈，成功站回36000點整數大關。市場分析指出，隨著台指期即將結算與超級央行週登場，投資人仍密切關注外資動向與國際資金流向。",
+      "en": "Boosted by strong earnings from Oracle and a broader rebound across tech stocks, TSMC's American Depositary Receipts rallied, propelling Taiwan index night futures back above the 36,000 threshold. Market analysts noted that ahead of futures settlement and a busy central bank week, investors continue to watch foreign capital flows closely.",
+      "source": "Yahoo股市 / 工商時報"
+    },
+    {
+      "id": "tw-3",
+      "number": 3,
+      "title_zh": "海鯤號潛艦進度受外媒關注 涉魚雷管出口爭議台船低調",
+      "title_en": "Indigenous Submarine Hai Kun Draws Global Attention Amid Component Export Reports",
+      "zh": "外媒經濟學人報導台灣首艘國造潛艦海鯤號預計於明年初交艦，盛讚建造進度；但南韓媒體同時傳出韓警正在調查韓製魚雷管涉嫌非法出口至台灣。海軍與台船對此表示涉及機敏資訊不予評論，強調潛艦測試正依計畫穩健進行。",
+      "en": "The Economist reported that Taiwan's first indigenous defense submarine, the Hai Kun, is slated for delivery early next year, commending its construction progress. Meanwhile, South Korean media reported an inquiry into allegations that South Korean torpedo launch tubes were illegally exported to Taiwan. Both Taiwan's Navy and CSBC Corporation declined to comment on classified details, maintaining that testing is proceeding according to plan.",
+      "source": "公視新聞 / ETtoday新聞雲"
+    },
+    {
+      "id": "tw-4",
+      "number": 4,
+      "title_zh": "疑涉詐領助理費 國民黨資深北市議員汪志冰遭約談",
+      "title_en": "Veteran Taipei City Councilor Wang Chih-bing Questioned in Assistant Subsidy Probe",
+      "zh": "剛當選連任的國民黨資深台北市議員汪志冰，因涉嫌詐領公費助理補助費，昨天遭士林地檢署發動搜索。檢調帶回包括汪志冰在內的九名被告與三名證人深入調查，全案朝向貪污治罪條例等罪嫌偵辦。",
+      "en": "Veteran Kuomintang Taipei City Councilor Wang Chih-bing was questioned yesterday after the Shilin District Prosecutors Office searched ten locations over allegations of defrauding public assistant subsidies. Investigators questioned nine defendants, including Wang, alongside three witnesses in an ongoing probe under anti-corruption statutes.",
+      "source": "自由時報 / 公視新聞"
+    },
+    {
+      "id": "tw-5",
+      "number": 5,
+      "title_zh": "勞動部發布企業AI勞動指引 規範錄取與解僱不得僅由演算法決定",
+      "title_en": "Ministry of Labor Issues AI Guidelines Requiring Human Oversight in Hiring and Firing",
+      "zh": "勞動部發布雇主運用人工智慧的勞動權益保障指引，明確規範企業若導入AI進行人資管理，涉及員工錄取、考績評核或解僱等重大權益事項，仍必須保留人工審核機制。雇主應善盡最終決策責任，防範演算法偏見與歧視風險。",
+      "en": "Taiwan's Ministry of Labor has published guidance on employee rights regarding employer AI usage, stipulating that major decisions such as hiring, performance appraisals, and terminations must retain human oversight. Employers bear ultimate accountability and must actively prevent algorithmic bias and discrimination.",
+      "source": "公視新聞 / 中央社"
+    },
+    {
+      "id": "tw-6",
+      "number": 6,
+      "title_zh": "教召新制引發免召質疑 國防部澄清軍需產業人員依法列優先緩召",
+      "title_en": "Defense Ministry Clarifies Reservist Call-up Policy for Defense-Related Tech Staff",
+      "zh": "國防部即將推動教召連訓新制，針對外界傳聞台積電等高科技產業工程師可全面免除教召，國防部澄清表示選員完全由電腦隨機媒合。但針對符合國防法規的戰時軍需工業關鍵從業人員，軍方依法得排定優先緩召或儘後召集。",
+      "en": "As Taiwan prepares to update its 14-day reservist training program, rumors surfaced suggesting engineers at top chipmakers like TSMC could be exempt. The Ministry of National Defense clarified that participant selection remains computer-randomized, though certified workers in critical defense-support industries may qualify for legally defined deferments.",
+      "source": "公視新聞"
+    },
+    {
+      "id": "tw-7",
+      "number": 7,
+      "title_zh": "事後避孕藥擬採雙軌制 衛福部預計明年首季試辦藥師指示購藥",
+      "title_en": "Ministry of Health to Pilot Dual-Track System for Morning-After Pill Next Year",
+      "zh": "衛福部長石崇良宣布，事後避孕藥取得管道未來將比照日本朝雙軌制規劃，除既有的醫師處方籤外，亦開放由藥師評估指示用藥。衛福部預計於明年第一季完成相關法制程序，並在特定藥局展開全國試辦，以提升用藥安全性與隱私保障。",
+      "en": "Minister of Health and Welfare Shih Chung-liang announced that emergency contraceptive pills will transition toward a Japanese-style dual-track system, permitting access via both physician prescriptions and pharmacist consultations. The ministry expects to complete regulatory procedures in the first quarter of next year and initiate a nationwide pharmacy pilot program.",
+      "source": "公視新聞"
+    },
+    {
+      "id": "tw-8",
+      "number": 8,
+      "title_zh": "前主播林宸佑涉共諜案更裁70萬交保 檢方憂國安破口再提抗告",
+      "title_en": "Former Anchor in Espionage Case Granted Higher Bail Prompting Fresh Appeal",
+      "zh": "涉入國安共諜案的前電視台主播林宸佑日前獲法院裁定交保，經高檢署抗告發回後，法院更裁將保證金提高至70萬元並配戴電子腳鐶防逃。檢方對此裁定仍不服，認為被告涉案情節重大且有逃亡風險，已再度提出抗告。",
+      "en": "Former television anchor Lin Chen-yu, indicted in an espionage case, was granted bail of 700,000 New Taiwan dollars and ordered to wear an electronic monitoring bracelet following a rehearing. Dissatisfied with the decision, prosecutors warned of national security risks and flight hazards, announcing another formal appeal against the bail ruling.",
+      "source": "公視新聞"
+    },
+    {
+      "id": "tw-9",
+      "number": 9,
+      "title_zh": "海地幫派危機惡化 外交部重申持續推動友邦人道援助",
+      "title_en": "Foreign Ministry Reaffirms Humanitarian Assistance to Embattled Ally Haiti",
+      "zh": "面對邦交國海地境內黑幫暴力猖獗與國際維安部隊的資金短缺，外交部表示台灣正與美方等理念相近夥伴密切溝通。外交部強調，今年已累計向海地捐贈超過九千公噸食米，未來將持續推動雙邊民生合作計畫，協助友邦度過動盪期。",
+      "en": "In response to escalating gang violence in Haiti and international calls for peacekeeping funding, Taiwan's Ministry of Foreign Affairs stated it is coordinating closely with like-minded partners including the United States. The ministry noted Taiwan has donated over 9,600 metric tons of rice this year and will sustain humanitarian cooperation to assist the allied nation.",
+      "source": "公視新聞"
+    },
+    {
+      "id": "tw-10",
+      "number": 10,
+      "title_zh": "雙子座流星雨達極大期 中南部觀測條件良好吸引大批追星族",
+      "title_en": "Geminid Meteor Shower Peaks with Up to 150 Meteors Hourly Across Taiwan",
+      "zh": "年度三大流星雨之一的雙子座流星雨迎來極大期，台北市立天文館指出每小時天頂流星數最高可達150顆。由於中南部天候較為穩定晴朗，吸引眾多天文愛好者前往高山及海濱空曠處觀測璀璨夜空。",
+      "en": "The annual Geminid meteor shower has reached its peak activity, with the Taipei Astronomical Museum reporting an estimated peak rate of up to 150 meteors per hour. Clearer weather in central and southern Taiwan offered optimal viewing conditions, drawing stargazers across the island to high-altitude and coastal sites.",
+      "source": "公視新聞"
+    }
+  ],
+  "international": [
+    {
+      "id": "intl-1",
+      "number": 1,
+      "title_zh": "俄烏啟動開戰以來最大規模換俘 預計釋放逾三千名戰俘",
+      "title_en": "Russia and Ukraine Begin Largest Prisoner of War Exchange of the Conflict",
+      "zh": "在國際多方斡旋之下，俄羅斯與烏克蘭在白俄羅斯邊境展開了兩國衝突爆發以來最大規模的戰俘交換行動。首批近千名戰俘已順利越過邊界返國，雙方預計在數日內完成超過三千四百名戰俘的遣返工作。",
+      "en": "Russia and Ukraine have commenced the largest prisoner of war exchange since the conflict began, following mediated negotiations. Nearly one thousand prisoners crossed the border during the first phase in Belarus, with officials expecting more than 3,400 captives to be repatriated over the multi-day operation.",
+      "source": "BBC / DW"
+    },
+    {
+      "id": "intl-2",
+      "number": 2,
+      "title_zh": "霍爾木茲海峽多艘油輪遇襲 中東重要航道緊張情勢再度加劇",
+      "title_en": "Multiple Oil Tankers Attacked in Strait of Hormuz Stoking Maritime Tensions",
+      "zh": "英國海事貿易行動辦公室證實，多艘國際油輪在波斯灣咽喉要道霍爾木茲海峽遭遇襲擊並起火燃燒。中東海上運輸安全疑慮遽增，這起事件再度加劇了波斯灣周邊國家與全球能源市場的緊張情緒。",
+      "en": "The United Kingdom Maritime Trade Operations confirmed that several oil tankers were attacked and caught fire in the strategic Strait of Hormuz. The incidents have severely heightened maritime security concerns along critical Persian Gulf trade routes, reigniting anxiety across global energy markets.",
+      "source": "ABC News / Al Jazeera"
+    },
+    {
+      "id": "intl-3",
+      "number": 3,
+      "title_zh": "美越在G20期間簽署重大貿易協定 越南採購百億波音客機並降關稅",
+      "title_en": "US and Vietnam Ink Major Trade Pact at G20 Featuring Boeing Aircraft Deal",
+      "zh": "美國與越南在二十國集團峰會期間簽署重大貿易協定。根據協議，越南將全面取消對絕大多數美國工農業產品的進口關稅，並向美國波音公司採購二十架全新民航客機，總採購合約金額預估超過190億美元。",
+      "en": "The United States and Vietnam signed a major bilateral trade agreement on the sidelines of the G20 summit. Under the pact, Vietnam will eliminate tariffs on most American industrial and agricultural goods while ordering 20 new commercial jetliners from Boeing in a deal valued at over 19 billion dollars.",
+      "source": "公視新聞"
+    },
+    {
+      "id": "intl-4",
+      "number": 4,
+      "title_zh": "歐洲各國拍板獨立載人太空計畫 降低對NASA與SpaceX依賴",
+      "title_en": "Europe Commits 260 Million Euros to Independent Human Spaceflight Initiative",
+      "zh": "歐洲太空總署多國部長會議通過一項具歷史意義的決定，將撥款兩億六千萬歐元啟動歐洲首個完全自主的載人太空飛行計畫。歐洲各國計畫在未來十年投入百億歐元，以在地緣政治變局中建立獨立的航天發射能力。",
+      "en": "Ministers from European Space Agency member states approved a historic decision to allocate 260 million euros to kick off Europe's first independent human spaceflight program. The decade-long project, estimated at 10 billion euros, aims to secure autonomous space capabilities amid shifting geopolitical dynamics.",
+      "source": "The Guardian / BBC"
+    },
+    {
+      "id": "intl-5",
+      "number": 5,
+      "title_zh": "德國極右翼邦首長籌設再移民辦公室 爭議驅逐政策引發歐洲關注",
+      "title_en": "Far-Right German State Premier Plans Remigration Office for Mass Deportations",
+      "zh": "德國極右翼另類選擇黨籍的薩克森安哈特邦首長發表就任演說，宣布將正式成立再移民專責辦公室，專門統籌大規模遣返無居留權移民。這項強硬排外政策與針對尋求庇護者的強制勞動提議，在德國政壇與歐盟內部引發強烈震動。",
+      "en": "The newly installed premier of Germany's Saxony-Anhalt state from the far-right Alternative for Germany announced plans to establish a remigration office dedicated to organizing mass deportations. The contentious move alongside mandatory work requirements for asylum seekers has sparked fierce political backlash across Germany and Europe.",
+      "source": "DW / BBC / The Guardian"
+    },
+    {
+      "id": "intl-6",
+      "number": 6,
+      "title_zh": "G20峰會領袖宣言出爐 俄烏戰爭未入文且各國對AI規範分歧",
+      "title_en": "G20 Summit Declaration Omits Ukraine War as Leaders Diverge on AI Rules",
+      "zh": "在美國主辦的二十國集團峰會閉幕後發布三千字領袖聯合宣言，但全文並未提及俄烏戰爭相關字眼，引發外交界高度議論。同時，大會首度全程直播各國首腦在貿易保護主義以及人工智慧全球監管上的明顯歧見。",
+      "en": "The White House released a 3,000-word G20 leaders summit declaration that notably omitted any mention of the war in Ukraine, drawing intense diplomatic scrutiny. The unprecedented live-streamed sessions also laid bare stark divisions among global leaders regarding trade protectionism and international AI governance.",
+      "source": "The Guardian / 公視新聞"
+    },
+    {
+      "id": "intl-7",
+      "number": 7,
+      "title_zh": "巴西加拿大與墨西哥G20結盟 深化三邊合作因應貿易保護主義",
+      "title_en": "Brazil, Canada, and Mexico Deepen Cooperation to Counter Trade Protectionism",
+      "zh": "在G20領袖峰會期間，加拿大、墨西哥與巴西三國領導人達成共識，宣布將進一步深化三邊經貿與政策合作。這三座中等強國希望藉由強化彼此聯盟，共同抵禦日益升溫的單邊關稅壁壘與區域貿易衝擊。",
+      "en": "Leaders from Canada, Mexico, and Brazil agreed during the G20 summit to significantly expand their trilateral economic and policy cooperation. The three middle powers aim to forge a unified front to navigate escalating unilateral tariff pressures and global trade uncertainties.",
+      "source": "Reuters / Bloomberg"
+    },
+    {
+      "id": "intl-8",
+      "number": 8,
+      "title_zh": "歐元紙鈔問世二十餘年首度改版 2030年將以河流與鳥類全面發行",
+      "title_en": "Euro Banknotes to Undergo First Redesign Featuring Rivers and Birds by 2030",
+      "zh": "歐洲中央銀行宣布，自2002年流通以來的歐元紙鈔將進行史上首次全面改版。未來新鈔票將捨棄現有的建築窗門圖案，改以河流與鳥類為核心設計主題，預計於2030年正式在歐元區各國全面發行流通。",
+      "en": "The European Central Bank announced that euro banknotes will undergo their first complete visual redesign since entering circulation in 2002. Moving away from traditional architectural arches and bridges, the new bills will feature rivers and birds as their central motif, with official circulation scheduled for 2030.",
+      "source": "公視新聞"
+    },
+    {
+      "id": "intl-9",
+      "number": 9,
+      "title_zh": "曾多達數十萬隻 愛斯基摩杓鷸獲加拿大官方正式宣告滅絕",
+      "title_en": "Eskimo Curlew Officially Declared Extinct by Canadian Wildlife Authorities",
+      "zh": "加拿大環境當局正式宣布愛斯基摩杓鷸滅絕，這是加拿大超過一個世紀以來首次確認有鳥類物種走向全球滅絕。該鳥種在十九世紀曾廣泛棲息於北美洲且數量達數十萬隻，但因過度獵捕與棲地破壞而徹底消失。",
+      "en": "Canadian environmental authorities have officially declared the Eskimo curlew extinct, marking Canada's first confirmed bird extinction in over a century. Once numbering in the hundreds of thousands across North America, the species vanished due to uncontrolled hunting and widespread habitat destruction.",
+      "source": "The Guardian"
+    },
+    {
+      "id": "intl-10",
+      "number": 10,
+      "title_zh": "AI技術邁向奇點風險 人類追趕步伐恐面臨瓶頸引發國際熱議",
+      "title_en": "Tech Leaders Warn AI Singularity Approach as Human Oversight Struggles",
+      "zh": "人工智慧權威研究機構高層公開示警，AI科技的演進可能已經抵達人類難以全盤跟進理解的奇點前夕。隨著先進模型自主運算能力大幅躍升，國際社會對於建立全球性AI安全防護欄的呼聲正持續增溫。",
+      "en": "Leading figures at top artificial intelligence research labs have warned that the technological singularity may already be underway, with AI progress advancing faster than humans can comfortably track. As autonomous reasoning capabilities accelerate, calls across international forums for enforceable AI safety guardrails are growing louder.",
+      "source": "BBC Technology / AP News"
+    }
+  ],
+  "closing": {
+    "zh": "以上是今天2026年12月16日的台英雙語晨間新聞。感謝您的收聽，祝您擁有充實美好的一天，我們明天同一時間再會。",
+    "en": "That concludes your Daily Bilingual Morning News Broadcast for Wednesday, December 16th, 2026. Thank you for tuning in. Have a productive and wonderful day, and we look forward to joining you again tomorrow."
+  }
+}
