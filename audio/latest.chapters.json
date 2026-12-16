@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-16",
-  "audio_url": "audio/2026-12-16.mp3",
-  "duration": 1210.484,
+  "date": "2026-12-17",
+  "audio_url": "audio/2026-12-17.mp3",
+  "duration": 1291.388,
   "zh_voice": "zh-TW-HsiaoChenNeural",
   "en_voice": "en-US-AriaNeural",
-  "generated_at": "2026-12-15T22:18:00Z",
+  "generated_at": "2026-12-16T22:19:19Z",
   "chapters": [
     {
       "index": 0,
@@ -14,10 +14,10 @@
       "section": "opening",
       "lang": "zh",
       "badge": "開場白 · 中文",
-      "title": "2026-12-16 星期三 晨間播報",
+      "title": "2026-12-17 星期四 晨間播報",
       "start": 0.0,
-      "end": 12.912,
-      "duration": 12.912
+      "end": 12.0,
+      "duration": 12.0
     },
     {
       "index": 1,
@@ -26,10 +26,10 @@
       "section": "opening",
       "lang": "en",
       "badge": "Opening · English",
-      "title": "2026-12-16 Wednesday Morning Briefing",
-      "start": 13.262,
-      "end": 26.774,
-      "duration": 13.512
+      "title": "2026-12-17 Thursday Morning Briefing",
+      "start": 12.35,
+      "end": 25.838,
+      "duration": 13.488
     },
     {
       "index": 2,
@@ -39,8 +39,8 @@
       "lang": "zh",
       "badge": "台灣頭條導言",
       "title": "台灣 10 大頭條新聞",
-      "start": 27.474,
-      "end": 31.89,
+      "start": 26.538,
+      "end": 30.954,
       "duration": 4.416
     },
     {
@@ -51,8 +51,8 @@
       "lang": "en",
       "badge": "Taiwan Intro",
       "title": "Top 10 Taiwan Headlines",
-      "start": 32.24,
-      "end": 36.32,
+      "start": 31.304,
+      "end": 35.384,
       "duration": 4.08
     },
     {
@@ -62,10 +62,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #1 · 中文",
-      "title": "雙城論壇台北登場 上海副市長盧山率團抵台交流",
-      "start": 37.02,
-      "end": 64.764,
-      "duration": 27.744
+      "title": "台積電擴大美國布局增建德州廠 帶動台股上演V型強彈",
+      "start": 36.084,
+      "end": 64.812,
+      "duration": 28.728
     },
     {
       "index": 5,
@@ -74,10 +74,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #1 · English",
-      "title": "Taipei-Shanghai Twin-City Forum Begins as Shanghai Vice Mayor Arrives in Taiwan",
-      "start": 65.114,
-      "end": 95.714,
-      "duration": 30.6
+      "title": "TSMC Expands US Footprint with Texas Plant Sparking Major Taiwan Stock Rebound",
+      "start": 65.162,
+      "end": 98.834,
+      "duration": 33.672
     },
     {
       "index": 6,
@@ -86,10 +86,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #2 · 中文",
-      "title": "科技股回神台積電ADR翻紅 台指期夜盤攻上36000點大關",
-      "start": 96.414,
-      "end": 125.334,
-      "duration": 28.92
+      "title": "台日簽署經濟架構協議 聚焦韌性供應鏈與五大合作領域",
+      "start": 99.534,
+      "end": 128.43,
+      "duration": 28.896
     },
     {
       "index": 7,
@@ -98,10 +98,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #2 · English",
-      "title": "Tech Stocks Rebound Pushes TSMC ADR and Night Futures Past 36,000 Mark",
-      "start": 125.684,
-      "end": 155.828,
-      "duration": 30.144
+      "title": "Taiwan and Japan Sign Economic Framework Agreement Covering Five Priority Areas",
+      "start": 128.78,
+      "end": 158.732,
+      "duration": 29.952
     },
     {
       "index": 8,
@@ -110,10 +110,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #3 · 中文",
-      "title": "海鯤號潛艦進度受外媒關注 涉魚雷管出口爭議台船低調",
-      "start": 156.528,
-      "end": 184.728,
-      "duration": 28.2
+      "title": "中信金砸310億元收購安泰銀 預計明年6月完成交割",
+      "start": 159.432,
+      "end": 188.52,
+      "duration": 29.088
     },
     {
       "index": 9,
@@ -122,10 +122,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #3 · English",
-      "title": "Indigenous Submarine Hai Kun Draws Global Attention Amid Component Export Reports",
-      "start": 185.078,
-      "end": 221.846,
-      "duration": 36.768
+      "title": "CTBC Financial to Acquire Entie Bank for NT$31 Billion Closing Next June",
+      "start": 188.87,
+      "end": 221.918,
+      "duration": 33.048
     },
     {
       "index": 10,
@@ -134,10 +134,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #4 · 中文",
-      "title": "疑涉詐領助理費 國民黨資深北市議員汪志冰遭約談",
-      "start": 222.546,
-      "end": 247.842,
-      "duration": 25.296
+      "title": "賴清德籲立院加速審查總預算 攸關農曆年前普發1萬元紅利",
+      "start": 222.618,
+      "end": 251.346,
+      "duration": 28.728
     },
     {
       "index": 11,
@@ -146,10 +146,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #4 · English",
-      "title": "Veteran Taipei City Councilor Wang Chih-bing Questioned in Assistant Subsidy Probe",
-      "start": 248.192,
-      "end": 276.632,
-      "duration": 28.44
+      "title": "President Lai Urges Swift Budget Passage Tied to Pre-Lunar New Year Cash Handout",
+      "start": 251.696,
+      "end": 282.224,
+      "duration": 30.528
     },
     {
       "index": 12,
@@ -158,10 +158,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #5 · 中文",
-      "title": "勞動部發布企業AI勞動指引 規範錄取與解僱不得僅由演算法決定",
-      "start": 277.332,
-      "end": 306.348,
-      "duration": 29.016
+      "title": "交通罰鍰收入將全數專款專用 預估年挹注200億元改善交安",
+      "start": 282.924,
+      "end": 312.636,
+      "duration": 29.712
     },
     {
       "index": 13,
@@ -170,10 +170,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #5 · English",
-      "title": "Ministry of Labor Issues AI Guidelines Requiring Human Oversight in Hiring and Firing",
-      "start": 306.698,
-      "end": 335.186,
-      "duration": 28.488
+      "title": "Traffic Fine Revenues to Be 100% Dedicated to Road Safety Starting 2027",
+      "start": 312.986,
+      "end": 346.442,
+      "duration": 33.456
     },
     {
       "index": 14,
@@ -182,10 +182,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #6 · 中文",
-      "title": "教召新制引發免召質疑 國防部澄清軍需產業人員依法列優先緩召",
-      "start": 335.886,
-      "end": 364.542,
-      "duration": 28.656
+      "title": "國民黨徵召楊鎮浯出戰金門立委補選 鄭麗文會面盧秀燕商討選後局勢",
+      "start": 347.142,
+      "end": 376.11,
+      "duration": 28.968
     },
     {
       "index": 15,
@@ -194,10 +194,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #6 · English",
-      "title": "Defense Ministry Clarifies Reservist Call-up Policy for Defense-Related Tech Staff",
-      "start": 364.892,
-      "end": 394.988,
-      "duration": 30.096
+      "title": "KMT Drafts Yang Cheng-wu for Kinmen By-Election as Party Leaders Meet",
+      "start": 376.46,
+      "end": 404.012,
+      "duration": 27.552
     },
     {
       "index": 16,
@@ -206,10 +206,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #7 · 中文",
-      "title": "事後避孕藥擬採雙軌制 衛福部預計明年首季試辦藥師指示購藥",
-      "start": 395.688,
-      "end": 424.704,
-      "duration": 29.016
+      "title": "週五起全台轉雨 入冬首波大陸冷氣團週末報到低溫下探8度",
+      "start": 404.712,
+      "end": 431.736,
+      "duration": 27.024
     },
     {
       "index": 17,
@@ -218,10 +218,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #7 · English",
-      "title": "Ministry of Health to Pilot Dual-Track System for Morning-After Pill Next Year",
-      "start": 425.054,
-      "end": 454.07,
-      "duration": 29.016
+      "title": "Rain Expected Islandwide as First Continental Cold Air Mass Drops Lows to 8°C",
+      "start": 432.086,
+      "end": 460.79,
+      "duration": 28.704
     },
     {
       "index": 18,
@@ -230,10 +230,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #8 · 中文",
-      "title": "前主播林宸佑涉共諜案更裁70萬交保 檢方憂國安破口再提抗告",
-      "start": 454.77,
-      "end": 483.162,
-      "duration": 28.392
+      "title": "2026台灣網路報告出爐：上網率突破9成 生成式AI使用率過半",
+      "start": 461.49,
+      "end": 494.154,
+      "duration": 32.664
     },
     {
       "index": 19,
@@ -242,10 +242,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #8 · English",
-      "title": "Former Anchor in Espionage Case Granted Higher Bail Prompting Fresh Appeal",
-      "start": 483.512,
-      "end": 512.36,
-      "duration": 28.848
+      "title": "2026 Taiwan Internet Report: Internet Usage Hits 93% and GenAI Adoption Surpasses 50%",
+      "start": 494.504,
+      "end": 531.44,
+      "duration": 36.936
     },
     {
       "index": 20,
@@ -254,10 +254,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #9 · 中文",
-      "title": "海地幫派危機惡化 外交部重申持續推動友邦人道援助",
-      "start": 513.06,
-      "end": 541.02,
-      "duration": 27.96
+      "title": "國光體育獎章盛大頒獎 王冠閎斬獲660萬榮登年度獎金王",
+      "start": 532.14,
+      "end": 562.116,
+      "duration": 29.976
     },
     {
       "index": 21,
@@ -266,10 +266,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #9 · English",
-      "title": "Foreign Ministry Reaffirms Humanitarian Assistance to Embattled Ally Haiti",
-      "start": 541.37,
-      "end": 571.442,
-      "duration": 30.072
+      "title": "Guoguang Athletic Medals Awarded with Swimmer Eddie Wang Leading Top Honors",
+      "start": 562.466,
+      "end": 595.49,
+      "duration": 33.024
     },
     {
       "index": 22,
@@ -278,10 +278,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #10 · 中文",
-      "title": "雙子座流星雨達極大期 中南部觀測條件良好吸引大批追星族",
-      "start": 572.142,
-      "end": 598.038,
-      "duration": 25.896
+      "title": "北市抽驗禽畜蛋品 連鎖超市平飼雞蛋驗出動物用藥超標",
+      "start": 596.19,
+      "end": 623.838,
+      "duration": 27.648
     },
     {
       "index": 23,
@@ -290,10 +290,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #10 · English",
-      "title": "Geminid Meteor Shower Peaks with Up to 150 Meteors Hourly Across Taiwan",
-      "start": 598.388,
-      "end": 626.3,
-      "duration": 27.912
+      "title": "Taipei Health Officials Detect Excessive Veterinary Drug in Supermarket Eggs",
+      "start": 624.188,
+      "end": 652.532,
+      "duration": 28.344
     },
     {
       "index": 24,
@@ -303,8 +303,8 @@
       "lang": "zh",
       "badge": "國際頭條導言",
       "title": "國際 10 大頭條新聞",
-      "start": 627.0,
-      "end": 631.392,
+      "start": 653.232,
+      "end": 657.624,
       "duration": 4.392
     },
     {
@@ -315,8 +315,8 @@
       "lang": "en",
       "badge": "World Intro",
       "title": "Top 10 International Headlines",
-      "start": 631.742,
-      "end": 636.326,
+      "start": 657.974,
+      "end": 662.558,
       "duration": 4.584
     },
     {
@@ -326,10 +326,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #1 · 中文",
-      "title": "俄烏啟動開戰以來最大規模換俘 預計釋放逾三千名戰俘",
-      "start": 637.026,
-      "end": 662.418,
-      "duration": 25.392
+      "title": "G20峰會落幕 多羅宣言淡化俄烏戰爭與氣候議題引發巴西反彈",
+      "start": 663.258,
+      "end": 695.01,
+      "duration": 31.752
     },
     {
       "index": 27,
@@ -338,10 +338,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #1 · English",
-      "title": "Russia and Ukraine Begin Largest Prisoner of War Exchange of the Conflict",
-      "start": 662.768,
-      "end": 689.072,
-      "duration": 26.304
+      "title": "G20 Summit Concludes as Multilateral Declaration Omits Ukraine War and Divides Leaders",
+      "start": 695.36,
+      "end": 729.512,
+      "duration": 34.152
     },
     {
       "index": 28,
@@ -350,10 +350,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #2 · 中文",
-      "title": "霍爾木茲海峽多艘油輪遇襲 中東重要航道緊張情勢再度加劇",
-      "start": 689.772,
-      "end": 715.404,
-      "duration": 25.632
+      "title": "俄烏在美方特使見證下完成千人換俘 創開戰以來最大規模",
+      "start": 730.212,
+      "end": 758.148,
+      "duration": 27.936
     },
     {
       "index": 29,
@@ -362,10 +362,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #2 · English",
-      "title": "Multiple Oil Tankers Attacked in Strait of Hormuz Stoking Maritime Tensions",
-      "start": 715.754,
-      "end": 740.93,
-      "duration": 25.176
+      "title": "Russia and Ukraine Complete 1,000-Prisoner Swap Monitored by US Envoys",
+      "start": 758.498,
+      "end": 787.01,
+      "duration": 28.512
     },
     {
       "index": 30,
@@ -374,10 +374,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #3 · 中文",
-      "title": "美越在G20期間簽署重大貿易協定 越南採購百億波音客機並降關稅",
-      "start": 741.63,
-      "end": 768.798,
-      "duration": 27.168
+      "title": "以色列砲火誤擊敘利亞南部聯合國營地 釀4名維和人員喪生",
+      "start": 787.71,
+      "end": 816.39,
+      "duration": 28.68
     },
     {
       "index": 31,
@@ -386,10 +386,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #3 · English",
-      "title": "US and Vietnam Ink Major Trade Pact at G20 Featuring Boeing Aircraft Deal",
-      "start": 769.148,
-      "end": 795.764,
-      "duration": 26.616
+      "title": "Israeli Artillery Strike Kills Four UN Peacekeepers in Southern Syria",
+      "start": 816.74,
+      "end": 843.62,
+      "duration": 26.88
     },
     {
       "index": 32,
@@ -398,10 +398,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #4 · 中文",
-      "title": "歐洲各國拍板獨立載人太空計畫 降低對NASA與SpaceX依賴",
-      "start": 796.464,
-      "end": 822.576,
-      "duration": 26.112
+      "title": "美國多州聯手起訴OpenAI與Google等科技巨頭 要求強制落實AI安全",
+      "start": 844.32,
+      "end": 873.888,
+      "duration": 29.568
     },
     {
       "index": 33,
@@ -410,10 +410,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #4 · English",
-      "title": "Europe Commits 260 Million Euros to Independent Human Spaceflight Initiative",
-      "start": 822.926,
-      "end": 851.39,
-      "duration": 28.464
+      "title": "US States Sue OpenAI, Anthropic, and Google over Ultrahazardous AI Models",
+      "start": 874.238,
+      "end": 903.254,
+      "duration": 29.016
     },
     {
       "index": 34,
@@ -422,10 +422,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #5 · 中文",
-      "title": "德國極右翼邦首長籌設再移民辦公室 爭議驅逐政策引發歐洲關注",
-      "start": 852.09,
-      "end": 881.154,
-      "duration": 29.064
+      "title": "Google同意支付10億美元和解金 承諾放寬校園AI使用禁令限制",
+      "start": 903.954,
+      "end": 932.802,
+      "duration": 28.848
     },
     {
       "index": 35,
@@ -434,10 +434,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #5 · English",
-      "title": "Far-Right German State Premier Plans Remigration Office for Mass Deportations",
-      "start": 881.504,
-      "end": 909.536,
-      "duration": 28.032
+      "title": "Google Agrees to Record $1 Billion Settlement over School AI Promotion",
+      "start": 933.152,
+      "end": 962.12,
+      "duration": 28.968
     },
     {
       "index": 36,
@@ -446,10 +446,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #6 · 中文",
-      "title": "G20峰會領袖宣言出爐 俄烏戰爭未入文且各國對AI規範分歧",
-      "start": 910.236,
-      "end": 937.62,
-      "duration": 27.384
+      "title": "英國政府改革BBC收費機制 預計2028年改向全國家戶徵收年費",
+      "start": 962.82,
+      "end": 993.708,
+      "duration": 30.888
     },
     {
       "index": 37,
@@ -458,10 +458,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #6 · English",
-      "title": "G20 Summit Declaration Omits Ukraine War as Leaders Diverge on AI Rules",
-      "start": 937.97,
-      "end": 965.09,
-      "duration": 27.12
+      "title": "UK Unveils Universal Household Levy to Replace BBC TV Licence Fee by 2028",
+      "start": 994.058,
+      "end": 1025.666,
+      "duration": 31.608
     },
     {
       "index": 38,
@@ -470,10 +470,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #7 · 中文",
-      "title": "巴西加拿大與墨西哥G20結盟 深化三邊合作因應貿易保護主義",
-      "start": 965.79,
-      "end": 992.79,
-      "duration": 27.0
+      "title": "澳洲逾30個機構與超市龍頭連環遭駭 官方呼籲民眾理性購物",
+      "start": 1026.366,
+      "end": 1056.798,
+      "duration": 30.432
     },
     {
       "index": 39,
@@ -482,10 +482,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #7 · English",
-      "title": "Brazil, Canada, and Mexico Deepen Cooperation to Counter Trade Protectionism",
-      "start": 993.14,
-      "end": 1018.964,
-      "duration": 25.824
+      "title": "Wave of Cyberattacks Hits Over 30 Australian Entities and Grocery Supply Chains",
+      "start": 1057.148,
+      "end": 1086.26,
+      "duration": 29.112
     },
     {
       "index": 40,
@@ -494,10 +494,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #8 · 中文",
-      "title": "歐元紙鈔問世二十餘年首度改版 2030年將以河流與鳥類全面發行",
-      "start": 1019.664,
-      "end": 1047.408,
-      "duration": 27.744
+      "title": "加拿大安全情報局點名多倫多攻擊案 疑與伊朗政府犯罪網絡有關",
+      "start": 1086.96,
+      "end": 1116.456,
+      "duration": 29.496
     },
     {
       "index": 41,
@@ -506,10 +506,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #8 · English",
-      "title": "Euro Banknotes to Undergo First Redesign Featuring Rivers and Birds by 2030",
-      "start": 1047.758,
-      "end": 1074.638,
-      "duration": 26.88
+      "title": "Canadian Intelligence Points to Iranian Links in Toronto Consulate Shootings",
+      "start": 1116.806,
+      "end": 1145.798,
+      "duration": 28.992
     },
     {
       "index": 42,
@@ -518,10 +518,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #9 · 中文",
-      "title": "曾多達數十萬隻 愛斯基摩杓鷸獲加拿大官方正式宣告滅絕",
-      "start": 1075.338,
-      "end": 1101.834,
-      "duration": 26.496
+      "title": "馬克宏在巴黎會晤澤倫斯基 承諾加強防空支援並駁斥川普言論",
+      "start": 1146.498,
+      "end": 1177.026,
+      "duration": 30.528
     },
     {
       "index": 43,
@@ -530,10 +530,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #9 · English",
-      "title": "Eskimo Curlew Officially Declared Extinct by Canadian Wildlife Authorities",
-      "start": 1102.184,
-      "end": 1127.312,
-      "duration": 25.128
+      "title": "Macron Hosts Zelenskyy in Paris Pledging Air Defense and Rebuffing Trump",
+      "start": 1177.376,
+      "end": 1206.68,
+      "duration": 29.304
     },
     {
       "index": 44,
@@ -542,10 +542,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #10 · 中文",
-      "title": "AI技術邁向奇點風險 人類追趕步伐恐面臨瓶頸引發國際熱議",
-      "start": 1128.012,
-      "end": 1153.812,
-      "duration": 25.8
+      "title": "數百萬帝王蝶南遷墨西哥森林過冬 連兩年數量回升但面臨乾旱挑戰",
+      "start": 1207.38,
+      "end": 1237.356,
+      "duration": 29.976
     },
     {
       "index": 45,
@@ -554,10 +554,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #10 · English",
-      "title": "Tech Leaders Warn AI Singularity Approach as Human Oversight Struggles",
-      "start": 1154.162,
-      "end": 1182.194,
-      "duration": 28.032
+      "title": "Millions of Migrating Monarch Butterflies Reach Mexico Amid Climate Concerns",
+      "start": 1237.706,
+      "end": 1266.314,
+      "duration": 28.608
     },
     {
       "index": 46,
@@ -567,9 +567,9 @@
       "lang": "zh",
       "badge": "結語 · 中文",
       "title": "今日新聞播報結語",
-      "start": 1182.894,
-      "end": 1195.47,
-      "duration": 12.576
+      "start": 1267.014,
+      "end": 1278.87,
+      "duration": 11.856
     },
     {
       "index": 47,
@@ -579,9 +579,9 @@
       "lang": "en",
       "badge": "Closing · English",
       "title": "Broadcast Sign-Off",
-      "start": 1195.82,
-      "end": 1210.484,
-      "duration": 14.664
+      "start": 1279.22,
+      "end": 1291.388,
+      "duration": 12.168
     }
   ]
 }

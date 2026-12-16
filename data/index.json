@@ -1,16 +1,16 @@
 {
-  "latest": "2026-12-16",
-  "updated_at": "2026-12-15T22:17:13Z",
+  "latest": "2026-12-17",
+  "updated_at": "2026-12-16T22:18:23Z",
   "dates": [
     {
-      "date": "2026-12-16",
-      "weekday_zh": "星期三",
-      "weekday_en": "Wednesday",
+      "date": "2026-12-17",
+      "weekday_zh": "星期四",
+      "weekday_en": "Thursday",
       "taiwan_count": 10,
       "international_count": 10,
-      "lead_zh": "雙城論壇台北登場 上海副市長盧山率團抵台交流",
-      "lead_en": "Taipei-Shanghai Twin-City Forum Begins as Shanghai Vice Mayor Arrives in Taiwan",
-      "generated_at": "2026-12-16T06:16:20+08:00"
+      "lead_zh": "台積電擴大美國布局增建德州廠 帶動台股上演V型強彈",
+      "lead_en": "TSMC Expands US Footprint with Texas Plant Sparking Major Taiwan Stock Rebound",
+      "generated_at": "2026-12-17T06:16:38+08:00"
     }
   ]
 }
