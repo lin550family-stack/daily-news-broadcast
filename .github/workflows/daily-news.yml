@@ -1,9 +1,6 @@
 name: Daily Bilingual News & LINE Push
 
 on:
-  schedule:
-    # 22:15 UTC = 06:15 Asia/Taipei (UTC+8)
-    - cron: "15 22 * * *"
   workflow_dispatch:
     inputs:
       skip_wait:
@@ -93,13 +90,13 @@ jobs:
           done
 
       - name: Push simplified notification to LINE
-        if: always() && (github.event_name == 'schedule' || inputs.send_line == true)
+        if: always() && inputs.send_line == true
         env:
           LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
           LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
         run: |
           EXTRA_ARGS=""
-          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.skip_wait }}" = "false" ]; then
+          if [ "${{ inputs.skip_wait }}" = "false" ]; then
             EXTRA_ARGS="--wait-until 06:35"
           fi
           if [ "${{ steps.publish.outcome }}" != "success" ]; then
