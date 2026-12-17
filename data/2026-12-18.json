@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-12-18T06:15:59+08:00",
+  "weekday_zh": "星期五",
+  "weekday_en": "Friday",
+  "opening": {
+    "zh": "各位聽眾朋友早安，歡迎收聽2026年12月18日星期五的台灣每日雙語晨間新聞。我是今天的播報員。今天我們將為您帶來國內外最新政經動態與重點新聞。",
+    "en": "Good morning, everyone. Welcome to Taiwan Daily Bilingual Morning News Broadcast for Friday, December 18th, 2026. I am your anchor for today. We will bring you the latest domestic and international top news updates."
+  },
+  "taiwan": [
+    {
+      "id": "tw-1",
+      "number": 1,
+      "title_zh": "央行結束連十凍宣布升息半碼 並放寬房市管制",
+      "title_en": "Central Bank Raises Interest Rate by 0.125% and Eases Property Controls",
+      "zh": "台灣中央銀行昨日召開第四季理監事會議，宣布升息半碼，終結利率連續十次凍漲的紀錄。考量到投機炒作減少，央行同時大幅放寬房市信用管制，取消自然人第二戶購屋貸款成數上限。",
+      "en": "Taiwan Central Bank has ended its ten-consecutive-meeting rate freeze by announcing a quarter-percentage-point interest rate hike. Taking into account reduced speculative activity in the housing market, the bank also eased selective credit control measures, removing mortgage limits for second home purchases.",
+      "source": "公視新聞 / Yahoo股市"
+    },
+    {
+      "id": "tw-2",
+      "number": 2,
+      "title_zh": "晶片類股反攻領漲 美股費半飆升輝達大漲",
+      "title_en": "Tech Stocks Rally as Nvidia Jumps and Semiconductor Index Soars",
+      "zh": "在美股早盤與盤後交易中，晶片類股展現強勁反彈力道。輝達股價大漲超過百分之八，費城半導體指數更飆升將近百分之六，帶動整體美股市場大幅勁揚。",
+      "en": "Semiconductor stocks rebounded strongly during trading sessions, driven by a surge in Nvidia shares of over eight percent. The Philadelphia Semiconductor Index jumped nearly six percent, boosting the broader market.",
+      "source": "NOWnews今日新聞 / 中央社"
+    },
+    {
+      "id": "tw-3",
+      "number": 3,
+      "title_zh": "美商務部長出席聽證會 說明台灣與晶片管制議題",
+      "title_en": "US Commerce Secretary Testifies on Taiwan Chip Export Controls",
+      "zh": "美國商務部長盧特尼克前往參議院聽證會備詢，面對國會議員針對輝達高階晶片轉運至台灣等十個國家的質疑進行說明。國內產業密切關注美方審查是否會對台灣AI供應鏈造成影響。",
+      "en": "US Commerce Secretary Howard Lutnick testified before a Senate committee to address inquiries regarding high-end Nvidia chip shipments to ten countries, including Taiwan. Domestic industries are closely monitoring whether US regulatory scrutiny could impact Taiwan AI supply chain.",
+      "source": "公視新聞 / Yahoo股市"
+    },
+    {
+      "id": "tw-4",
+      "number": 4,
+      "title_zh": "旗下員工涉嫌竊取晶片 鴻海主動報案並配合調查",
+      "title_en": "Foxconn Subsidiary Reports Employee Theft of Nvidia Chips",
+      "zh": "鴻海集團旗下鴻佰科技新竹廠傳出主管及員工涉嫌竊取近百片輝達晶片銷往海外。鴻海對此表示，公司在發現異常後已第一時間主動向警方報案，並同步將涉案人員解僱。",
+      "en": "Foxconn subsidiary Foxconn Industrial Internet reported that employees at its Hsinchu plant allegedly stole nearly one hundred Nvidia chips. Foxconn stated it immediately reported the incident to police upon detecting anomalies and terminated the involved personnel.",
+      "source": "公視新聞"
+    },
+    {
+      "id": "tw-5",
+      "number": 5,
+      "title_zh": "前主播林宸佑涉共諜案 交保遭撤銷改裁羈押禁見",
+      "title_en": "Former News Anchor Detained in Alleged Espionage Case",
+      "zh": "前電視台主播林宸佑涉嫌捲入共諜案遭起訴，檢方提抗告後交保裁定遭撤銷。橋頭地方法院重新開庭，最終裁定將其羈押禁見。",
+      "en": "Former television news anchor Lin Chen-you, indicted for alleged involvement in a Chinese espionage case, had his bail revoked following a prosecution appeal. The Qiaotou District Court reconsidered the case and ordered him held in custody incommunicado.",
+      "source": "公視新聞 / UDN"
+    },
+    {
+      "id": "tw-6",
+      "number": 6,
+      "title_zh": "行政院拍板 中正紀念堂將轉型為民主教育園區",
+      "title_en": "Executive Yuan Approves Plan for Chiang Kai-shek Memorial Hall Transformation",
+      "zh": "行政院昨日通過計畫，將中正紀念堂轉型為民主教育園區，期許成為台灣展現民主自由的櫥窗。政府也將持續深化威權轉型與人權教育的相關推動工作。",
+      "en": "Taiwan Executive Yuan approved a plan to transform the Chiang Kai-shek Memorial Hall into a Democratic Education Park, aiming to showcase Taiwan democracy and freedom. The government will continue advancing measures related to authoritarian history reflection and human rights education.",
+      "source": "Yahoo新聞 / 中央社"
+    },
+    {
+      "id": "tw-7",
+      "number": 7,
+      "title_zh": "高鐵向日本增購十二組新列車 明年七月前不漲價",
+      "title_en": "Taiwan High Speed Rail Purchases 12 New Trains from Japan",
+      "zh": "台灣高鐵與日本完成簽約，增購十二組全新列車，預計全數到位後總車隊將達五十八組。高鐵董事長指出，在明年七月新車上路前，票價將維持穩定不作調整。",
+      "en": "Taiwan High Speed Rail signed a contract with Japan to purchase twelve new trainsets, expanding the total fleet to fifty-eight trainsets upon full delivery. The THSR chairman stated that ticket prices will remain unchanged before the new trains enter service next July.",
+      "source": "公視新聞"
+    },
+    {
+      "id": "tw-8",
+      "number": 8,
+      "title_zh": "台中再現本土個案 衛福部公布首例本土茲卡病毒",
+      "title_en": "Taiwan Reports First Domestic Zika Virus Infection Case in Taichung",
+      "zh": "衛生福利部疾管署公布國內出現首例本土茲卡病毒感染個案，患者為台中市一名六十多歲男性，潛伏期間無出國史。衛生局已完成周邊環境清消，並呼籲民眾加強防蚊措施。",
+      "en": "The Taiwan Centers for Disease Control reported the domestic transmission of Zika virus involving a man in his sixties in Taichung with no recent travel history. Health authorities have completed environmental disinfection and urged the public to take mosquito protection measures.",
+      "source": "公視新聞"
+    },
+    {
+      "id": "tw-9",
+      "number": 9,
+      "title_zh": "海鯤號交艦進度引關注 台船澄清未承諾明年一月交船",
+      "title_en": "CSBC Clarifies Delivery Schedule for Indigenous Submarine Hai Kun",
+      "zh": "針對外媒報導國造潛艦海鯤號可能於明年一月交付海軍，台船澄清表示從未承諾特定交艦日期。目前海試作業仍在持續推進中，尚未進行深水潛航測試。",
+      "en": "Responding to media reports suggesting the indigenous submarine Hai Kun would be delivered to the Navy next January, CSBC Corporation clarified it has never pledged a specific delivery date. Harbor testing remains underway, and deep-water trials have not yet commenced.",
+      "source": "公視新聞"
+    },
+    {
+      "id": "tw-10",
+      "number": 10,
+      "title_zh": "新購F-16V戰機第三批抵台 美國眾院通過豪豬法案",
+      "title_en": "Third Batch of New F-16V Fighters Arrives as US House Passes Porcupine Act",
+      "zh": "我國向美國採購的F-16V戰機，第三批六架預計今日抵達台灣，今年底前累計交機數將達十一架。同時美國眾議院已通過豪豬法案，以加速對台軍售與國防合作。",
+      "en": "The third batch of six F-16V fighter jets purchased from the United States is scheduled to arrive in Taiwan today, bringing total deliveries to eleven by year end. Meanwhile, the US House of Representatives passed the Porcupine Act to expedite arms sales and defense cooperation with Taiwan.",
+      "source": "公視新聞"
+    }
+  ],
+  "international": [
+    {
+      "id": "intl-1",
+      "number": 1,
+      "title_zh": "美國國會否決川普覆議 艾普斯坦檔案公開法案正式生效",
+      "title_en": "US Congress Overrides Trump Veto to Pass Epstein Files Law",
+      "zh": "美國國會以壓倒性票數否決了總統川普的否決權，使公開富豪艾普斯坦性犯罪調查檔案的法案正式成為法律。這是國會少數成功推翻總統否決的案例，引發各界關注。",
+      "en": "The US Congress voted overwhelmingly to override President Donald Trump's veto, allowing the bill mandating the release of Jeffrey Epstein investigation files to become law. The rare congressional override marks a significant rebuke of the president's decision.",
+      "source": "BBC World"
+    },
+    {
+      "id": "intl-2",
+      "number": 2,
+      "title_zh": "菲律賓參議院通過彈劾案 副總統莎拉杜特蒂遭解職",
+      "title_en": "Philippine Senate Convicts Vice President Sara Duterte in Impeachment Trial",
+      "zh": "菲律賓參議院投票通過副總統莎拉杜特蒂的彈劾案，認定其涉嫌財產申報不實與違法行為。這項裁決使她立即遭到解職，並被禁止未來競選公職，結束了她的二〇二八年總統參選之路。",
+      "en": "The Philippine Senate voted to convict Vice President Sara Duterte in her impeachment trial over allegations of unexplained wealth. The verdict removes her from office and bars her from holding future public office, ending her 2028 presidential bid.",
+      "source": "The Washington Post / BBC World"
+    },
+    {
+      "id": "intl-3",
+      "number": 3,
+      "title_zh": "歐盟通過第二十二輪對俄制裁 澤倫斯基造訪布魯塞爾",
+      "title_en": "EU Adopts 22nd Sanctions Package Against Russia During Zelenskyy Visit",
+      "zh": "烏克蘭總統澤倫斯基造訪布魯塞爾之際，歐盟領袖正式通過第二十二輪對俄羅斯制裁案。新措施包含封鎖俄羅斯金融網路、限制相關營收來源，並對部分個人與實體實行禁令。",
+      "en": "European Union leaders formally approved the 22nd package of sanctions against Russia as Ukrainian President Volodymyr Zelenskyy visited Brussels. The new sanctions cut off Russia's financial networks, target revenue streams, and impose further entity restrictions.",
+      "source": "Reuters / The Guardian"
+    },
+    {
+      "id": "intl-4",
+      "number": 4,
+      "title_zh": "歐盟重罰TikTok十九億歐元 指控其設計具成癮性",
+      "title_en": "EU Fines TikTok Record 1.9 Billion Euros Over Addictive Design",
+      "zh": "歐盟監管機構對短影音平台TikTok開出高達十九億歐元的巨額罰單，原因為該平台的演算法與介面設計具有過度成癮性，未能充分保護用戶特別是未成年人的健康。",
+      "en": "European Union regulators imposed a record fine of 1.9 billion euros on TikTok, alleging its algorithms and interface design foster addictive behavior and fail to protect users, particularly minors.",
+      "source": "Bloomberg / The New York Times"
+    },
+    {
+      "id": "intl-5",
+      "number": 5,
+      "title_zh": "英國首相提十年改革計畫 擬廢除上議院改設選任參議院",
+      "title_en": "UK Prime Minister Proposes Abolishing Unelected House of Lords by 2030",
+      "zh": "英國首相伯南提出長達十年的政治改革計畫，預計在二〇三〇年以前廢除現行的上議院，並改由民選的參議院取代。該項提議正與白金漢宮就法案細節進行協調。",
+      "en": "UK Prime Minister Andy Burnham unveiled a 10-year strategic overhaul proposing to abolish the unelected House of Lords before 2030 and replace it with an elected senate. The government is consulting with Buckingham Palace regarding details of the constitutional change.",
+      "source": "BBC World / PBS"
+    },
+    {
+      "id": "intl-6",
+      "number": 6,
+      "title_zh": "埃及與美國和平委員會簽署協定 將培訓加薩新警察部隊",
+      "title_en": "Egypt to Train New Civilian Police Force for Gaza Under US-Backed Deal",
+      "zh": "埃及與由美國支持的和平委員會簽署協議，將負責培訓加薩地帶的新民營警察部隊。這項計畫旨在逐步建構新的安全機制，以替代當地的哈瑪斯治理結構。",
+      "en": "Egypt has signed an agreement with the US-backed Board of Peace to train a new civilian police force for Gaza. The initiative serves as a step toward establishing new security arrangements to replace Hamas governance in the territory.",
+      "source": "The Guardian World"
+    },
+    {
+      "id": "intl-7",
+      "number": 7,
+      "title_zh": "國際刑事法院發出逮捕令 針對前委內瑞拉高層官員",
+      "title_en": "ICC Seeks Arrest of Venezuelan Security Officials for Crimes Against Humanity",
+      "zh": "國際刑事法院公開了針對兩名委內瑞拉前高級安全官員的逮捕令，指控他們在政權期間參與打壓反對派並涉嫌犯下反人類罪。同時前總統馬杜洛正於美國法院面臨審判。",
+      "en": "The International Criminal Court unsealed arrest warrants for two senior Venezuelan security officials over alleged crimes against humanity aimed at suppressing political opposition. Meanwhile, ousted President Nicolas Maduro faces federal charges in the US.",
+      "source": "The Guardian World"
+    },
+    {
+      "id": "intl-8",
+      "number": 8,
+      "title_zh": "伊朗於海灣區域加大打擊力道 單日襲擊多艘油輪",
+      "title_en": "Iran Escalates Maritime Strikes Targeting Multiple Tankers in Persian Gulf",
+      "zh": "消息顯示伊朗在單日內於中東水域對至少八艘商船及油輪發動襲擊，創下近期區域衝突以來單日最高紀錄。雖然國際油價出現波動，但目前區域航運仍持續維持運行。",
+      "en": "Iran launched attacks against at least eight commercial oil tankers in a single day in Middle Eastern waters, marking a sharp escalation in maritime targeting. Despite market tension, regional crude transport continues under heightened alert.",
+      "source": "Al Jazeera / Reuters"
+    },
+    {
+      "id": "intl-9",
+      "number": 9,
+      "title_zh": "聯合國氣候損失基金啟動 牙買加與索馬利亞等五國首批獲補助",
+      "title_en": "Five Vulnerable Nations Receive First Payouts from UN Climate Loss Fund",
+      "zh": "聯合國氣候損害與損失基金宣布，牙買加、索馬利亞、瓦努阿圖、象牙海岸及亞美尼亞等五個國家，成為首批獲得氣候損害資金補助的國家，以因應全球氣候變遷帶來的衝擊。",
+      "en": "Five countries, including Jamaica, Somalia, Vanuatu, Ivory Coast, and Armenia, have become the first recipients of financial support from the UN loss and damage climate fund to tackle climate-induced impacts.",
+      "source": "BBC World"
+    },
+    {
+      "id": "intl-10",
+      "number": 10,
+      "title_zh": "克里姆林宮進行民調 評估大眾對在烏克蘭使用核武之看法",
+      "title_en": "Kremlin Polls Russian Public Opinion on Potential Nuclear Weapon Use",
+      "zh": "消息指出，克里姆林宮委託民調機構針對俄羅斯民眾進行調查，藉此評估社會對於在烏克蘭戰場使用核武器的接受程度。此舉引發國際社會對核武威脅升級的關注。",
+      "en": "Reports indicate the Kremlin has initiated public opinion polling in Russia to gauge societal attitudes toward the potential use of nuclear weapons in Ukraine, raising international concerns over escalation risks.",
+      "source": "Bloomberg"
+    }
+  ],
+  "closing": {
+    "zh": "以上是今天的台灣每日雙語晨間新聞，感謝您的收聽。祝您有個美好且充實的星期五，我們下次見！",
+    "en": "That concludes today's Taiwan Daily Bilingual Morning News Broadcast. Thank you for tuning in. Have a wonderful Friday, and see you next time!"
+  }
+}

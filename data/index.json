@@ -1,16 +1,16 @@
 {
-  "latest": "2026-12-17",
-  "updated_at": "2026-12-16T22:18:23Z",
+  "latest": "2026-12-18",
+  "updated_at": "2026-12-17T22:17:05Z",
   "dates": [
     {
-      "date": "2026-12-17",
-      "weekday_zh": "星期四",
-      "weekday_en": "Thursday",
+      "date": "2026-12-18",
+      "weekday_zh": "星期五",
+      "weekday_en": "Friday",
       "taiwan_count": 10,
       "international_count": 10,
-      "lead_zh": "台積電擴大美國布局增建德州廠 帶動台股上演V型強彈",
-      "lead_en": "TSMC Expands US Footprint with Texas Plant Sparking Major Taiwan Stock Rebound",
-      "generated_at": "2026-12-17T06:16:38+08:00"
+      "lead_zh": "央行結束連十凍宣布升息半碼 並放寬房市管制",
+      "lead_en": "Central Bank Raises Interest Rate by 0.125% and Eases Property Controls",
+      "generated_at": "2026-12-18T06:15:59+08:00"
     }
   ]
 }
