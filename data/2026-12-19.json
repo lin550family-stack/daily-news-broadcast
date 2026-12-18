@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "date": "2026-12-19",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-12-19T06:16:05+08:00",
+  "weekday_zh": "星期六",
+  "weekday_en": "Saturday",
+  "opening": {
+    "zh": "大家早安，今天是2026年12月19日星期六。歡迎收聽今天的台英雙語晨間新聞廣播，由主播為您整理過去一天台灣與全球最受關注的重要焦點。",
+    "en": "Good morning. Today is Saturday, December 19, 2026. Welcome to Taiwan's Daily Bilingual Morning News Broadcast, bringing you the top domestic and international stories of the day."
+  },
+  "taiwan": [
+    {
+      "id": "tw-1",
+      "number": 1,
+      "title_zh": "普發萬元預算逕付二讀 府院盼明年初完成審查",
+      "title_en": "NT$10,000 Cash Payout Bill Advances in Legislature as Cabinet Urges Speedy Budget Approval",
+      "zh": "立法院會表決通過將明年度普發一萬元所需的新台幣2357億元經費先行動支逕付二讀。總統賴清德表示已指示行政團隊做好準備，總統府與行政院則呼籲立法院盡速在明年初完成總預算案三讀，力拚農曆年前讓民眾領到紅包。",
+      "en": "Taiwan's legislature has passed a procedural motion to fast-track an advance authorization of 235.7 billion New Taiwan dollars for a planned 10,000-dollar cash handout to citizens. President Lai Ching-te stated the administration is preparing for distribution, while the Cabinet urged lawmakers to pass the full national budget by early January to disburse the funds before Lunar New Year.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-2",
+      "number": 2,
+      "title_zh": "第三批F-16新式戰機抵台 首度採兩批次交付",
+      "title_en": "Third Batch of New F-16 Block 70 Fighters Arrives in Taiwan",
+      "zh": "台灣向美方採購的第3批F-16 Block 70新式戰機，首批3架於18日上午順利飛抵台東志航基地。空軍司令部指出，為配合美方後勤支援調度，本批戰機分為兩批次交付，剩餘3架將依既定時程管制接裝。",
+      "en": "The first three aircraft of Taiwan's third batch of newly procured F-16 Block 70 fighter jets landed at Taitung Chihhang Air Base on Friday morning. The Air Force Command confirmed the delivery is divided into two phases to accommodate American logistical arrangements, with the remaining three fighters to follow under strict schedule control.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-3",
+      "number": 3,
+      "title_zh": "台南殺警案二審逆轉 兇嫌林信吾撤銷死刑改判無期",
+      "title_en": "High Court Overturns Death Sentence in Tainan Police Murder Case",
+      "zh": "四年前引發全台震驚的台南殺警案，台南高分院二審撤銷原先的兩個死刑判決，改判兇嫌林信吾無期徒刑並褫奪公權終身。法官認定林信吾患有重度酒精使用障礙且仍具教化可能，家屬與警政署對此深感悲痛難以接受，檢方已表態將提起上訴。",
+      "en": "The Tainan branch of the Taiwan High Court has overturned the death sentences previously given to Lin Hsin-wu for fatally stabbing two police officers four years ago, reducing his sentence to life imprisonment. The court cited a severe alcohol use disorder and the possibility of rehabilitation, a ruling that drew strong objections from victims' families and police authorities, with prosecutors preparing an appeal.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-4",
+      "number": 4,
+      "title_zh": "央行升息半碼 鬆綁自然人第二戶房貸成數上限",
+      "title_en": "Taiwan Central Bank Hikes Rate by Half a Notch While Relaxing Second-Home Lending Caps",
+      "zh": "中央銀行宣布升息半碼，但同步放寬房市信用管制，取消自然人第二戶購屋貸款成數上限。雖然換屋族與多屋族房貸彈性增加，但首購族面臨利息成本上升的沉重負擔，房市專家認為資金動向仍視各家銀行承作水位而定。",
+      "en": "Taiwan's Central Bank announced a half-notch rate hike while simultaneously loosening selective credit measures by lifting mortgage loan-to-value caps on second residential properties. While the move offers more flexibility to homeowners upgrading properties, first-time buyers face higher borrowing costs, and analysts note market impact will depend on banking liquidity.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-5",
+      "number": 5,
+      "title_zh": "退役上校周宇平涉共諜案 涉嫌交付密件遭國安法起訴",
+      "title_en": "Retired Air Force Colonel Indicted Under National Security Act in Espionage Case",
+      "zh": "經常在媒體分析軍事議題的退役空軍上校周宇平，涉嫌加入在台發展的共諜組織並交付公務機密與軍事教材電子檔，收取顧問費酬勞。台北地檢署偵查終結，依違反國家安全法將其提起公訴。",
+      "en": "Retired Air Force Colonel Chou Yu-ping, a frequent military commentator in the media, has been indicted by the Taipei District Prosecutors Office for violating the National Security Act. Investigators allege that Chou joined an espionage network in Taiwan and transmitted confidential state records and military training manuals in exchange for consulting payments.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-6",
+      "number": 6,
+      "title_zh": "蘇澳軍港宜陽號巡防艦起火 釀一死兩傷悲劇",
+      "title_en": "Fire Breaks Out on Frigate Yi Yang at Suao Naval Base, Leaving One Dead and Two Injured",
+      "zh": "海軍正在宜蘭蘇澳軍港進行檢修的宜陽號巡防艦於18日下午發生火警，艦艇竄出大量濃煙並引發火勢。警消與軍方人員迅速灌救，不幸造成一名士官傷重不治，另有兩名人員受輕傷送醫。",
+      "en": "A fire broke out aboard the navy frigate Yi Yang while undergoing maintenance at Suao Naval Port in Yilan on Friday afternoon, producing thick white smoke and visible flames. Emergency responders brought the blaze under control, but one petty officer tragically lost his life and two other personnel sustained minor injuries.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-7",
+      "number": 7,
+      "title_zh": "台大團隊太空實驗液態華爾滋 獲日本KIBO大獎",
+      "title_en": "NTU Liquid Waltz Experiment Wins Top Honors on Japan's Kibo Space Station Module",
+      "zh": "台灣大學機械系團隊研發的太空微重力實驗液態華爾滋，成功利用彈簧圈表面張力精準操控液體，在日本太空實驗艙希望號實測成功。該研究榮獲最高榮譽KIBO競賽大獎，未來可望應用於半導體製程與太空製藥領域。",
+      "en": "A space experiment titled Liquid Waltz, developed by a mechanical engineering team from National Taiwan University, has successfully tested fluid manipulation through spring coil surface tension on Japan's Kibo module aboard the International Space Station. The project won the prestigious KIBO-ABC Award, showing high potential for semiconductor manufacturing and space-based pharmaceuticals.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-8",
+      "number": 8,
+      "title_zh": "台灣機器人聯盟正式啟動 逾三百家會員打造供應鏈樞紐",
+      "title_en": "Taiwan Robotics Alliance Launches with Over 300 Members to Build Global Supply Chain Hub",
+      "zh": "台灣機器人聯盟正式宣告成立，集結超過300家產業會員。聯盟主席胡書賓表示，將整合台灣在資通訊、關鍵零組件與精密製造的優勢，全力打造具國際競爭力的機器人產業供應鏈樞紐。",
+      "en": "The Taiwan Robotics Alliance has officially launched with more than 300 corporate members joining the initiative. Alliance Chairman Hu Shu-pin emphasized that the platform will leverage Taiwan's strengths in ICT, precision hardware, and manufacturing to establish the nation as a premier global hub for robotics supply chains.",
+      "source": "中央社 CNA"
+    },
+    {
+      "id": "tw-9",
+      "number": 9,
+      "title_zh": "南部候鳥排遺驗出H5N9新病毒株 防檢署籲養禽場嚴加戒備",
+      "title_en": "H5N9 Avian Flu Strain Detected in Southern Taiwan Wild Bird Droppings",
+      "zh": "農業部防檢署在高雄茄萣與台南四草溼地的候鳥排遺中，監測出與日韓禽場相同的新型H5N9禽流感病毒株。適逢候鳥度冬高峰期，官方呼籲全台養禽場務必落實防護圍網與生物安全消毒，防堵疫情擴散。",
+      "en": "Taiwan's Animal and Plant Health Inspection Agency has identified the H5N9 avian influenza strain in migratory bird droppings collected in Kaohsiung and Tainan wetlands. As the winter migration peak arrives, authorities urge poultry farmers nationwide to reinforce netting and biosecurity protocols to prevent farm contamination.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-10",
+      "number": 10,
+      "title_zh": "蛋價每台斤漲至52元 畜產會協調農曆年前凍漲",
+      "title_en": "Egg Wholesale Price Reaches NT$52 per Catty as Producers Agree on Pre-Holiday Price Freeze",
+      "zh": "國內雞蛋批發價近期攀升至每台斤52元，部分零售通路出現貨架搶購情況。中央畜產會緊急邀集產銷雙方協商，達成農曆春節前維持凍漲的共識，以穩定民生物資供應並平抑節前物價。",
+      "en": "Domestic wholesale egg prices have climbed to 52 New Taiwan dollars per catty, triggering purchase limits across several supermarket chains. The National Animal Industry Foundation convened emergency talks between producers and distributors, securing an agreement to freeze egg prices through the Lunar New Year holiday.",
+      "source": "公視新聞 PTS"
+    }
+  ],
+  "international": [
+    {
+      "id": "intl-1",
+      "number": 1,
+      "title_zh": "烏克蘭無人機襲擊克赤鐵路橋 俄方一度中斷克里米亞列車",
+      "title_en": "Ukraine Targets Kerch Rail Bridge Linking Russia to Occupied Crimea",
+      "zh": "俄羅斯交通部證實，連接俄國本土與克里米亞半島的克赤鐵路橋遭到烏克蘭無人機攻擊，鐵路運輸一度全面中斷。烏軍繼上個月擊毀平行公路橋面後再次出手，持續削弱俄軍通往南部前線的後勤補給能力。",
+      "en": "Russia's transport ministry confirmed that Ukrainian drones attacked the Kerch rail bridge connecting Russia to the occupied Crimean peninsula, forcing a temporary shutdown of train traffic. Following an earlier strike that damaged the adjacent roadway, this latest action continues Ukraine's strategic campaign against Russian military logistics.",
+      "source": "BBC World / The Guardian"
+    },
+    {
+      "id": "intl-2",
+      "number": 2,
+      "title_zh": "日本通過新版安保三文件 暫不修無核原則評估核潛艦",
+      "title_en": "Japan Approves Updated Security Documents Retaining Non-Nuclear Principles While Weighing Nuclear Submarines",
+      "zh": "日本高市早苗內閣正式通過新版安保三文件，將中國列為最大的戰略挑戰。文件確認暫時不修改不擁有、不製造、不引進核武的無核三原則，但規劃在2027財年內正式評估引進核動力潛艦的可行性。",
+      "en": "The Japanese cabinet under Prime Minister Sanae Takaichi has formally approved revisions to its three national security documents, identifying China as Japan's greatest strategic challenge. While maintaining its three non-nuclear principles for now, Tokyo will evaluate the potential acquisition of nuclear-powered submarines by fiscal year 2027.",
+      "source": "公視新聞 PTS / The Guardian"
+    },
+    {
+      "id": "intl-3",
+      "number": 3,
+      "title_zh": "德國十二邦支持成立委員會 評估是否依憲法取締極右翼選項黨",
+      "title_en": "German States Back Commission to Evaluate Potential Constitutional Ban on Far-Right AfD",
+      "zh": "德國聯邦參議院中，16個聯邦邦有12個表態支持成立專門調查委員會，評估依據憲法取締極右翼另類選擇黨的可行性。此舉引發政壇激辯，支持者強調捍衛自由民主憲政秩序，反對者則擔憂恐反向助長該黨聲勢。",
+      "en": "Twelve of Germany's 16 federal states have voted in favor of establishing a working commission to review constitutional grounds for potentially banning the far-right Alternative for Germany party. The initiative has sparked heated national debate over protecting democratic norms versus risking further political polarization and voter backlash.",
+      "source": "BBC World / The Guardian"
+    },
+    {
+      "id": "intl-4",
+      "number": 4,
+      "title_zh": "聖嬰現象肆虐南美 秘魯土石流釀21死巴拉圭三萬戶受災",
+      "title_en": "Deadly El Nino Weather Unleashes Catastrophic Landslides in Peru and Floods in Paraguay",
+      "zh": "強烈聖嬰現象在南美洲引發嚴重天災，秘魯安地斯山區暴雨導致大規模土石流掩埋40棟房屋，死亡人數已增至21人。鄰國巴拉圭也因暴雨引發大洪水，迫使超過三萬個家庭流離失所。",
+      "en": "A severe El Nino weather pattern has triggered devastating natural disasters across South America, where torrential rains caused landslides that buried 40 homes and killed at least 21 people in Peru. In neighboring Paraguay, widespread flash flooding has displaced more than 30,000 households.",
+      "source": "The Guardian / 公視新聞 PTS"
+    },
+    {
+      "id": "intl-5",
+      "number": 5,
+      "title_zh": "智利森林大火釀138死 縱火消防員與林業工人遭重判近40年",
+      "title_en": "Chilean Firefighters and Forestry Workers Jailed for Decades Over Deadly 2024 Wildfires",
+      "zh": "智利法院針對2024年造成138人喪生的高加索森林大火做出判決，涉案起火的七名消防員與林業承包工人被依蓄意縱火罪判處20至38年不等的長期徒刑。法官痛批被告為謀取救災利益置公眾生命安全於不顧。",
+      "en": "A Chilean court has sentenced seven defendants, including firefighters and forestry workers, to prison terms ranging from 20 to 38 years for deliberately setting wildfires that claimed 138 lives in 2024. The court condemned the defendants for orchestrating disaster responses for personal financial gain at the cost of immense human tragedy.",
+      "source": "BBC World"
+    },
+    {
+      "id": "intl-6",
+      "number": 6,
+      "title_zh": "加拿大最高法院裁定 警方隨機攔檢涉及種族剖繪違憲",
+      "title_en": "Canada Supreme Court Strikes Down Arbitrary Police Traffic Stops as Unconstitutional",
+      "zh": "加拿大最高法院在一項指標性判決中，宣布魁北克省公路法規允許警方隨意攔檢車輛的條文違憲失效。法官認定這項毫無合理懷疑的公權力實踐，實際上對少數族裔造成系統性種族剖繪，嚴重侵害公民憲法權利。",
+      "en": "In a landmark ruling, Canada's Supreme Court struck down provisions of Quebec's highway safety code that permitted police officers to conduct random traffic stops without reasonable suspicion. The justices found that unconstrained stop powers disproportionately targeted minority motorists through racial profiling, violating fundamental constitutional rights.",
+      "source": "BBC World / The Guardian"
+    },
+    {
+      "id": "intl-7",
+      "number": 7,
+      "title_zh": "聯合國安理會通過決議 黎巴嫩維和部隊明年起分階段撤離",
+      "title_en": "UN Security Council Approves Phased Transition for Lebanon Peacekeeping Mission",
+      "zh": "聯合國安全理事會表決通過新決議，允許駐黎巴嫩臨時部隊在現行任務任期結束後繼續執行特定過渡勤務，並於未來一年內分階段逐步撤離。這項決議旨在確保中東邊境維穩過渡期不致出現安全真空。",
+      "en": "The United Nations Security Council has adopted a resolution authorizing the UN Interim Force in Lebanon to maintain limited operations while phasing out its mission over the coming year. The gradual withdrawal plan seeks to avoid sudden security vacuums along the volatile regional border.",
+      "source": "BBC World"
+    },
+    {
+      "id": "intl-8",
+      "number": 8,
+      "title_zh": "波蘭能源巨頭疑遭俄駭 關鍵煉油與加油站系統中斷",
+      "title_en": "Polish Energy Giant Hit by Suspected Russian Cyberattack Disrupting Fuel Networks",
+      "zh": "波蘭主要國家能源巨頭旗下煉油廠與加油站資訊系統發生連線異常，當局懷疑遭到來自俄羅斯的國家級駭客攻擊。近期全球關鍵基礎設施頻頻遇襲，澳洲與歐洲多國政府已相繼向民眾發出民生物資供應鏈防護警訊。",
+      "en": "Poland's leading energy operator experienced major IT outages across its refining and service station networks following suspected Russian state-sponsored cyberattacks. The incident reflects a rising surge of cyber warfare targeting critical infrastructure, prompting international security agencies to warn of supply disruptions.",
+      "source": "公視新聞 PTS / BBC World"
+    },
+    {
+      "id": "intl-9",
+      "number": 9,
+      "title_zh": "法國參議院通過修法 廢除沿襲百年夫妻性義務觀念",
+      "title_en": "French Senate Abolishes Centuries-Old Legal Concept of Marital Sexual Duty",
+      "zh": "法國參議院以全票通過歷史性法案，正式廢除沿用數百年的夫妻法定性義務條款。未來民事婚禮將明確宣讀婚姻不代表擁有配偶的身體自主權，任何性接觸皆必須建立在雙方完全同意的平權基礎上。",
+      "en": "The French Senate has voted unanimously to abolish the centuries-old legal notion of marital sexual duty from the nation's civil code. Under the new legislation, civil marriage ceremonies will formally remind couples that matrimony confers no ownership over a spouse's bodily autonomy and that all intimacy requires ongoing mutual consent.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "intl-10",
+      "number": 10,
+      "title_zh": "哥白尼1543年天體運行論初版本 失竊30年後於倫敦尋回",
+      "title_en": "First Edition of Copernicus Landmark 1543 Astronomy Book Recovered After 30 Years",
+      "zh": "天文學家哥白尼於1543年出版、提出日心說劃時代鉅作《天體運行論》第一版原件，在遭盜竊走私失蹤近30年後，終於經由倫敦珍稀書商協助成功尋回。這本推動近代科學革命的珍寶得以重返公眾與學術視野。",
+      "en": "A rare first-edition copy of Nicolaus Copernicus's groundbreaking 1543 treatise On the Revolutions of the Heavenly Spheres has been recovered in London nearly three decades after being stolen. The rediscovery of the historic text, which laid the mathematical foundation for heliocentrism, marks a major triumph for international cultural heritage preservation.",
+      "source": "The Guardian"
+    }
+  ],
+  "closing": {
+    "zh": "以上是今天2026年12月19日星期六的台英雙語晨間新聞廣播。感謝您的收聽，祝您週末愉快、順心如意，我們明天再會。",
+    "en": "That concludes Taiwan's Daily Bilingual Morning News Broadcast for Saturday, December 19, 2026. Thank you for listening, and have a wonderful and relaxing weekend. See you tomorrow."
+  }
+}

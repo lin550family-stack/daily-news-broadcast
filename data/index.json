@@ -1,16 +1,16 @@
 {
-  "latest": "2026-12-18",
-  "updated_at": "2026-12-17T22:17:05Z",
+  "latest": "2026-12-19",
+  "updated_at": "2026-12-18T22:18:31Z",
   "dates": [
     {
-      "date": "2026-12-18",
-      "weekday_zh": "星期五",
-      "weekday_en": "Friday",
+      "date": "2026-12-19",
+      "weekday_zh": "星期六",
+      "weekday_en": "Saturday",
       "taiwan_count": 10,
       "international_count": 10,
-      "lead_zh": "央行結束連十凍宣布升息半碼 並放寬房市管制",
-      "lead_en": "Central Bank Raises Interest Rate by 0.125% and Eases Property Controls",
-      "generated_at": "2026-12-18T06:15:59+08:00"
+      "lead_zh": "普發萬元預算逕付二讀 府院盼明年初完成審查",
+      "lead_en": "NT$10,000 Cash Payout Bill Advances in Legislature as Cabinet Urges Speedy Budget Approval",
+      "generated_at": "2026-12-19T06:16:05+08:00"
     }
   ]
 }
