@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "date": "2026-12-20",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-12-20T06:15:58+08:00",
+  "weekday_zh": "星期日",
+  "weekday_en": "Sunday",
+  "opening": {
+    "zh": "大家早安，今天是2026年12月20日星期日。歡迎收聽今天的雙語晨間新聞，帶您快速掌握台灣與國際的最新焦點動態。",
+    "en": "Good morning. Today is Sunday, December 20th, 2026. Welcome to today's bilingual morning news broadcast, bringing you the top headlines from Taiwan and around the world."
+  },
+  "taiwan": [
+    {
+      "id": "tw-1",
+      "number": 1,
+      "title_zh": "美商務部公布最新出口管制 12台灣實體入列經濟部啟動調查",
+      "title_en": "US Adds 12 Taiwan Entities to Export Control List as Economic Ministry Investigates",
+      "zh": "為了防堵先進晶片非法轉運至中國，美國商務部公布最新出口管制名單，台灣共有10家企業與2名個人上榜。經濟部對此表示，將主動調查業者是否違反貿易法規，並持續與美方密切合作打擊不法轉運行為。",
+      "en": "The US Department of Commerce has added ten Taiwanese companies and two individuals to its latest export control entity list to prevent chip smuggling into China. Taiwan's Ministry of Economic Affairs stated that it will investigate any violations of domestic trade laws and continue cooperating with Washington to curb illegal transshipment.",
+      "source": "公視新聞 PTS, 中央社 CNA"
+    },
+    {
+      "id": "tw-2",
+      "number": 2,
+      "title_zh": "入冬首波大陸冷氣團報到 中部以北低溫下探12度",
+      "title_en": "First Continental Cold Air Mass of Winter Hits Taiwan Bringing Chilly Temperatures",
+      "zh": "入冬首波大陸冷氣團今日正式報到，全台越晚越冷，中部以北低溫恐下滑至12到14度，空曠地區體感溫度更低。氣象單位指出，最冷時間點落在週一清晨，下週五還將有第二波冷氣團接力南下，提醒民眾注意保暖。",
+      "en": "The first continental cold air mass of the winter arrived today, causing temperatures across Taiwan to drop throughout the day, with northern and central areas dipping to 12 to 14 degrees Celsius. Forecasters warn that Monday morning will see the lowest temperatures, and another cold front is expected later next week.",
+      "source": "公視新聞 PTS, ETtoday新聞雲"
+    },
+    {
+      "id": "tw-3",
+      "number": 3,
+      "title_zh": "台海周邊共機量減質變 空軍揭露新型侵擾模式",
+      "title_en": "Chinese Military Aircraft Change Incursion Patterns Near Taiwan",
+      "zh": "空軍近日指出，共軍機艦在台灣周邊海空域的活動呈現量減質變的新趨勢，侵擾模式出現結構性轉變。國防部強調國軍全程運用聯合情監偵手段嚴密監控，適切應處共軍各項戰備警巡與挑釁作為。",
+      "en": "Taiwan's Air Force reported that Chinese military aircraft around the island have shifted their tactics, showing fewer sorties but increased operational complexity. The Ministry of National Defense emphasized that the armed forces maintain close joint surveillance and will respond appropriately to any cross-strait military maneuvers.",
+      "source": "UDN, 中央社 CNA"
+    },
+    {
+      "id": "tw-4",
+      "number": 4,
+      "title_zh": "海軍宜陽艦大修燒焊失火釀1死2傷 賴總統指示全面檢討工安",
+      "title_en": "Fire During Navy Ship Maintenance Kills One and Injures Two Prompting Safety Review",
+      "zh": "海軍宜陽軍艦在大修進行燒焊作業時不幸發生火警，造成官兵1死2傷的悲劇。總統賴清德表達深切哀悼並指示國軍全力協助撫卹，國防部也要求全面查明事發原因並徹底檢討艦艇施工安全機制。",
+      "en": "A welding fire aboard the naval frigate Yi Yang during major maintenance resulted in one death and two injuries. President Lai Ching-te expressed condolences and directed the military to assist the affected families while launching a thorough review of naval maintenance safety procedures.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-5",
+      "number": 5,
+      "title_zh": "輝達傳出評估AI晶片只租不賣 鞏固生態系並防堵違規轉運",
+      "title_en": "Nvidia Reportedly Explores Leasing AI Chips to Tighten Supply and Prevent Smuggling",
+      "zh": "市場傳出晶片大廠輝達正考慮對部分高階人工智慧晶片採取只租不賣的新模式，試圖轉型為雲端服務供應商。分析師指出，此舉不僅能為輝達創造持續性高額營收，也有助於加強晶片流向管控，防範第三方非法轉運。",
+      "en": "Reports suggest Nvidia is considering leasing rather than selling some high-end AI chips, effectively transitioning toward a recurring service model. Analysts say this strategy could generate stable long-term revenue while tightening oversight over chip distribution to prevent unauthorized overseas diversion.",
+      "source": "UDN, 鉅亨網"
+    },
+    {
+      "id": "tw-6",
+      "number": 6,
+      "title_zh": "台南殺警案二審改判無期徒刑 引發各界強烈討論",
+      "title_en": "High Court Overturns Death Sentence to Life Imprisonment in Tainan Police Murder Case",
+      "zh": "震驚社會的台南殺警案二審宣判，高分院撤銷死刑判決改判無期徒刑，合議庭認為兇嫌並非全無教化改善可能。這項判決隨即引發法界、政界與受害警眷的高度關注與熱烈討論。",
+      "en": "The Tainan branch of the High Court has commuted the death sentence of a suspect convicted of killing two police officers to life imprisonment, citing possibilities for rehabilitation. The controversial ruling has reignited widespread debate across Taiwan regarding capital punishment and judicial discretion.",
+      "source": "UDN, 公視新聞 PTS"
+    },
+    {
+      "id": "tw-7",
+      "number": 7,
+      "title_zh": "中國新疆傳出3起MERS確診 疾管署提升旅遊疫情警示為注意",
+      "title_en": "Taiwan Issues Travel Alert for Xinjiang Following Three Confirmed MERS Cases",
+      "zh": "中國新疆傳出有3人確診中東呼吸症候群MERS，其中1人不幸身亡，感染源目前仍在調查中。疾管署宣布即日起將新疆的旅遊疫情建議提升至第一級注意，呼籲赴當地旅客避免接觸駱駝及飲用未經殺菌的生乳。",
+      "en": "Health authorities have raised the travel advisory for China's Xinjiang region to Level 1 Watch after three confirmed MERS cases and one death were reported. The Taiwan Centers for Disease Control advised travelers visiting the area to avoid contact with camels and unpasteurized dairy products.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-8",
+      "number": 8,
+      "title_zh": "智邦科技澄清未列入美出口黑名單 與物流同名公司無股權關聯",
+      "title_en": "Accton Technology Clarifies It Is Not Targeted by US Export Controls",
+      "zh": "網通大廠智邦科技針對市場傳聞發布重大訊息澄清，強調公司並非美國商務部出口管制實體，與名單上的物流同名企業毫無股權關係。智邦已暫停所有涉及該物流公司的作業，並向美方主管機關提出更正申請。",
+      "en": "Taiwanese networking company Accton Technology issued a clarification stating it is not on the US export blacklist, explaining that a logistics firm with a similar name was targeted. Accton has halted all transactions involving the named entity and formally requested US authorities to correct the records.",
+      "source": "中央社 CNA, 工商時報"
+    },
+    {
+      "id": "tw-9",
+      "number": 9,
+      "title_zh": "地方大選後布局展開 李四川延攬周榆修出任新北副市長",
+      "title_en": "New Taipei Mayor-Elect Taps Chou Yu-hsiu for Deputy Mayor in Coalition Move",
+      "zh": "地方大選落幕後縣市政府人事陸續出爐，新北市長當選人李四川宣布延攬民眾黨秘書長周榆修出任副市長。周榆修表示將致力於落實地方層級的跨黨派聯合治理，為市民推動更全面的市政建設。",
+      "en": "In post-election municipal appointments, New Taipei City Mayor-elect Lee Si-chuan announced he will appoint Taiwan People's Party Secretary-General Chou Yu-hsiu as deputy mayor. Chou stated the move reflects a commitment to bipartisan local governance and cooperative municipal development.",
+      "source": "風傳媒, Rti 中央廣播電臺"
+    },
+    {
+      "id": "tw-10",
+      "number": 10,
+      "title_zh": "台電包商防曬包緊遭誤認第五縱隊 台電出面澄清呼籲理性",
+      "title_en": "Taipower Defends Sun-Protected Survey Crew After Baseless Social Media Smears",
+      "zh": "台電外包測量人員因戶外高溫穿戴嚴密防曬裝備，竟在街頭遭民眾拍照上傳網路並抹黑為第五縱隊可疑人士。台電出面證實該員為合法執行測量作業的包商員工，家屬揚言提告，台電也呼籲大眾尊重勞動者專業勿捕風捉影。",
+      "en": "A contract surveyor working for Taipower who was fully covered for sun protection was falsely accused on social media of being a foreign operative. Taipower confirmed the worker was legitimately conducting field surveys, while the worker's family plans legal action against the slanderous online claims.",
+      "source": "Yahoo新聞, ETtoday新聞雲"
+    }
+  ],
+  "international": [
+    {
+      "id": "intl-1",
+      "number": 1,
+      "title_zh": "美保險高層紐約遇害案宣判 槍手曼喬內遭判逾35年徒刑",
+      "title_en": "Gunman Luigi Mangione Sentenced to Over 35 Years for Killing US Health Insurance CEO",
+      "zh": "涉嫌在紐約街頭跟蹤並槍殺聯合健保執行長的26歲男子曼喬內，在聯邦法院遭判處35年又5個月徒刑。雖然被告在庭上表示悔意並向家屬致歉，死者家屬仍痛批其行為殘暴，全案也再次掀起美國社會對健保制度的深刻省思。",
+      "en": "Luigi Mangione has been sentenced to over 35 years in federal prison for the fatal shooting of UnitedHealthcare's CEO on a New York sidewalk. While Mangione expressed remorse in court, the victim's family strongly condemned his violence, as the case continues to ignite debate over the US healthcare system.",
+      "source": "Yahoo新聞, 公視新聞 PTS"
+    },
+    {
+      "id": "intl-2",
+      "number": 2,
+      "title_zh": "法國耶誕前夕爆發生活成本示威 當局部署7萬警力逮捕數百人",
+      "title_en": "French Police Arrest Hundreds as Pre-Christmas Cost-of-Living Protests Erupt",
+      "zh": "在耶誕採購旺季來臨之際，法國多個主要城市爆發抗議高生活成本的街頭示威，當局動員多達7萬名警力維持秩序。警方在巴黎等多處車站加強盤查並施放催淚瓦斯驅散違規群眾，目前已逮捕數百名示威者。",
+      "en": "French authorities deployed 70,000 police officers nationwide as anti-government protests against the rising cost of living flared up during the busy holiday shopping weekend. Hundreds of demonstrators were arrested after security forces used tear gas and strict checkpoints to prevent disruption in Paris and other cities.",
+      "source": "Reuters, The Guardian World"
+    },
+    {
+      "id": "intl-3",
+      "number": 3,
+      "title_zh": "羅馬尼亞指控俄羅斯無人機於黑海攻擊三艘商船",
+      "title_en": "Romania Accuses Russia of Striking Three Cargo Vessels in Black Sea",
+      "zh": "北大西洋公約組織成員國羅馬尼亞發表聲明，指控俄羅斯出動無人機在該國黑海沿岸水域襲擊了三艘貨輪。羅馬尼亞與北約戰機緊急升空因應，歐洲各國對俄羅斯在黑海水域日益升級的混合威脅表達高度關切。",
+      "en": "NATO member Romania accused Russia of using drones to attack three cargo ships near its Black Sea coastline. Romanian and allied fighter jets were scrambled in response, raising fresh alarms across Europe over Russian aggression in NATO-adjacent maritime corridors.",
+      "source": "BBC World, POLITICO.eu"
+    },
+    {
+      "id": "intl-4",
+      "number": 4,
+      "title_zh": "伊朗擴大波斯灣水域襲擊 商船與油輪安全面臨嚴重威脅",
+      "title_en": "Iran Widens Maritime Attacks Beyond Strait of Hormuz Targeting Oil Tankers",
+      "zh": "伊朗軍方近日擴大在荷莫茲海峽及其周邊海域的行動，直接鎖定停泊與進行駁油作業的外籍商船進行攻擊。外電報導單日內有多艘油輪受波及，外界擔憂中東衝突外溢恐將進一步扼殺全球關鍵原油航道的運輸安全。",
+      "en": "Iran has expanded its maritime strikes beyond the Strait of Hormuz, targeting anchored cargo vessels and ship-to-ship oil transfers. With multiple tankers hit in recent days, international observers fear that escalating maritime warfare could choke off crucial global energy supply routes.",
+      "source": "New York Post, 中央社 CNA"
+    },
+    {
+      "id": "intl-5",
+      "number": 5,
+      "title_zh": "烏克蘭起訴暗殺軍事指揮官嫌犯 疑受俄羅斯情報單位指使",
+      "title_en": "Ukraine Charges Suspect in Kyiv Car Bombing That Killed Senior Commander",
+      "zh": "烏克蘭國家安全局正式起訴一名66歲男子，指控其受俄羅斯情報單位指使，於基輔策劃汽車炸彈爆炸案，造成一名知名烏軍高級指揮官及另外3人死亡。烏方調查指出嫌犯犯案後已潛逃至白俄羅斯，目前正進行缺席起訴。",
+      "en": "Ukraine's security service has charged a 66-year-old suspect with orchestrating a deadly car bombing in central Kyiv that killed a senior military commander and three others. Investigators allege the suspect acted on orders from Russian intelligence and has fled to Belarus, prompting charges in absentia.",
+      "source": "The Guardian World, AP News"
+    },
+    {
+      "id": "intl-6",
+      "number": 6,
+      "title_zh": "聖嬰現象引發南美暴雨成災 秘魯與厄瓜多土石流造成數十人罹難",
+      "title_en": "Severe El Niño Rains Trigger Deadly Landslides in Peru and Ecuador",
+      "zh": "受強烈聖嬰現象影響，南美洲多國近日遭遇連日極端暴雨侵襲，秘魯發生嚴重土石流造成至少21人死亡，鄰國厄瓜多也有十餘人罹難。巴拉圭則有數萬戶家庭因河川暴漲被迫撤離，各國救難團隊正全面投入搜救。",
+      "en": "Powerful rains driven by a severe El Niño have caused deadly landslides and flooding across Latin America, leaving over 20 dead in Peru and at least a dozen killed in Ecuador. In Paraguay, tens of thousands of households were displaced by rising floodwaters as rescue operations continue.",
+      "source": "The Guardian World"
+    },
+    {
+      "id": "intl-7",
+      "number": 7,
+      "title_zh": "以色列前總理納坦雅胡重返街頭發動大規模反政府示威",
+      "title_en": "Netanyahu Leads Street Protests Against Israel's New Coalition Government",
+      "zh": "卸任後的以色列前總理納坦雅胡週末走上特拉維夫街頭，帶領數千名支持者發起針對新政府的大規模示威遊行。抗議群眾短暫癱瘓了主要高速公路並與警方爆發零星推擠，顯示以色列內部政治分裂依然高度緊繃。",
+      "en": "Former Israeli Prime Minister Benjamin Netanyahu joined thousands of protesters in Tel Aviv to launch a street campaign against the new governing coalition. Demonstrators blocked a major highway and clashed with law enforcement, highlighting persistent political polarization within the country.",
+      "source": "CNN, AP News"
+    },
+    {
+      "id": "intl-8",
+      "number": 8,
+      "title_zh": "塞爾維亞炸藥廠發生致命爆炸 疑涉俄羅斯間諜破壞尋求國際協助",
+      "title_en": "Serbia Seeks International Help After Explosions at Munitions Factory",
+      "zh": "塞爾維亞一處專門生產炸藥的軍工廠日前發生連環爆炸並造成人員傷亡，塞國政府已正式向國際夥伴尋求調查協助。有外媒引述美方情資指出，這起重大事故可能與俄羅斯軍事情報單位的破壞行動有關。",
+      "en": "The Serbian government will seek international assistance to investigate fatal explosions at a key explosives manufacturing plant. US intelligence reports cited by media suggest that Russian military intelligence operatives may have been linked to the suspected sabotage.",
+      "source": "AP News, Reuters"
+    },
+    {
+      "id": "intl-9",
+      "number": 9,
+      "title_zh": "日本北海道外海發生規模7.1強震 氣象廳發布巨大地震注意預警",
+      "title_en": "Magnitude 7.1 Quake Off Hokkaido Triggers Massive Earthquake Advisory in Japan",
+      "zh": "日本北海道外海近日發生芮氏規模7.1的強烈地震，日本氣象廳隨後針對鄰近海溝發布了巨大地震注意預警。雖然初期的海嘯警報已解除且未傳出重大傷亡，當局仍提醒民眾未來一週內須持續提高防震警覺。",
+      "en": "A powerful magnitude 7.1 earthquake struck off the coast of Hokkaido, prompting the Japan Meteorological Agency to issue a megaquake advisory for nearby ocean trenches. Although tsunami warnings were subsequently lifted without major casualties, officials urged residents to remain prepared for potential aftershocks.",
+      "source": "The Japan Times, Reuters"
+    },
+    {
+      "id": "intl-10",
+      "number": 10,
+      "title_zh": "天文學家發現最遙遠大質量星系團 宇宙22億歲時即已成形",
+      "title_en": "Astronomers Confirm Most Distant Massive Galaxy Cluster in Early Universe",
+      "zh": "國際天文學研究團隊透過先進太空望遠鏡觀測，確認了一個目前已知最遙遠的大質量星系團，其在宇宙誕生僅22億年時就已成形。這項重大發現刷新了人類對早期宇宙演化與巨型結構凝聚速度的科學認知。",
+      "en": "An international team of astronomers has confirmed the most distant massive galaxy cluster known to date, which formed when the universe was only 2.2 billion years old. The discovery provides critical new insights into how rapidly massive cosmic structures assembled during the early stages of the cosmos.",
+      "source": "TechNews 科技新報"
+    }
+  ],
+  "closing": {
+    "zh": "以上是今天的台英雙語晨間新聞。出門請記得添衣保暖，祝您有個美好充實的星期日，我們明天見！",
+    "en": "That concludes today's bilingual morning news broadcast. Please bundle up and stay warm as cold weather arrives. Wishing you a wonderful and restful Sunday. See you tomorrow!"
+  }
+}
