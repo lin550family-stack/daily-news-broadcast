@@ -1,16 +1,16 @@
 {
-  "latest": "2026-12-20",
-  "updated_at": "2026-12-19T22:16:49Z",
+  "latest": "2026-12-21",
+  "updated_at": "2026-12-20T22:17:23Z",
   "dates": [
     {
-      "date": "2026-12-20",
-      "weekday_zh": "星期日",
-      "weekday_en": "Sunday",
+      "date": "2026-12-21",
+      "weekday_zh": "星期一",
+      "weekday_en": "Monday",
       "taiwan_count": 10,
       "international_count": 10,
-      "lead_zh": "美商務部公布最新出口管制 12台灣實體入列經濟部啟動調查",
-      "lead_en": "US Adds 12 Taiwan Entities to Export Control List as Economic Ministry Investigates",
-      "generated_at": "2026-12-20T06:15:58+08:00"
+      "lead_zh": "入冬首波冷氣團發威 合歡山降雪低溫探個位數",
+      "lead_en": "First Cold Surge of Winter Brings Snow to Hehuanshan and Drops Lows",
+      "generated_at": "2026-12-21T06:16:05+08:00"
     }
   ]
 }
