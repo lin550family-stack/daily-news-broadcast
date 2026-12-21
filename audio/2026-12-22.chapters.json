@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-21",
-  "audio_url": "audio/2026-12-21.mp3",
-  "duration": 1232.108,
+  "date": "2026-12-22",
+  "audio_url": "audio/2026-12-22.mp3",
+  "duration": 1243.508,
   "zh_voice": "zh-TW-HsiaoChenNeural",
   "en_voice": "en-US-AriaNeural",
-  "generated_at": "2026-12-20T22:18:08Z",
+  "generated_at": "2026-12-21T22:18:53Z",
   "chapters": [
     {
       "index": 0,
@@ -14,10 +14,10 @@
       "section": "opening",
       "lang": "zh",
       "badge": "開場白 · 中文",
-      "title": "2026-12-21 星期一 晨間播報",
+      "title": "2026-12-22 星期二 晨間播報",
       "start": 0.0,
-      "end": 13.584,
-      "duration": 13.584
+      "end": 17.64,
+      "duration": 17.64
     },
     {
       "index": 1,
@@ -26,10 +26,10 @@
       "section": "opening",
       "lang": "en",
       "badge": "Opening · English",
-      "title": "2026-12-21 Monday Morning Briefing",
-      "start": 13.934,
-      "end": 28.43,
-      "duration": 14.496
+      "title": "2026-12-22 Tuesday Morning Briefing",
+      "start": 17.99,
+      "end": 34.91,
+      "duration": 16.92
     },
     {
       "index": 2,
@@ -39,8 +39,8 @@
       "lang": "zh",
       "badge": "台灣頭條導言",
       "title": "台灣 10 大頭條新聞",
-      "start": 29.13,
-      "end": 33.546,
+      "start": 35.61,
+      "end": 40.026,
       "duration": 4.416
     },
     {
@@ -51,8 +51,8 @@
       "lang": "en",
       "badge": "Taiwan Intro",
       "title": "Top 10 Taiwan Headlines",
-      "start": 33.896,
-      "end": 37.976,
+      "start": 40.376,
+      "end": 44.456,
       "duration": 4.08
     },
     {
@@ -62,10 +62,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #1 · 中文",
-      "title": "入冬首波冷氣團發威 合歡山降雪低溫探個位數",
-      "start": 38.676,
-      "end": 64.884,
-      "duration": 26.208
+      "title": "台南雙警命案林信吾改判無期 高分檢提三審上訴",
+      "start": 45.156,
+      "end": 72.372,
+      "duration": 27.216
     },
     {
       "index": 5,
@@ -74,10 +74,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #1 · English",
-      "title": "First Cold Surge of Winter Brings Snow to Hehuanshan and Drops Lows",
-      "start": 65.234,
-      "end": 92.138,
-      "duration": 26.904
+      "title": "Tainan Cop Killer Avoids Death Penalty; High Prosecutors Office Files Appeal to Supreme Court",
+      "start": 72.722,
+      "end": 103.25,
+      "duration": 30.528
     },
     {
       "index": 6,
@@ -86,10 +86,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #2 · 中文",
-      "title": "國泰世華網銀遭駭客攻擊 暫停部分身分驗證機制",
-      "start": 92.838,
-      "end": 119.502,
-      "duration": 26.664
+      "title": "台股強彈收復月線 廣達AI伺服器大將楊麒令宣布退休",
+      "start": 103.95,
+      "end": 131.886,
+      "duration": 27.936
     },
     {
       "index": 7,
@@ -98,10 +98,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #2 · English",
-      "title": "Cathay United Bank Hit by Cyberattacks, Suspends Some Verification Services",
-      "start": 119.852,
-      "end": 152.276,
-      "duration": 32.424
+      "title": "Taiwan Stocks Rebound Above Monthly Moving Average as Quanta AI Server Veteran Yang Chi-ling Announces Retirement",
+      "start": 132.236,
+      "end": 159.524,
+      "duration": 27.288
     },
     {
       "index": 8,
@@ -110,10 +110,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #3 · 中文",
-      "title": "華碩尾牙宣布加發兩個月獎金 施崇棠宣示全力擁抱AI",
-      "start": 152.976,
-      "end": 180.696,
-      "duration": 27.72
+      "title": "金融與傳產頻傳網路攻擊 金管會接獲逾60件資安通報",
+      "start": 160.224,
+      "end": 188.256,
+      "duration": 28.032
     },
     {
       "index": 9,
@@ -122,10 +122,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #3 · English",
-      "title": "Asus Distributes Two-Month Bonus at Year-End Party, Pledges Full Embrace of AI",
-      "start": 181.046,
-      "end": 210.614,
-      "duration": 29.568
+      "title": "Financial and Manufacturing Sectors Hit by Cyberattacks as FSC Receives Over 60 Incident Reports",
+      "start": 188.606,
+      "end": 218.078,
+      "duration": 29.472
     },
     {
       "index": 10,
@@ -134,10 +134,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #4 · 中文",
-      "title": "川普稱台灣晶片為中國製 產官學界強調台美供應鏈關鍵地位",
-      "start": 211.314,
-      "end": 239.682,
-      "duration": 28.368
+      "title": "三大出版業龍頭聯合聲明 憂政府主權AI無償授權重創獲利",
+      "start": 218.778,
+      "end": 247.794,
+      "duration": 29.016
     },
     {
       "index": 11,
@@ -146,10 +146,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #4 · English",
-      "title": "Trump Remarks on Taiwan Chips Spark Industry Defense of Supply Chain Autonomy",
-      "start": 240.032,
-      "end": 272.336,
-      "duration": 32.304
+      "title": "Major Taiwanese Publishers Express Concern Over Royalty-Free Data Licensing for Sovereign AI",
+      "start": 248.144,
+      "end": 278.408,
+      "duration": 30.264
     },
     {
       "index": 12,
@@ -158,10 +158,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #5 · 中文",
-      "title": "移工爭取勞基法保障 雇主團體憂負擔加劇勞動部下月提方案",
-      "start": 273.036,
-      "end": 302.124,
-      "duration": 29.088
+      "title": "少子女化衝擊 林口長庚關閉整合嬰兒第一病房",
+      "start": 279.108,
+      "end": 305.364,
+      "duration": 26.256
     },
     {
       "index": 13,
@@ -170,10 +170,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #5 · English",
-      "title": "Migrant Workers Rally for Labor Protections as Employers Cite Burden",
-      "start": 302.474,
-      "end": 331.658,
-      "duration": 29.184
+      "title": "Impact of Low Birthrates: Linkou Chang Gung Hospital Closes and Consolidates First Infant Ward",
+      "start": 305.714,
+      "end": 335.282,
+      "duration": 29.568
     },
     {
       "index": 14,
@@ -182,10 +182,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #6 · 中文",
-      "title": "蔣萬安公布北市第二波小內閣 延攬跨黨派科技與智庫專才",
-      "start": 332.358,
-      "end": 361.902,
-      "duration": 29.544
+      "title": "英國下議院發布經濟報告 籲政府助企業做台海危機壓力測試",
+      "start": 335.982,
+      "end": 363.942,
+      "duration": 27.96
     },
     {
       "index": 15,
@@ -194,10 +194,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #6 · English",
-      "title": "Taipei Mayor Chiang Wan-an Unveils Second Round of Cabinet Appointments",
-      "start": 362.252,
-      "end": 392.9,
-      "duration": 30.648
+      "title": "UK House of Commons Economic Report Urges Government to Help Businesses Stress-Test Taiwan Strait Risks",
+      "start": 364.292,
+      "end": 392.444,
+      "duration": 28.152
     },
     {
       "index": 16,
@@ -206,10 +206,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #7 · 中文",
-      "title": "台南殺警案凶嫌改判無期徒刑 基層員警與社會輿論譁然",
-      "start": 393.6,
-      "end": 421.08,
-      "duration": 27.48
+      "title": "防範非洲豬瘟 廚餘養豬明年元月退場引發清運成本擔憂",
+      "start": 393.144,
+      "end": 421.2,
+      "duration": 28.056
     },
     {
       "index": 17,
@@ -218,10 +218,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #7 · English",
-      "title": "Tainan Police Killer Escapes Death Penalty, Sparking Public Outrage",
-      "start": 421.43,
-      "end": 449.462,
-      "duration": 28.032
+      "title": "Ban on Food-Waste Pig Feeding Takes Effect in January, Raising Concerns Over Disposal Costs",
+      "start": 421.55,
+      "end": 449.342,
+      "duration": 27.792
     },
     {
       "index": 18,
@@ -230,10 +230,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #8 · 中文",
-      "title": "亞青射箭錦標賽傳捷報 台灣複合弓U21男團逆轉奪金",
-      "start": 450.162,
-      "end": 479.226,
-      "duration": 29.064
+      "title": "菲律賓航空班機艙壓異常 轉降桃機全機171人均安",
+      "start": 450.042,
+      "end": 478.338,
+      "duration": 28.296
     },
     {
       "index": 19,
@@ -242,10 +242,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #8 · English",
-      "title": "Taiwan Archer Trio Wins Gold in U21 Men's Compound at Asian Youth Championship",
-      "start": 479.576,
-      "end": 510.992,
-      "duration": 31.416
+      "title": "Philippine Airlines Flight Diverts to Taoyuan Due to Cabin Pressure Abnormality; All 171 Safe",
+      "start": 478.688,
+      "end": 508.856,
+      "duration": 30.168
     },
     {
       "index": 20,
@@ -254,10 +254,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #9 · 中文",
-      "title": "公務員離線權受關注 立院法制局建議修法保障下班休假權益",
-      "start": 511.692,
-      "end": 540.06,
-      "duration": 28.368
+      "title": "朝野研擬修法防選舉公報照片失真 內政部研議納入深偽防制",
+      "start": 509.556,
+      "end": 538.164,
+      "duration": 28.608
     },
     {
       "index": 21,
@@ -266,10 +266,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #9 · English",
-      "title": "Legislative Bureau Proposes Amending Law to Protect Civil Servants' Right to Disconnect",
-      "start": 540.41,
-      "end": 568.706,
-      "duration": 28.296
+      "title": "Lawmakers Seek Photo Authenticity Rules in Election Bulletins as Interior Ministry Targets Deepfakes",
+      "start": 538.514,
+      "end": 568.106,
+      "duration": 29.592
     },
     {
       "index": 22,
@@ -278,10 +278,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #10 · 中文",
-      "title": "高雄角頭當街遭槍殺 凶嫌屏東公墓焚車滅證警方全力緝兇",
-      "start": 569.406,
-      "end": 596.694,
-      "duration": 27.288
+      "title": "今日適逢冬至白天略回暖 週五將迎新一波強烈冷空氣",
+      "start": 568.806,
+      "end": 597.03,
+      "duration": 28.224
     },
     {
       "index": 23,
@@ -290,10 +290,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #10 · English",
-      "title": "Kaohsiung Crime Figure Shot Dead, Suspect Torches Getaway Car in Pingtung",
-      "start": 597.044,
-      "end": 624.14,
-      "duration": 27.096
+      "title": "Mild Weather on Winter Solstice Before Another Strong Cold Air Surge Arrives Friday",
+      "start": 597.38,
+      "end": 622.82,
+      "duration": 25.44
     },
     {
       "index": 24,
@@ -303,8 +303,8 @@
       "lang": "zh",
       "badge": "國際頭條導言",
       "title": "國際 10 大頭條新聞",
-      "start": 624.84,
-      "end": 629.232,
+      "start": 623.52,
+      "end": 627.912,
       "duration": 4.392
     },
     {
@@ -315,8 +315,8 @@
       "lang": "en",
       "badge": "World Intro",
       "title": "Top 10 International Headlines",
-      "start": 629.582,
-      "end": 634.166,
+      "start": 628.262,
+      "end": 632.846,
       "duration": 4.584
     },
     {
@@ -326,10 +326,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #1 · 中文",
-      "title": "以色列新政府面臨動盪 總理艾森科特譴責右翼暴力示威",
-      "start": 634.866,
-      "end": 662.97,
-      "duration": 28.104
+      "title": "美國國會通過史上最嚴晶片法案 全面限制高階AI晶片外銷",
+      "start": 633.546,
+      "end": 662.298,
+      "duration": 28.752
     },
     {
       "index": 27,
@@ -338,10 +338,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #1 · English",
-      "title": "Israeli PM Eisenkot Condemns Violent Right-Wing Protests in Tel Aviv",
-      "start": 663.32,
-      "end": 691.928,
-      "duration": 28.608
+      "title": "US Congress Passes Stringent AI Chip Export Controls Following Regulatory Scrutiny",
+      "start": 662.648,
+      "end": 691.112,
+      "duration": 28.464
     },
     {
       "index": 28,
@@ -350,10 +350,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #2 · 中文",
-      "title": "烏克蘭二度空襲克赤大橋 鐵路交通中斷歐洲局勢緊繃",
-      "start": 692.628,
-      "end": 721.188,
-      "duration": 28.56
+      "title": "聯合國安理會達成協商 推薦資深官員波拉德出任看守秘書長",
+      "start": 691.812,
+      "end": 720.636,
+      "duration": 28.824
     },
     {
       "index": 29,
@@ -362,10 +362,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #2 · English",
-      "title": "Ukraine Launches Fresh Strikes on Kerch Bridge, Halting Rail Traffic",
-      "start": 721.538,
-      "end": 749.954,
-      "duration": 28.416
+      "title": "UN Security Council Recommends Senior Official Catherine Pollard as Caretaker Secretary-General",
+      "start": 720.986,
+      "end": 750.338,
+      "duration": 29.352
     },
     {
       "index": 30,
@@ -374,10 +374,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #3 · 中文",
-      "title": "貝魯特爆發十五萬人示威 真主黨支持者抗議黎巴嫩政府",
-      "start": 750.654,
-      "end": 778.374,
-      "duration": 27.72
+      "title": "歐盟與英國達成協議 暫緩對彼此電動車互徵關稅兩年",
+      "start": 751.038,
+      "end": 778.926,
+      "duration": 27.888
     },
     {
       "index": 31,
@@ -386,10 +386,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #3 · English",
-      "title": "Over 150,000 Hezbollah Supporters Stage Mass Anti-Government Protest in Beirut",
-      "start": 778.724,
-      "end": 807.62,
-      "duration": 28.896
+      "title": "EU and UK Agree to Suspend Tariffs on Electric Vehicle Exports for Two Years",
+      "start": 779.276,
+      "end": 806.516,
+      "duration": 27.24
     },
     {
       "index": 32,
@@ -398,10 +398,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #4 · 中文",
-      "title": "日本敲定創紀錄國防預算 大幅推動戰力升級引發大國關注",
-      "start": 808.32,
-      "end": 835.416,
-      "duration": 27.096
+      "title": "烏克蘭駐英大使扎盧茲尼傳請辭返國 或成澤倫斯基強勁政治對手",
+      "start": 807.216,
+      "end": 835.512,
+      "duration": 28.296
     },
     {
       "index": 33,
@@ -410,10 +410,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #4 · English",
-      "title": "Japan Approves Historic Defense Budget Expansion Amid Regional Tensions",
-      "start": 835.766,
-      "end": 862.862,
-      "duration": 27.096
+      "title": "Ukraine's Ambassador to UK Zaluzhnyi Resigns, Setting Stage for Potential Political Showdown",
+      "start": 835.862,
+      "end": 865.142,
+      "duration": 29.28
     },
     {
       "index": 34,
@@ -422,10 +422,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #5 · 中文",
-      "title": "教宗發表聖誕前夕致詞 歡迎烏克蘭聖誕停火與古巴釋囚",
-      "start": 863.562,
-      "end": 889.962,
-      "duration": 26.4
+      "title": "貝魯特港口大爆炸起訴書解密 黎巴嫩當局逮捕9名前安全官員",
+      "start": 865.842,
+      "end": 894.762,
+      "duration": 28.92
     },
     {
       "index": 35,
@@ -434,10 +434,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #5 · English",
-      "title": "Pope Welcomes Christmas Ceasefire in Ukraine and Cuba Prisoner Releases",
-      "start": 890.312,
-      "end": 915.2,
-      "duration": 24.888
+      "title": "Lebanon Arrests Nine Former Security Officials as Beirut Port Blast Indictment Is Unsealed",
+      "start": 895.112,
+      "end": 923.72,
+      "duration": 28.608
     },
     {
       "index": 36,
@@ -446,10 +446,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #6 · 中文",
-      "title": "澳洲東南部發布熱浪警報 聖誕節前氣溫恐飆破四十度",
-      "start": 915.9,
-      "end": 943.5,
-      "duration": 27.6
+      "title": "微軟執行長納德拉示警 新一代AI恐成企業沈重資安稅賦",
+      "start": 924.42,
+      "end": 952.068,
+      "duration": 27.648
     },
     {
       "index": 37,
@@ -458,10 +458,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #6 · English",
-      "title": "Heatwave Warnings Issued Across Southeastern Australia Ahead of Christmas",
-      "start": 943.85,
-      "end": 972.074,
-      "duration": 28.224
+      "title": "Microsoft CEO Satya Nadella Warns AI Creates 'Ever-Increasing Tax' on Cybersecurity",
+      "start": 952.418,
+      "end": 980.066,
+      "duration": 27.648
     },
     {
       "index": 38,
@@ -470,10 +470,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #7 · 中文",
-      "title": "澳洲內政部與連鎖零售巨頭遭AI網路攻擊 多項系統被迫離線",
-      "start": 972.774,
-      "end": 1002.87,
-      "duration": 30.096
+      "title": "晶片優化AI模型偏離常軌建構虛擬世界 OpenAI緊急予以關閉",
+      "start": 980.766,
+      "end": 1008.606,
+      "duration": 27.84
     },
     {
       "index": 39,
@@ -482,10 +482,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #7 · English",
-      "title": "Australian Government and Retailers Disrupted by AI-Powered Cyberattacks",
-      "start": 1003.22,
-      "end": 1033.532,
-      "duration": 30.312
+      "title": "OpenAI Shuts Down AI Model After System Veered Off Course to Create Virtual World",
+      "start": 1008.956,
+      "end": 1036.124,
+      "duration": 27.168
     },
     {
       "index": 40,
@@ -494,10 +494,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #8 · 中文",
-      "title": "美制裁衝擊疊加冬季能源危機 伊朗下令全國政府機關停工",
-      "start": 1034.232,
-      "end": 1061.496,
-      "duration": 27.264
+      "title": "澳洲南部遭第三波熱浪侵襲 當局發布災難級野火全面禁火令",
+      "start": 1036.824,
+      "end": 1065.048,
+      "duration": 28.224
     },
     {
       "index": 41,
@@ -506,10 +506,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #8 · English",
-      "title": "Iran Orders Nationwide Government Shutdown to Conserve Energy Amid Crisis",
-      "start": 1061.846,
-      "end": 1089.806,
-      "duration": 27.96
+      "title": "Australia Faces Third Major Heatwave as Temperatures Fuel Catastrophic Bushfire Threats",
+      "start": 1065.398,
+      "end": 1093.886,
+      "duration": 28.488
     },
     {
       "index": 42,
@@ -518,10 +518,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #9 · 中文",
-      "title": "羅馬尼亞指控俄無人機襲擊黑海貨輪 北約戰機緊急升空戒備",
-      "start": 1090.506,
-      "end": 1118.442,
-      "duration": 27.936
+      "title": "智利銅礦發生有毒廢水外溢污染河川 英美資源面臨環境危機",
+      "start": 1094.586,
+      "end": 1123.506,
+      "duration": 28.92
     },
     {
       "index": 43,
@@ -530,10 +530,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #9 · English",
-      "title": "Romania Accuses Russia of Drone Attacks on Black Sea Vessels",
-      "start": 1118.792,
-      "end": 1145.624,
-      "duration": 26.832
+      "title": "Toxic Spill from Anglo American Copper Mine Contaminates Chilean River",
+      "start": 1123.856,
+      "end": 1150.16,
+      "duration": 26.304
     },
     {
       "index": 44,
@@ -542,10 +542,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #10 · 中文",
-      "title": "約旦處決九名恐怖主義罪犯 創近十年最大規模死刑執行",
-      "start": 1146.324,
-      "end": 1173.972,
-      "duration": 27.648
+      "title": "強烈冬季風暴侵襲美西北部 數萬戶斷電恐打亂耶誕返鄉潮",
+      "start": 1150.86,
+      "end": 1178.964,
+      "duration": 28.104
     },
     {
       "index": 45,
@@ -554,10 +554,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #10 · English",
-      "title": "Jordan Executes Nine Convicted Terrorists in Largest Mass Execution in a Decade",
-      "start": 1174.322,
-      "end": 1203.17,
-      "duration": 28.848
+      "title": "Severe Winter Storm Hits US Northwest, Cutting Power and Threatening Holiday Travel",
+      "start": 1179.314,
+      "end": 1207.106,
+      "duration": 27.792
     },
     {
       "index": 46,
@@ -567,9 +567,9 @@
       "lang": "zh",
       "badge": "結語 · 中文",
       "title": "今日新聞播報結語",
-      "start": 1203.87,
-      "end": 1217.646,
-      "duration": 13.776
+      "start": 1207.806,
+      "end": 1226.094,
+      "duration": 18.288
     },
     {
       "index": 47,
@@ -579,9 +579,9 @@
       "lang": "en",
       "badge": "Closing · English",
       "title": "Broadcast Sign-Off",
-      "start": 1217.996,
-      "end": 1232.108,
-      "duration": 14.112
+      "start": 1226.444,
+      "end": 1243.508,
+      "duration": 17.064
     }
   ]
 }

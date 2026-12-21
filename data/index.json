@@ -1,16 +1,16 @@
 {
-  "latest": "2026-12-21",
-  "updated_at": "2026-12-20T22:17:23Z",
+  "latest": "2026-12-22",
+  "updated_at": "2026-12-21T22:18:11Z",
   "dates": [
     {
-      "date": "2026-12-21",
-      "weekday_zh": "星期一",
-      "weekday_en": "Monday",
+      "date": "2026-12-22",
+      "weekday_zh": "星期二",
+      "weekday_en": "Tuesday",
       "taiwan_count": 10,
       "international_count": 10,
-      "lead_zh": "入冬首波冷氣團發威 合歡山降雪低溫探個位數",
-      "lead_en": "First Cold Surge of Winter Brings Snow to Hehuanshan and Drops Lows",
-      "generated_at": "2026-12-21T06:16:05+08:00"
+      "lead_zh": "台南雙警命案林信吾改判無期 高分檢提三審上訴",
+      "lead_en": "Tainan Cop Killer Avoids Death Penalty; High Prosecutors Office Files Appeal to Supreme Court",
+      "generated_at": "2026-12-22T06:16:02+08:00"
     }
   ]
 }
