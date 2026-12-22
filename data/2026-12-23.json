@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "date": "2026-12-23",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-12-23T06:16:26+08:00",
+  "weekday_zh": "星期三",
+  "weekday_en": "Wednesday",
+  "opening": {
+    "zh": "各位聽眾朋友早安，歡迎收聽今天2026年12月23日星期三的台美雙語晨間新聞，帶您掌握台灣與全球的最新焦點動態。",
+    "en": "Good morning, listeners. Welcome to Taiwan's Daily Bilingual Morning News Broadcast for Wednesday, December 23rd, 2026, bringing you the most important stories from Taiwan and across the globe."
+  },
+  "taiwan": [
+    {
+      "id": "tw-1",
+      "number": 1,
+      "title_zh": "立院三讀通過病主法修正案 強化病人預立醫療自主權",
+      "title_en": "Legislative Yuan Passes Patient Autonomy Act Amendments",
+      "zh": "立法院三讀通過病人自主權利法修正案，將醫療院所對符合條件的預立醫療決定由原本的得執行修正為應執行。衛福部指出，這項修法確保末期病人不插管與拒絕維持生命治療的意願能被徹底落實，全台目前已累計超過17萬人簽署預立醫療決定。",
+      "en": "Taiwan's legislature has passed amendments to the Patient Right to Autonomy Act, mandating that medical institutions honor advance directives regarding end-of-life care instead of treating them as optional. The Ministry of Health and Welfare stated that the move guarantees patients' medical self-determination, with over 170,000 citizens having signed advance directives to date.",
+      "source": "公視新聞 PTS, UDN"
+    },
+    {
+      "id": "tw-2",
+      "number": 2,
+      "title_zh": "台南殺警案二審改判無期 行政院長卓榮泰支持檢方上訴",
+      "title_en": "Premier Cho Backs Appeal After Tainan Police Killer Sentence Reduced",
+      "zh": "台南殺警案凶嫌林信吾二審獲改判無期徒刑引發社會高度關切，行政院長卓榮泰表示完全支持台南高分檢依法提起第三審上訴。檢方提出三大爭議點，認為二審判決違背醫療鑑定專業並曲解證詞，卓榮泰也強調死刑制度與審判門檻有必要重新通盤檢討。",
+      "en": "Following widespread public concern over the high court reducing the death penalty to life imprisonment for Tainan police killer Lin Hsin-wu, Premier Cho Jung-tai expressed full support for prosecutors appealing to the Supreme Court. Prosecutors argued the ruling disregarded psychiatric expertise and distorted testimony, while Cho noted the legal framework surrounding capital punishment warrants institutional review.",
+      "source": "公視新聞 PTS, 自由時報"
+    },
+    {
+      "id": "tw-3",
+      "number": 3,
+      "title_zh": "美擬擴大AI晶片出口管制 市場憂慮衝擊台股與半導體供應鏈",
+      "title_en": "U.S. AI Chip Export Bill Sparks Volatility Across Taiwan Semiconductor Sector",
+      "zh": "美國國會無異議推進嚴格的AI晶片出口管制法案，引發國際科技股劇烈震盪，台積電ADR與台股期貨盤後承壓重挫。市場法人分析，新法案雖拉高中國追趕門檻、中長期有利先進製程業者，但短期內地緣政治與合規風險已對半導體板塊形成沉重賣壓。",
+      "en": "A sweeping AI chip export control bill advancing through the U.S. Congress has sent shockwaves through global tech markets, weighing heavily on TSMC ADRs and Taiwan index futures. Analysts note that while the restrictions raise barriers for Chinese competitors in the long run, short-term regulatory uncertainty poses immediate turbulence for Taiwan's semiconductor supply chain.",
+      "source": "UDN, 自由財經"
+    },
+    {
+      "id": "tw-4",
+      "number": 4,
+      "title_zh": "中國新疆通報MERS疫情釀死 疾管署發醫界通函籲加強戒備",
+      "title_en": "Taiwan CDC Alerts Hospitals After Fatal MERS Cases Reported in Xinjiang",
+      "zh": "中國新疆向世界衛生組織通報三起中東呼吸症候群確定病例並造成一人死亡，感染源目前尚未釐清。我國疾管署隨即發布醫界通函並提升邊境檢疫，呼籲各級醫療院所提高警覺防範院內感染，同時提醒國人赴疫區應避免接觸駱駝與其分泌物。",
+      "en": "After China reported three confirmed Middle East Respiratory Syndrome cases including one death in Xinjiang to the WHO with unknown sources, Taiwan's Centers for Disease Control issued an advisory to medical facilities and heightened border screening. Health authorities urge hospitals to maintain vigilance against nosocomial transmission and advise travelers to avoid contact with camels in affected areas.",
+      "source": "公視新聞 PTS, 鉅亨網"
+    },
+    {
+      "id": "tw-5",
+      "number": 5,
+      "title_zh": "國道緩撞車追撞頻繁 交通部公布高風險車型與輔助駕駛指引",
+      "title_en": "Transport Ministry Issues ADAS Safety Guidelines Following Highway Collisions",
+      "zh": "交通部公布國道工程緩撞車遭追撞事故統計，肇事率前三名車款均搭載先進駕駛輔助系統。為避免用路人過度依賴科技釀災，交通部已對相關車廠發布安全通告，並推動新車交車前必須向車主說明輔助系統極限並簽名確認的安全指引。",
+      "en": "Taiwan's Ministry of Transportation released highway collision data involving crash-attenuator trucks, finding the top three involved vehicle models were equipped with advanced driver assistance systems. To prevent drivers from overly relying on automation, officials issued safety notices to manufacturers and established guidelines requiring dealers to obtain signed confirmations from buyers acknowledging system limitations.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-6",
+      "number": 6,
+      "title_zh": "大陸冷氣團發威玉山降冰霰 玉管處籲無雪地裝備切勿登頂",
+      "title_en": "Graupel Falls on Yushan as Cold Air Mass Prompts High-Altitude Warnings",
+      "zh": "受強烈大陸冷氣團南下影響，玉山群峰氣溫驟降並降下冰霰與冰珠。玉山國家公園管理處提醒，初冬高山路面易出現透明黑冰極具危險性，登山民眾若未受過雪地訓練或缺乏冰爪等專業裝備，切勿冒險強行登頂，應適時撤退以策安全。",
+      "en": "A continental cold air mass has brought freezing temperatures and graupel showers to the Yushan mountain range. The Yushan National Park Administration warned that early winter trails often hide hazardous black ice, urging hikers without proper snow-climbing training or specialized gear like crampons to turn back rather than risking a dangerous summit attempt.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-7",
+      "number": 7,
+      "title_zh": "阿里山林鐵新客車森里號亮相 明年元旦正式投入營運",
+      "title_en": "Alishan Forest Railway Debuts New Train Senli Ahead of New Year Launch",
+      "zh": "阿里山林業鐵路歷時三年委託台灣車輛打造的全新客運主力列車森里號，正式在北門車站亮相。該列車大幅升級柴油引擎與轉向架以提高行車平穩度與安全性，預計將於明年元旦正式投入載客營運，接替服役超過四十年的第一代阿里山號。",
+      "en": "The Alishan Forest Railway unveiled its next-generation passenger train, the Senli, at Beimen Station after three years of domestic manufacturing. Featuring upgraded diesel engines and bogies designed to enhance ride stability and safety, the new train is set to enter commercial service on New Year's Day, succeeding the classic Alishan carriages after more than four decades.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-8",
+      "number": 8,
+      "title_zh": "移民署瓦解跨國非法仲介集團 查獲假造文件與觀光黑工",
+      "title_en": "Immigration Agency Busts Transnational Syndicate Exploiting Illegal Workers",
+      "zh": "移民署嘉義縣專勤隊破獲由台籍主嫌操盤的大型跨國非法仲介集團，該集團招募40多名持觀光簽證的泰籍人士從事粗工並抽取高額佣金。檢警另外在桃園查獲涉嫌利用生成式人工智慧偽造親屬與就醫證明企圖協助失聯移工脫免收容的犯罪網絡，全案依法送辦。",
+      "en": "Taiwan's National Immigration Agency dismantled a transnational syndicate led by a Taiwanese national that illegally recruited over 40 Thai tourists for manual labor while deducting hefty commission fees. Authorities also intercepted a related ring in Taoyuan using generative AI to forge medical and family certificates to halt deportations, referring all suspects for prosecution.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-9",
+      "number": 9,
+      "title_zh": "台中工地塔吊操作手疑中風受困 消防隊克服高空成功吊掛救援",
+      "title_en": "Taichung Firefighters Complete Dramatic High-Altitude Crane Rescue",
+      "zh": "台中市西屯區一處建案工地發生緊急意外，一名塔吊操作手在十三樓高空的駕駛艙作業時突發疑似中風症狀受困。台中市消防局出動特搜人員克服強風與高空狹窄空間，以繩索系統成功將該名工人安全吊掛降落地面送醫，勞工局正進一步釐清工時狀況。",
+      "en": "A tower crane operator suffered a suspected stroke while working inside an operator's cab on the 13th floor of a construction site in Taichung's Xitun District. Special search and rescue teams overcame high winds and confined spaces to safely lower the worker using technical rope systems, while the local labor bureau investigates whether overwork was a factor.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-10",
+      "number": 10,
+      "title_zh": "高第逝世百年巡迴特展登台 沉浸式光影重現建築大師美學",
+      "title_en": "Antoni Gaudi Centennial Exhibition Arrives in Taiwan with Immersive Light Art",
+      "zh": "為紀念西班牙建築大師高第逝世一百週年及聖家堂主塔落成，高第基金會與日本創意團隊合作的特展正式巡迴至台灣展出。展覽透過珍貴手稿、建築模型結合沉浸式互動光影，帶領參觀者跨越時空探索自然幾何與當代建築美學的融合。",
+      "en": "Marking the centennial of Spanish architect Antoni Gaudi's passing and the completion of the Sagrada Familia's central tower, a global tribute exhibition curated with Japanese digital artists has arrived in Taiwan. The showcase pairs rare historical blueprints and architectural models with immersive projection mapping, inviting audiences to explore Gaudi's timeless mastery of organic geometry.",
+      "source": "公視新聞 PTS"
+    }
+  ],
+  "international": [
+    {
+      "id": "intl-1",
+      "number": 1,
+      "title_zh": "SpaceX星艦第16次試飛成功 創下兩級火箭雙重回收歷史紀錄",
+      "title_en": "SpaceX Achieves Historic Double Catch on Starship Flight 16",
+      "zh": "太空探索科技公司SpaceX成功完成星艦第十六次綜合試飛，發射場機械手臂不僅精準捕獲超重型助推器，更歷史性地首次接住自軌道返回的上級星艦飛船。這項成就標誌著人類航天史首次實現軌道級火箭兩級完全回收，朝全重複使用邁出關鍵一步。",
+      "en": "SpaceX has completed a historic milestone during its Starship Flight 16 test, using the launch tower mechanical arms to catch both the Super Heavy booster and the Starship upper stage upon return. This marks the first time in aerospace history that both stages of an orbital-class rocket have been successfully recovered, demonstrating unprecedented progress toward full reusability.",
+      "source": "BBC World"
+    },
+    {
+      "id": "intl-2",
+      "number": 2,
+      "title_zh": "烏克蘭首次動用國產彈道飛彈 成功精準打擊俄境內目標",
+      "title_en": "Ukraine Hits Russian Target with First Homegrown Ballistic Missile",
+      "zh": "烏克蘭總統澤倫斯基宣布，烏軍首次使用自主研發製造的長程彈道飛彈成功打擊俄羅斯境內軍事目標。在此同時，俄羅斯加大對札波羅熱關鍵橋樑的轟炸力道，雙方在耶誕節預期停火前夕展開激烈的遠程打擊互射。",
+      "en": "Ukrainian President Volodymyr Zelenskyy announced that Ukrainian forces successfully struck a military target inside Russia using a newly developed, domestically produced ballistic missile for the first time. The development comes as Russian forces intensify bombardments against critical bridges in Zaporizhzhia, escalating long-range exchanges ahead of anticipated holiday ceasefires.",
+      "source": "BBC World, CBS News"
+    },
+    {
+      "id": "intl-3",
+      "number": 3,
+      "title_zh": "以色列新總理艾森科特將赴美會晤川普 尼坦雅胡發起街頭抗爭",
+      "title_en": "New Israeli PM Eisenkot to Meet Trump as Netanyahu Mounts Street Protests",
+      "zh": "以色列新任總理艾森科特上任僅十二天便將啟程前往佛羅里達州會晤美國總統川普，預料雙方將聚焦加薩局勢與伊朗政策方針。與此同時，前總理尼坦雅胡在國內號召大規模街頭示威抨擊新政府正當性，引發外界對以色列政局陷入暴力動盪的憂慮。",
+      "en": "Just twelve days after taking office, Israel's new Prime Minister Gadi Eisenkot is set to meet with U.S. President Donald Trump in Florida to discuss regional security, Gaza, and Iran policy. Meanwhile, former leader Benjamin Netanyahu has launched aggressive street protests and media campaigns challenging the new coalition's legitimacy, fueling fears of escalating political turmoil in Israel.",
+      "source": "The New York Times, BBC World"
+    },
+    {
+      "id": "intl-4",
+      "number": 4,
+      "title_zh": "伊拉克境內致命無人機襲擊釀死 伊朗指控美方行動並誓言復仇",
+      "title_en": "Iran Vows Retaliation Following Lethal Drone Strike in Iraq",
+      "zh": "伊拉克境內車輛日前遭到無人機精準空襲，導致包括伊朗公民在內的多人死亡，德黑蘭當局強烈指控美軍發動暗殺行動。伊朗國安首長公開警告這起攻擊絕不會沒有後果，伊拉克政府則要求美方不得利用其領土打擊鄰國，中東緊張局勢再次急遽升溫。",
+      "en": "Following a deadly drone strike on a vehicle in Iraq that killed several Iranian citizens, Tehran blamed the United States for an orchestrated assassination and pledged painful retaliation. While Iranian security officials warned the attack will not go unanswered, Iraq's prime minister urged Washington not to use Iraqi territory as a staging ground for cross-border strikes.",
+      "source": "Reuters, 東森新聞"
+    },
+    {
+      "id": "intl-5",
+      "number": 5,
+      "title_zh": "塞爾維亞軍火工廠爆炸增至20死 傳疑遭無人機蓄意襲擊",
+      "title_en": "Death Toll Climbs to 20 in Serbian Explosives Factory Explosion",
+      "zh": "塞爾維亞一家主要向歐洲供應彈藥的炸藥與軍火工廠發生嚴重連環爆炸，搜救人員確認罹難人數已上升至二十人。外媒引述調查線索指出這起爆炸疑似遭到外來無人機蓄意攻擊引燃，歐盟對此表達高度關切，莫斯科方面則持續否認涉入此事件。",
+      "en": "The death toll from a devastating explosion at a Serbian munitions factory that manufactures arms for European defense markets has climbed to twenty. Intelligence reports suggest the facility may have been ignited by a coordinated drone sabotage operation, prompting deep European Union concern while Russian officials continue to deny any involvement.",
+      "source": "The New York Times, AP News"
+    },
+    {
+      "id": "intl-6",
+      "number": 6,
+      "title_zh": "球王馬拉度納猝逝案判決出爐 阿根廷法院判處六名醫護有罪",
+      "title_en": "Argentine Court Convicts Six Members of Maradona Medical Team",
+      "zh": "阿根廷法院針對傳奇球星馬拉度納於2020年術後在家中猝逝一案做出判決，認定六名負責照護的醫療團隊成員存在嚴重疏失，分別依過失致死罪及不作為故意殺人罪判決有罪。法官指出，醫護人員的敷衍處置與醫療失職直接導致了這位足球巨星的悲劇。",
+      "en": "An Argentine court has convicted six members of Diego Maradona's medical team in connection with the football legend's 2020 death while recovering at home from brain surgery. Judges ruled that gross negligence and inadequate care directly contributed to his fatal heart failure, finding defendants guilty of negligent homicide and homicide by omission.",
+      "source": "BBC World, The Guardian"
+    },
+    {
+      "id": "intl-7",
+      "number": 7,
+      "title_zh": "強吻女球員性侵案遭定罪 西班牙最高法院駁回足協前主席上訴",
+      "title_en": "Spanish Supreme Court Upholds Rubiales Sexual Assault Conviction",
+      "zh": "西班牙最高法院正式駁回西班牙足協前主席盧比亞雷斯提出的上訴，維持其在2023年女足世界盃頒獎典禮上未經同意親吻球員赫爾莫索的性侵有罪判決。法院在判決書中明確強調，未經明確同意的身體接觸已嚴重侵害球員自主權，判決定讞不可翻案。",
+      "en": "Spain's Supreme Court has rejected an appeal by former football federation president Luis Rubiales, upholding his sexual assault conviction for kissing national team forward Jenni Hermoso without consent after the 2023 World Cup final. The court reaffirmed that unsolicited physical intimacy violates personal autonomy, rendering the ruling final.",
+      "source": "BBC World, The Guardian"
+    },
+    {
+      "id": "intl-8",
+      "number": 8,
+      "title_zh": "澳洲東南部熱浪引發緊急野火 當局急撤逾百名登山客與居民",
+      "title_en": "Southeastern Australia Battles Bushfires as Emergency Evacuations Ordered",
+      "zh": "澳洲東南部維多利亞省與塔斯馬尼亞省近日遭受極端熱浪侵襲引發多起森林大火，當局發布緊急避難警告並動用直升機疏散逾百名受困國家公園的登山客。氣象部門預測週三將有一股強烈冷空氣南下伴隨降雨，有望為疲於奔命的消防人員帶來喘息空間。",
+      "en": "Severe heatwaves across southeastern Australia have sparked dangerous bushfires in Victoria and Tasmania, prompting emergency warnings and the air evacuation of over one hundred hikers from national parks. Meteorologists anticipate a sharp cool change on Wednesday with gusty winds and rain that could drop temperatures by up to 20 degrees Celsius, offering relief to exhausted firefighters.",
+      "source": "The Guardian"
+    },
+    {
+      "id": "intl-9",
+      "number": 9,
+      "title_zh": "南極海冰消融創紀錄 皇帝企鵝面臨棲地崩解被迫長途遷徙",
+      "title_en": "Antarctic Sea Ice Melting Forces Emperor Penguins to Relocate Colonies",
+      "zh": "國際極地研究報告指出，南極海冰持續大面積消融，導致皇帝企鵝賴以繁殖的穩定冰層提早碎裂，成群企鵝被迫跋涉數十公里尋找替代育雛地點。科學家警告，極地暖化已造成多個企鵝亞種族群數量急遽萎縮，極地生態系正承受前所未有的生存危機。",
+      "en": "Polar research data reveals that record Antarctic sea ice melt is prematurely breaking apart breeding platforms, forcing emperor penguin colonies to trek tens of kilometers across unstable ice to find safe nesting grounds. Biologists warn that warming polar conditions are rapidly depleting chick survival rates and disrupting the fragile Southern Ocean ecosystem.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "intl-10",
+      "number": 10,
+      "title_zh": "美驅逐包機滯留厄瓜多跑道 數十名遣返者壓制警衛跳機逃逸",
+      "title_en": "Deportees Break Out of Grounded U.S. Flight on Tarmac in Ecuador",
+      "zh": "一架載運非法移民的美國聯邦驅逐包機在厄瓜多機場遭遇長時間延誤滯留停機坪，機上數十名被驅逐者在酷熱封閉環境下突襲壓制執法人員，強行打開艙門跳上跑道逃逸。當地軍警隨後封鎖機場展開全面搜捕，美厄雙方正對押運安全疏失進行調查。",
+      "en": "Dozens of detainees aboard a U.S. deportation flight stranded on an airport tarmac in Ecuador overpowered onboard security officers and leaped onto the runway to escape. The incident occurred during an extended delay under severe cabin conditions, prompting Ecuadorian armed forces to seal the airfield for recaptures while bilateral authorities investigate the security breach.",
+      "source": "The New York Times, Washington Examiner"
+    }
+  ],
+  "closing": {
+    "zh": "以上是今天的台美雙語晨間新聞，感謝您的收聽。出門請留意保暖與交通安全，祝您有充實愉快的一天！",
+    "en": "That wraps up Taiwan's Daily Bilingual Morning News Broadcast for today. Thank you for listening. Stay warm, travel safely, and have a productive day ahead!"
+  }
+}

@@ -1,16 +1,16 @@
 {
-  "latest": "2026-12-22",
-  "updated_at": "2026-12-21T22:18:11Z",
+  "latest": "2026-12-23",
+  "updated_at": "2026-12-22T22:19:05Z",
   "dates": [
     {
-      "date": "2026-12-22",
-      "weekday_zh": "星期二",
-      "weekday_en": "Tuesday",
+      "date": "2026-12-23",
+      "weekday_zh": "星期三",
+      "weekday_en": "Wednesday",
       "taiwan_count": 10,
       "international_count": 10,
-      "lead_zh": "台南雙警命案林信吾改判無期 高分檢提三審上訴",
-      "lead_en": "Tainan Cop Killer Avoids Death Penalty; High Prosecutors Office Files Appeal to Supreme Court",
-      "generated_at": "2026-12-22T06:16:02+08:00"
+      "lead_zh": "立院三讀通過病主法修正案 強化病人預立醫療自主權",
+      "lead_en": "Legislative Yuan Passes Patient Autonomy Act Amendments",
+      "generated_at": "2026-12-23T06:16:26+08:00"
     }
   ]
 }
