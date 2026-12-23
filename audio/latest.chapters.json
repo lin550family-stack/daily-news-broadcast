@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-23",
-  "audio_url": "audio/2026-12-23.mp3",
-  "duration": 1287.308,
+  "date": "2026-12-24",
+  "audio_url": "audio/2026-12-24.mp3",
+  "duration": 990.068,
   "zh_voice": "zh-TW-HsiaoChenNeural",
   "en_voice": "en-US-AriaNeural",
-  "generated_at": "2026-12-22T22:19:58Z",
+  "generated_at": "2026-12-23T22:22:39Z",
   "chapters": [
     {
       "index": 0,
@@ -14,10 +14,10 @@
       "section": "opening",
       "lang": "zh",
       "badge": "開場白 · 中文",
-      "title": "2026-12-23 星期三 晨間播報",
+      "title": "2026-12-24 星期四 晨間播報",
       "start": 0.0,
-      "end": 12.168,
-      "duration": 12.168
+      "end": 19.536,
+      "duration": 19.536
     },
     {
       "index": 1,
@@ -26,10 +26,10 @@
       "section": "opening",
       "lang": "en",
       "badge": "Opening · English",
-      "title": "2026-12-23 Wednesday Morning Briefing",
-      "start": 12.518,
-      "end": 26.318,
-      "duration": 13.8
+      "title": "2026-12-24 Thursday Morning Briefing",
+      "start": 19.886,
+      "end": 37.622,
+      "duration": 17.736
     },
     {
       "index": 2,
@@ -39,8 +39,8 @@
       "lang": "zh",
       "badge": "台灣頭條導言",
       "title": "台灣 10 大頭條新聞",
-      "start": 27.018,
-      "end": 31.434,
+      "start": 38.322,
+      "end": 42.738,
       "duration": 4.416
     },
     {
@@ -51,8 +51,8 @@
       "lang": "en",
       "badge": "Taiwan Intro",
       "title": "Top 10 Taiwan Headlines",
-      "start": 31.784,
-      "end": 35.864,
+      "start": 43.088,
+      "end": 47.168,
       "duration": 4.08
     },
     {
@@ -62,10 +62,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #1 · 中文",
-      "title": "立院三讀通過病主法修正案 強化病人預立醫療自主權",
-      "start": 36.564,
-      "end": 66.108,
-      "duration": 29.544
+      "title": "立院初審通過 國安基金規模擬擴至1兆元",
+      "start": 47.868,
+      "end": 70.548,
+      "duration": 22.68
     },
     {
       "index": 5,
@@ -74,10 +74,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #1 · English",
-      "title": "Legislative Yuan Passes Patient Autonomy Act Amendments",
-      "start": 66.458,
-      "end": 95.45,
-      "duration": 28.992
+      "title": "Legislative Yuan Approves Expansion of National Stabilization Fund to NT$1 Trillion",
+      "start": 70.898,
+      "end": 97.466,
+      "duration": 26.568
     },
     {
       "index": 6,
@@ -86,10 +86,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #2 · 中文",
-      "title": "台南殺警案二審改判無期 行政院長卓榮泰支持檢方上訴",
-      "start": 96.15,
-      "end": 126.846,
-      "duration": 30.696
+      "title": "行政院公布全民普發一萬元時程 明年1月26日首批入帳",
+      "start": 98.166,
+      "end": 121.878,
+      "duration": 23.712
     },
     {
       "index": 7,
@@ -98,10 +98,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #2 · English",
-      "title": "Premier Cho Backs Appeal After Tainan Police Killer Sentence Reduced",
-      "start": 127.196,
-      "end": 158.732,
-      "duration": 31.536
+      "title": "Taiwan Announces Schedule for NT$10,000 Cash Payout Starting Late January",
+      "start": 122.228,
+      "end": 148.004,
+      "duration": 25.776
     },
     {
       "index": 8,
@@ -110,10 +110,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #3 · 中文",
-      "title": "美擬擴大AI晶片出口管制 市場憂慮衝擊台股與半導體供應鏈",
-      "start": 159.432,
-      "end": 190.32,
-      "duration": 30.888
+      "title": "最低工資明年調至30900元 勞動部擬推出加薪組合拳",
+      "start": 148.704,
+      "end": 174.696,
+      "duration": 25.992
     },
     {
       "index": 9,
@@ -122,10 +122,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #3 · English",
-      "title": "U.S. AI Chip Export Bill Sparks Volatility Across Taiwan Semiconductor Sector",
-      "start": 190.67,
-      "end": 222.182,
-      "duration": 31.512
+      "title": "Taiwan Minimum Wage to Rise to NT$30,900 as Labor Ministry Plans Pay Transparency Policies",
+      "start": 175.046,
+      "end": 202.934,
+      "duration": 27.888
     },
     {
       "index": 10,
@@ -134,10 +134,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #4 · 中文",
-      "title": "中國新疆通報MERS疫情釀死 疾管署發醫界通函籲加強戒備",
-      "start": 222.882,
-      "end": 252.21,
-      "duration": 29.328
+      "title": "聖誕連假強烈冷氣團來襲 台北週末低溫恐跌破10度",
+      "start": 203.634,
+      "end": 226.146,
+      "duration": 22.512
     },
     {
       "index": 11,
@@ -146,10 +146,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #4 · English",
-      "title": "Taiwan CDC Alerts Hospitals After Fatal MERS Cases Reported in Xinjiang",
-      "start": 252.56,
-      "end": 284.504,
-      "duration": 31.944
+      "title": "Strong Cold Air Surge Brought to Taiwan Ahead of Christmas Weekend",
+      "start": 226.496,
+      "end": 249.032,
+      "duration": 22.536
     },
     {
       "index": 12,
@@ -158,10 +158,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #5 · 中文",
-      "title": "國道緩撞車追撞頻繁 交通部公布高風險車型與輔助駕駛指引",
-      "start": 285.204,
-      "end": 314.004,
-      "duration": 28.8
+      "title": "墨西哥擬移轉對美順差至台 經濟部提醒原產地認定風險",
+      "start": 249.732,
+      "end": 273.3,
+      "duration": 23.568
     },
     {
       "index": 13,
@@ -170,10 +170,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #5 · English",
-      "title": "Transport Ministry Issues ADAS Safety Guidelines Following Highway Collisions",
-      "start": 314.354,
-      "end": 347.186,
-      "duration": 32.832
+      "title": "Mexico Considers Shifting US Trade Surplus to Taiwan; MOEA Cautions on Origin Standards",
+      "start": 273.65,
+      "end": 299.162,
+      "duration": 25.512
     },
     {
       "index": 14,
@@ -182,10 +182,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #6 · 中文",
-      "title": "大陸冷氣團發威玉山降冰霰 玉管處籲無雪地裝備切勿登頂",
-      "start": 347.886,
-      "end": 377.214,
-      "duration": 29.328
+      "title": "2026運動精英獎開獎 傅兆玄與林郁婷奪最佳男女運動員",
+      "start": 299.862,
+      "end": 323.406,
+      "duration": 23.544
     },
     {
       "index": 15,
@@ -194,10 +194,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #6 · English",
-      "title": "Graupel Falls on Yushan as Cold Air Mass Prompts High-Altitude Warnings",
-      "start": 377.564,
-      "end": 405.5,
-      "duration": 27.936
+      "title": "Fu Chao-hsuan and Lin Yu-ting Win Top Honors at 2026 Sports Elite Awards",
+      "start": 323.756,
+      "end": 348.092,
+      "duration": 24.336
     },
     {
       "index": 16,
@@ -206,10 +206,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #7 · 中文",
-      "title": "阿里山林鐵新客車森里號亮相 明年元旦正式投入營運",
-      "start": 406.2,
-      "end": 434.64,
-      "duration": 28.44
+      "title": "輝達黃仁勳受訪談接班與營運 評級遭標普微幅下修",
+      "start": 348.792,
+      "end": 372.12,
+      "duration": 23.328
     },
     {
       "index": 17,
@@ -218,10 +218,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #7 · English",
-      "title": "Alishan Forest Railway Debuts New Train Senli Ahead of New Year Launch",
-      "start": 434.99,
-      "end": 465.11,
-      "duration": 30.12
+      "title": "Jensen Huang Discusses Nvidia Operations in Interview as S&P Trims Credit Rating",
+      "start": 372.47,
+      "end": 397.022,
+      "duration": 24.552
     },
     {
       "index": 18,
@@ -230,10 +230,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #8 · 中文",
-      "title": "移民署瓦解跨國非法仲介集團 查獲假造文件與觀光黑工",
-      "start": 465.81,
-      "end": 496.698,
-      "duration": 30.888
+      "title": "台南殺警案二審改判無期徒刑 逾千民眾夜間集會聲援警眷",
+      "start": 397.722,
+      "end": 422.706,
+      "duration": 24.984
     },
     {
       "index": 19,
@@ -242,10 +242,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #8 · English",
-      "title": "Immigration Agency Busts Transnational Syndicate Exploiting Illegal Workers",
-      "start": 497.048,
-      "end": 528.08,
-      "duration": 31.032
+      "title": "Vigil Held in Tainan After Cop Killer Escapes Death Penalty in Appeal",
+      "start": 423.056,
+      "end": 446.096,
+      "duration": 23.04
     },
     {
       "index": 20,
@@ -254,10 +254,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #9 · 中文",
-      "title": "台中工地塔吊操作手疑中風受困 消防隊克服高空成功吊掛救援",
-      "start": 528.78,
-      "end": 560.244,
-      "duration": 31.464
+      "title": "聖誕平安夜前夕外資買超百億 布局台股ETF與金融股",
+      "start": 446.796,
+      "end": 469.044,
+      "duration": 22.248
     },
     {
       "index": 21,
@@ -266,10 +266,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #9 · English",
-      "title": "Taichung Firefighters Complete Dramatic High-Altitude Crane Rescue",
-      "start": 560.594,
-      "end": 588.602,
-      "duration": 28.008
+      "title": "Foreign Investors Inject Billions into Taiwan ETFs Ahead of Christmas Eve",
+      "start": 469.394,
+      "end": 490.898,
+      "duration": 21.504
     },
     {
       "index": 22,
@@ -278,10 +278,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #10 · 中文",
-      "title": "高第逝世百年巡迴特展登台 沉浸式光影重現建築大師美學",
-      "start": 589.302,
-      "end": 618.006,
-      "duration": 28.704
+      "title": "台南新營鐵皮住宅火警致3死6傷 工務局依法限期改善",
+      "start": 491.598,
+      "end": 514.878,
+      "duration": 23.28
     },
     {
       "index": 23,
@@ -290,10 +290,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #10 · English",
-      "title": "Antoni Gaudi Centennial Exhibition Arrives in Taiwan with Immersive Light Art",
-      "start": 618.356,
-      "end": 649.388,
-      "duration": 31.032
+      "title": "Fire at Tainan Residential Building Kills 3 and Injures 6",
+      "start": 515.228,
+      "end": 537.764,
+      "duration": 22.536
     },
     {
       "index": 24,
@@ -303,8 +303,8 @@
       "lang": "zh",
       "badge": "國際頭條導言",
       "title": "國際 10 大頭條新聞",
-      "start": 650.088,
-      "end": 654.48,
+      "start": 538.464,
+      "end": 542.856,
       "duration": 4.392
     },
     {
@@ -315,8 +315,8 @@
       "lang": "en",
       "badge": "World Intro",
       "title": "Top 10 International Headlines",
-      "start": 654.83,
-      "end": 659.414,
+      "start": 543.206,
+      "end": 547.79,
       "duration": 4.584
     },
     {
@@ -326,10 +326,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #1 · 中文",
-      "title": "SpaceX星艦第16次試飛成功 創下兩級火箭雙重回收歷史紀錄",
-      "start": 660.114,
-      "end": 690.594,
-      "duration": 30.48
+      "title": "SpaceX限縮烏克蘭星鏈網速 稱防範未授權無人機軍事行動",
+      "start": 548.49,
+      "end": 570.714,
+      "duration": 22.224
     },
     {
       "index": 27,
@@ -338,10 +338,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #1 · English",
-      "title": "SpaceX Achieves Historic Double Catch on Starship Flight 16",
-      "start": 690.944,
-      "end": 720.848,
-      "duration": 29.904
+      "title": "SpaceX Slows Starlink Internet Access in Ukraine Over Unauthorized Drone Activity",
+      "start": 571.064,
+      "end": 593.12,
+      "duration": 22.056
     },
     {
       "index": 28,
@@ -350,10 +350,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #2 · 中文",
-      "title": "烏克蘭首次動用國產彈道飛彈 成功精準打擊俄境內目標",
-      "start": 721.548,
-      "end": 748.044,
-      "duration": 26.496
+      "title": "俄軍於聖誕停火前空襲烏克蘭 全境遭飛彈襲擊釀最少19死",
+      "start": 593.82,
+      "end": 614.916,
+      "duration": 21.096
     },
     {
       "index": 29,
@@ -362,10 +362,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #2 · English",
-      "title": "Ukraine Hits Russian Target with First Homegrown Ballistic Missile",
-      "start": 748.394,
-      "end": 777.842,
-      "duration": 29.448
+      "title": "Russian Strikes Kill 19 in Ukraine Hours Before Scheduled Christmas Truce",
+      "start": 615.266,
+      "end": 632.402,
+      "duration": 17.136
     },
     {
       "index": 30,
@@ -374,10 +374,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #3 · 中文",
-      "title": "以色列新總理艾森科特將赴美會晤川普 尼坦雅胡發起街頭抗爭",
-      "start": 778.542,
-      "end": 808.806,
-      "duration": 30.264
+      "title": "SpaceX成功完成星艦與助推器雙回收 創下航太史新紀錄",
+      "start": 633.102,
+      "end": 656.07,
+      "duration": 22.968
     },
     {
       "index": 31,
@@ -386,10 +386,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #3 · English",
-      "title": "New Israeli PM Eisenkot to Meet Trump as Netanyahu Mounts Street Protests",
-      "start": 809.156,
-      "end": 841.484,
-      "duration": 32.328
+      "title": "SpaceX Achieves Historic Dual Recovery of Starship Spacecraft and Booster",
+      "start": 656.42,
+      "end": 676.652,
+      "duration": 20.232
     },
     {
       "index": 32,
@@ -398,10 +398,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #4 · 中文",
-      "title": "伊拉克境內致命無人機襲擊釀死 伊朗指控美方行動並誓言復仇",
-      "start": 842.184,
-      "end": 872.64,
-      "duration": 30.456
+      "title": "川普會晤以色列新總理艾森科特 稱近期無動武打擊伊朗計畫",
+      "start": 677.352,
+      "end": 699.216,
+      "duration": 21.864
     },
     {
       "index": 33,
@@ -410,10 +410,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #4 · English",
-      "title": "Iran Vows Retaliation Following Lethal Drone Strike in Iraq",
-      "start": 872.99,
-      "end": 902.246,
-      "duration": 29.256
+      "title": "Trump Meets New Israeli PM Eisenkot, Signaling No Immediate Plan to Strike Iran",
+      "start": 699.566,
+      "end": 719.27,
+      "duration": 19.704
     },
     {
       "index": 34,
@@ -422,10 +422,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #5 · 中文",
-      "title": "塞爾維亞軍火工廠爆炸增至20死 傳疑遭無人機蓄意襲擊",
-      "start": 902.946,
-      "end": 932.586,
-      "duration": 29.64
+      "title": "反擊美國晶片禁令 中國傳正考慮實施稀土出口禁令",
+      "start": 719.97,
+      "end": 740.394,
+      "duration": 20.424
     },
     {
       "index": 35,
@@ -434,10 +434,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #5 · English",
-      "title": "Death Toll Climbs to 20 in Serbian Explosives Factory Explosion",
-      "start": 932.936,
-      "end": 960.608,
-      "duration": 27.672
+      "title": "China Weighs Rare Earth Export Restrictions Following US AI Chip Curbs",
+      "start": 740.744,
+      "end": 758.144,
+      "duration": 17.4
     },
     {
       "index": 36,
@@ -446,10 +446,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #6 · 中文",
-      "title": "球王馬拉度納猝逝案判決出爐 阿根廷法院判處六名醫護有罪",
-      "start": 961.308,
-      "end": 992.124,
-      "duration": 30.816
+      "title": "好萊塢傳奇影星克林伊斯威特辭世 享壽96歲",
+      "start": 758.844,
+      "end": 780.78,
+      "duration": 21.936
     },
     {
       "index": 37,
@@ -458,10 +458,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #6 · English",
-      "title": "Argentine Court Convicts Six Members of Maradona Medical Team",
-      "start": 992.474,
-      "end": 1019.498,
-      "duration": 27.024
+      "title": "Hollywood Legend Clint Eastwood Passes Away Aged 96",
+      "start": 781.13,
+      "end": 799.346,
+      "duration": 18.216
     },
     {
       "index": 38,
@@ -470,10 +470,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #7 · 中文",
-      "title": "強吻女球員性侵案遭定罪 西班牙最高法院駁回足協前主席上訴",
-      "start": 1020.198,
-      "end": 1051.374,
-      "duration": 31.176
+      "title": "美國法官頒布臨時禁制令 暫緩驅逐四千多名索馬利亞難民",
+      "start": 800.046,
+      "end": 820.662,
+      "duration": 20.616
     },
     {
       "index": 39,
@@ -482,10 +482,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #7 · English",
-      "title": "Spanish Supreme Court Upholds Rubiales Sexual Assault Conviction",
-      "start": 1051.724,
-      "end": 1079.756,
-      "duration": 28.032
+      "title": "US Judge Temporarily Blocks Trump Administration from Deporting Somali Refugees",
+      "start": 821.012,
+      "end": 839.828,
+      "duration": 18.816
     },
     {
       "index": 40,
@@ -494,10 +494,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #8 · 中文",
-      "title": "澳洲東南部熱浪引發緊急野火 當局急撤逾百名登山客與居民",
-      "start": 1080.456,
-      "end": 1110.552,
-      "duration": 30.096
+      "title": "香港蘋果日報創辦人黎智英傳病重送醫 英美呼籲人道假釋",
+      "start": 840.528,
+      "end": 862.488,
+      "duration": 21.96
     },
     {
       "index": 41,
@@ -506,10 +506,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #8 · English",
-      "title": "Southeastern Australia Battles Bushfires as Emergency Evacuations Ordered",
-      "start": 1110.902,
-      "end": 1142.246,
-      "duration": 31.344
+      "title": "Jailed Hong Kong Media Tycoon Jimmy Lai Hospitalized; UK Urges Release",
+      "start": 862.838,
+      "end": 882.494,
+      "duration": 19.656
     },
     {
       "index": 42,
@@ -518,10 +518,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #9 · 中文",
-      "title": "南極海冰消融創紀錄 皇帝企鵝面臨棲地崩解被迫長途遷徙",
-      "start": 1142.946,
-      "end": 1173.138,
-      "duration": 30.192
+      "title": "黎巴嫩真主黨支持者封鎖貝魯特機場道路 抗議解除武裝要求",
+      "start": 883.194,
+      "end": 905.754,
+      "duration": 22.56
     },
     {
       "index": 43,
@@ -530,10 +530,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #9 · English",
-      "title": "Antarctic Sea Ice Melting Forces Emperor Penguins to Relocate Colonies",
-      "start": 1173.488,
-      "end": 1202.888,
-      "duration": 29.4
+      "title": "Hezbollah Supporters Block Access to Beirut Airport Amid Protests",
+      "start": 906.104,
+      "end": 923.72,
+      "duration": 17.616
     },
     {
       "index": 44,
@@ -542,10 +542,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #10 · 中文",
-      "title": "美驅逐包機滯留厄瓜多跑道 數十名遣返者壓制警衛跳機逃逸",
-      "start": 1203.588,
-      "end": 1234.044,
-      "duration": 30.456
+      "title": "西班牙胖子樂透耶誕開獎 總獎金突破千億台幣創紀錄",
+      "start": 924.42,
+      "end": 947.316,
+      "duration": 22.896
     },
     {
       "index": 45,
@@ -554,10 +554,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #10 · English",
-      "title": "Deportees Break Out of Grounded U.S. Flight on Tarmac in Ecuador",
-      "start": 1234.394,
-      "end": 1264.058,
-      "duration": 29.664
+      "title": "Spain's El Gordo Christmas Lottery Pays Out Record-Breaking Prizes",
+      "start": 947.666,
+      "end": 967.754,
+      "duration": 20.088
     },
     {
       "index": 46,
@@ -567,9 +567,9 @@
       "lang": "zh",
       "badge": "結語 · 中文",
       "title": "今日新聞播報結語",
-      "start": 1264.758,
-      "end": 1275.318,
-      "duration": 10.56
+      "start": 968.454,
+      "end": 978.51,
+      "duration": 10.056
     },
     {
       "index": 47,
@@ -579,9 +579,9 @@
       "lang": "en",
       "badge": "Closing · English",
       "title": "Broadcast Sign-Off",
-      "start": 1275.668,
-      "end": 1287.308,
-      "duration": 11.64
+      "start": 978.86,
+      "end": 990.068,
+      "duration": 11.208
     }
   ]
 }
