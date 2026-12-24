@@ -1,103 +1,103 @@
 {
   "version": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "timezone": "Asia/Taipei",
-  "generated_at": "2026-12-24T06:16:00+08:00",
-  "weekday_zh": "星期四",
-  "weekday_en": "Thursday",
+  "generated_at": "2026-12-25T06:16:20+08:00",
+  "weekday_zh": "星期五",
+  "weekday_en": "Friday",
   "opening": {
-    "zh": "觀眾朋友早安，歡迎收聽2026年12月24日星期四的台灣每日雙語晨間新聞。我是今天的晨間主播。平安夜到來，今天台灣與國際間傳出多項重要財經、政治與民生消息，讓我們一起關心。",
-    "en": "Good morning. Welcome to Taiwan's Daily Bilingual Morning News Broadcast for Thursday, December 24th, 2026. I am your morning news anchor. As Christmas Eve arrives, we bring you the latest major updates from Taiwan and around the globe."
+    "zh": "大家早安，今天是2026年12月25日星期五，聖誕節快樂！歡迎收聽今天的晨間雙語新聞，我是主播。今天全台將迎來入冬首波強烈冷空氣，外出慶祝請務必做好防寒準備。現在就讓我們一起掌握國內外的最新焦點。",
+    "en": "Good morning and Merry Christmas! Today is Friday, December 25th, 2026. Welcome to Taiwan's Daily Bilingual Morning News Broadcast. A major winter cold surge is arriving across Taiwan today, so please dress warmly for the holiday. Here are the top stories shaping our world this morning."
   },
   "taiwan": [
     {
       "id": "tw-1",
       "number": 1,
-      "title_zh": "立院初審通過 國安基金規模擬擴至1兆元",
-      "title_en": "Legislative Yuan Approves Expansion of National Stabilization Fund to NT$1 Trillion",
-      "zh": "因應台股遭遇國際市場波動重挫，立法院昨日初審通過國安基金條例修正草案。該法案將國安基金規模上限提高至1兆新台幣，優先向金融機構借款，以增強護盤能量與股市穩定。",
-      "en": "In response to recent stock market volatility, the Legislative Yuan has preliminarily passed an amendment to expand the National Stabilization Fund limit to one trillion New Taiwan dollars. The update allows the fund to borrow from financial institutions first to strengthen market stability.",
-      "source": "公視新聞 PTS"
+      "title_zh": "美通過新晶片出口管制措施 經濟部評估對台影響有限",
+      "title_en": "US Imposes New Chip Export Controls; Taiwan MOEA Assesses Limited Impact",
+      "zh": "美國國會最新通過人工智慧晶片出口管制法案，進一步收緊先進半導體出口。經濟部表示，台灣半導體廠商主要客戶來自美國，被管制的東南亞客戶佔比極低，初步評估對台灣整體AI供應鏈與明年經濟成長的衝擊相對有限。",
+      "en": "The United States Congress has passed new export control measures on artificial intelligence chips, tightening overseas sales of advanced semiconductors. Taiwan's Ministry of Economic Affairs stated that local chipmakers primarily serve American clients and maintain minimal exposure to restricted Southeast Asian markets, forecasting limited overall impact on Taiwan's economic growth.",
+      "source": "公視新聞 PTS, 鉅亨網"
     },
     {
       "id": "tw-2",
       "number": 2,
-      "title_zh": "行政院公布全民普發一萬元時程 明年1月26日首批入帳",
-      "title_en": "Taiwan Announces Schedule for NT$10,000 Cash Payout Starting Late January",
-      "zh": "行政院昨日公布普發現金1萬元的大眾領取規劃，包含5種多元領取管道。系統將於明年1月20日開放線上分流登記，預計首批款項將在1月26日直接撥款入帳。",
-      "en": "Executive Yuan officials have announced the collection details for the 10,000 New Taiwan Dollar cash handout across five channels. Online registration will begin on January 20th, 2027, with the first batch of payments scheduled for disbursement on January 26th.",
-      "source": "中央社 CNA / 公視新聞 PTS"
+      "title_zh": "入冬首波強烈冷氣團南下 各地氣溫急凍下探8度",
+      "title_en": "First Strong Cold Air Mass of the Winter Hits Taiwan, Temperatures Plunging to 8°C",
+      "zh": "氣象署發布低溫特報，入冬首波強烈大陸冷氣團於今日聖誕節正式南下。中部以北及東北部地區氣溫將顯著下滑，週末清晨局部地區低溫恐下探攝氏8度以下，民眾歡慶節慶時務必加強保暖，農漁養殖業者也需嚴防寒害。",
+      "en": "Taiwan's Central Weather Administration has issued cold surge advisories as the season's first strong continental cold air mass sweeps south today. Temperatures in central and northern regions are expected to drop sharply, with lows potentially hitting eight degrees Celsius over the weekend.",
+      "source": "東森新聞, 中央社 CNA"
     },
     {
       "id": "tw-3",
       "number": 3,
-      "title_zh": "最低工資明年調至30900元 勞動部擬推出加薪組合拳",
-      "title_en": "Taiwan Minimum Wage to Rise to NT$30,900 as Labor Ministry Plans Pay Transparency Policies",
-      "zh": "勞動部宣布最低工資將於明年起調升至3萬900元，同時規劃推出提高薪資揭露門檻等多項加薪政策。政府希望藉此改善低薪問題並帶動整體薪資成長，但學者提醒需同步避免資深員工薪資停滯。",
-      "en": "Taiwan's minimum monthly wage will rise to 30,900 New Taiwan dollars next year alongside new salary transparency initiatives. While the Ministry of Labor aims to raise wage levels, experts urge caution to ensure senior employees also experience salary growth.",
-      "source": "公視新聞 PTS"
+      "title_zh": "暗網兜售逾422萬筆診所病患資料 衛福部啟動專案清查",
+      "title_en": "Over 4.2 Million Taiwan Clinic Records Allegedly Sold on Dark Web; MOHW Investigates",
+      "zh": "外傳有駭客在暗網與論壇兜售超過422萬筆台灣基層診所的病患電子病歷個資，引發社會高度恐慌。衛福部已協同資安專家與警調單位展開專案清查，比對外洩資料真實性，並清查基層醫療資訊系統是否存在系統性漏洞。",
+      "en": "Reports have emerged that hackers are selling more than 4.2 million electronic patient records from Taiwanese medical clinics on dark web forums. The Ministry of Health and Welfare has launched a comprehensive investigation alongside cybersecurity experts and law enforcement to verify the data and identify potential security breaches.",
+      "source": "UDN, 中央社 CNA"
     },
     {
       "id": "tw-4",
       "number": 4,
-      "title_zh": "聖誕連假強烈冷氣團來襲 台北週末低溫恐跌破10度",
-      "title_en": "Strong Cold Air Surge Brought to Taiwan Ahead of Christmas Weekend",
-      "zh": "氣象署表示，全台將從週五起明顯降溫，這波強烈冷空氣不排除達到寒流等級。預估台北在週日清晨氣溫可能跌破攝氏10度，提醒民眾在耶誕連假期間做好保暖措施。",
-      "en": "The Central Weather Administration reports that a strong cold air mass will arrive this Friday, potentially reaching cold wave levels. Temperatures in Taipei could drop below 10 degrees Celsius by Sunday morning, prompting advice to stay warm during the holiday weekend.",
-      "source": "公視新聞 PTS / Yahoo新聞"
+      "title_zh": "捲入信大水泥弊案 宜蘭縣長林姿妙遭檢方聲請羈押",
+      "title_en": "Yilan Magistrate Lin Zi-miao Detained and Questioned Over Cement Quarry Case",
+      "zh": "宜蘭縣長林姿妙因涉入信大水泥弊案，經廉政署偵訊與宜蘭地檢署複訊後，檢方認定其犯罪嫌疑重大且有串證之虞，向法院正式聲請羈押禁見。林姿妙在偵訊過程中數度堅稱清白，全案引發地方政壇高度震撼。",
+      "en": "Prosecutors have filed a request to detain Yilan County Magistrate Lin Zi-miao following intensive interrogation regarding an alleged corruption case involving Hsin Da Cement. Lin has strongly proclaimed her innocence, but prosecutors argued that the gravity of the allegations and potential risks of collusion necessitate pre-trial detention.",
+      "source": "公視新聞 PTS, 三立新聞"
     },
     {
       "id": "tw-5",
       "number": 5,
-      "title_zh": "墨西哥擬移轉對美順差至台 經濟部提醒原產地認定風險",
-      "title_en": "Mexico Considers Shifting US Trade Surplus to Taiwan; MOEA Cautions on Origin Standards",
-      "zh": "彭博社報導墨西哥有意改變零組件報關方式，將部分對美貿易順差轉移至台灣。經濟部對此表示，墨方做法未必符合美國的原產地認定標準，若貿然實行恐加重台灣對美談判壓力。",
-      "en": "Reports indicate Mexico is looking to alter component custom filings to shift part of its trade surplus with the US to Taiwan. Taiwan's Ministry of Economic Affairs cautioned that such moves may not align with US rules of origin and could complicate trade negotiations.",
+      "title_zh": "國軍聯勇操演登場 M1A2T新戰車首度參與實彈測考",
+      "title_en": "Taiwan Military Stages Joint Live-Fire Drills Featuring M1A2T Tanks for the First Time",
+      "zh": "陸軍裝甲584旅在屏東三軍聯訓基地展開實彈測考，我國最新接裝的M1A2T主力戰車首度實兵參與聯勇操演。三軍協同雲豹八輪甲車、F-16V戰機與超級眼鏡蛇攻擊直升機，由賴清德總統親自視導，全面驗證多維度火力整合戰力。",
+      "en": "Taiwan's Army staged a major joint live-fire exercise in Pingtung, marking the operational debut of recently delivered M1A2T Abrams main battle tanks. President Lai Ching-te inspected the maneuvers, which integrated armored vehicles, F-16V fighters, and attack helicopters to validate combined combat readiness.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-6",
       "number": 6,
-      "title_zh": "2026運動精英獎開獎 傅兆玄與林郁婷奪最佳男女運動員",
-      "title_en": "Fu Chao-hsuan and Lin Yu-ting Win Top Honors at 2026 Sports Elite Awards",
-      "zh": "2026年運動精英獎昨日頒發，亞運跳高金牌傅兆玄榮獲最佳男運動員，而拳擊名將林郁婷則抱走最佳女運動員大獎。田徑代表隊本屆表現亮眼，成為今年的最大贏家。",
-      "en": "The 2026 Sports Elite Awards took place yesterday, honoring Asian Games high jump gold medalist Fu Chao-hsuan as Best Male Athlete and boxer Lin Yu-ting as Best Female Athlete. The national track and field team emerged as the biggest winner of the ceremony.",
+      "title_zh": "美更新強迫勞動清單 台灣自行車與電子產品等3類遭列入",
+      "title_en": "US Updates Forced Labor List to Include Taiwan Bikes, Electronics, and Textiles",
+      "zh": "美國勞動部更新最新版童工與強迫勞動製品清單，台灣除了原有的遠洋漁業外，新增了自行車、電子零組件與紡織品三項製品。經濟部說明該清單屬行政警示而非貿易制裁，但學者提醒出口業者未來可能面臨更高的國際供應鏈人權合規審查成本。",
+      "en": "The United States Department of Labor has updated its list of goods produced by forced or child labor, adding Taiwanese bicycles, electronic products, and textiles alongside existing distant-water fisheries. While Taiwan's economic ministry clarified this serves as an administrative advisory rather than an import ban, analysts warn it could elevate compliance costs for manufacturers.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-7",
       "number": 7,
-      "title_zh": "輝達黃仁勳受訪談接班與營運 評級遭標普微幅下修",
-      "title_en": "Jensen Huang Discusses Nvidia Operations in Interview as S&P Trims Credit Rating",
-      "zh": "輝達執行長黃仁勳在經歷風波後首度接受專訪，公開回應公司接班治理與晶片出口新管控。同時，標普機構因管理疏失風險考量，將輝達的長期信用評級從AA下調至AA-。",
-      "en": "Nvidia CEO Jensen Huang spoke out in a podcast interview regarding corporate governance and new AI chip export controls. Meanwhile, S&P lowered Nvidia's long-term credit rating from AA to AA- citing compliance and operational considerations.",
-      "source": "公視新聞 PTS / 鉅亨網"
+      "title_zh": "日本解密1995年外交文件 揭北京阻李登輝出席大阪APEC",
+      "title_en": "Japan Declassifies 1995 Diplomatic Files Revealing Beijing Blocked Lee Teng-hui APEC Trip",
+      "zh": "日本外務省依法公開滿三十年的1995年機密外交檔案，超過五千頁內容揭露北京當年在APEC大阪峰會前，強烈施壓東京阻止前總統李登輝與會。檔案同時披露日方當年就曾私下向美方示警中國核武擴張，引發史學界高度關注。",
+      "en": "Japan's Ministry of Foreign Affairs has declassified diplomatic records from 1995, revealing intense diplomatic pressure from Beijing to prevent late Taiwanese President Lee Teng-hui from attending the Osaka APEC summit. The files also document Tokyo's early confidential warnings to Washington regarding China's accelerating nuclear arsenal expansion.",
+      "source": "公視新聞 PTS"
     },
     {
       "id": "tw-8",
       "number": 8,
-      "title_zh": "台南殺警案二審改判無期徒刑 逾千民眾夜間集會聲援警眷",
-      "title_en": "Vigil Held in Tainan After Cop Killer Escapes Death Penalty in Appeal",
-      "zh": "台南殺警案被告二審改判無期徒刑，因一二審採用同份精神鑑定報告卻判決迥異而引發極大爭議。上千名民眾與民意代表昨夜前往台南高分院前表達不滿，要求為被害員警家屬討回公道。",
-      "en": "The Tainan High Court commuted the death sentence of a cop killer to life imprisonment based on psychological evaluations, provoking public controversy. Over one thousand citizens gathered outside the court overnight to express outrage and support the victims' families.",
-      "source": "公視新聞 PTS / udn"
+      "title_zh": "減輕重症家庭負擔 勞動部擬修法開放聘僱第二名外籍看護",
+      "title_en": "Labor Ministry to Relax Rules Allowing Second Migrant Caregiver for Severe Cases",
+      "zh": "為減輕重度失能家庭的長期照護壓力，勞動部預告修正法規，最快將於下個月起擴大開放高照護需求家庭增聘第二名外籍家庭看護工。此外，政府亦研擬修正就業服務法，免除移工失聯時雇主必須等待一個月的法定遞補空窗期。",
+      "en": "To alleviate burdens on families supporting severely disabled patients, the Ministry of Labor is advancing regulatory amendments to allow households with critical care needs to hire a second live-in foreign caregiver. Proposed legislative changes would also eliminate the mandatory 30-day waiting period for replacement caregivers if an employee absconds.",
+      "source": "公視新聞 PTS"
     },
     {
       "id": "tw-9",
       "number": 9,
-      "title_zh": "聖誕平安夜前夕外資買超百億 布局台股ETF與金融股",
-      "title_en": "Foreign Investors Inject Billions into Taiwan ETFs Ahead of Christmas Eve",
-      "zh": "平安夜前夕外資持續加碼台股，單日買超破百億元。外資法人不僅連續多日卡位高股息與債券型ETF，也積極接手投信調節的金融股籌碼，展現年底卡位意願。",
-      "en": "Foreign institutional investors injected over 10 billion New Taiwan dollars into local equities right before Christmas Eve. Foreign funds heavily bought high-dividend ETFs and selected financial stocks ahead of the holiday break.",
-      "source": "Yahoo股市"
+      "title_zh": "全國縣市長與議員今日就職 台北市副議長藍白競逐受矚",
+      "title_en": "Local Chiefs and Councilors Sworn In Nationwide; Taipei Deputy Speaker Race in Focus",
+      "zh": "全台新一屆縣市長與各地方議會議員今日正式宣誓就職，並同步投票選出新任正副議長。在台北市議會方面，民眾黨拍板支持國民黨陳炳甫出任議長，但副議長部分則力挺自家議員張志豪，使得藍白合局勢在首都議會備受矚目。",
+      "en": "Newly elected mayors, county chiefs, and local councilors across Taiwan are taking their oaths of office today alongside crucial votes for council speakers. In the capital, the Taiwan People's Party backed the Kuomintang candidate for Taipei council speaker but insisted on running its own member for deputy speaker, testing cross-party dynamics.",
+      "source": "公視新聞 PTS"
     },
     {
       "id": "tw-10",
       "number": 10,
-      "title_zh": "台南新營鐵皮住宅火警致3死6傷 工務局依法限期改善",
-      "title_en": "Fire at Tainan Residential Building Kills 3 and Injures 6",
-      "zh": "台南新營一棟隔間鐵皮民宅昨日凌晨爆發大火，造成3名租客死亡、6人受傷。市府工務局查核發現該建物未依規定辦理公安申報，將依法對屋主開罰並要求限期改善。",
-      "en": "A fatal fire broke out at a subdivided sheet-metal building in Tainan early yesterday, leaving three dead and six injured. Local authorities found the owner had failed to complete required safety filings and issued fines alongside orders for immediate compliance.",
+      "title_zh": "台南柳營科工區環保公司大火 濃煙狂竄波及鄰近區域空品",
+      "title_en": "Massive Fire at Tainan Industrial Park Warehouse Prompts Air Quality Warnings",
+      "zh": "台南柳營科技工業園區一間環保科技公司倉庫發生大規模火警，廠內堆放的超級柴油與石化樹脂劇烈燃燒，現場黑煙直竄天際並造成三名員工受傷。環保局緊急發布空品警報，呼籲下風處六甲及柳營區民眾緊閉門窗並佩戴口罩。",
+      "en": "A severe fire broke out at an environmental technology firm's warehouse in Tainan's Liuying Technology Industrial Park, ignited by stored petrochemical resins and diesel fuel. Firefighters rescued three injured workers, while local environmental authorities warned residents in surrounding districts to stay indoors due to heavy toxic smoke plume dispersals.",
       "source": "公視新聞 PTS"
     }
   ],
@@ -105,96 +105,96 @@
     {
       "id": "intl-1",
       "number": 1,
-      "title_zh": "SpaceX限縮烏克蘭星鏈網速 稱防範未授權無人機軍事行動",
-      "title_en": "SpaceX Slows Starlink Internet Access in Ukraine Over Unauthorized Drone Activity",
-      "zh": "美國SpaceX公司宣布已對烏克蘭的星鏈衛星網路實施限速。公司官方發表聲明解釋，此舉是因為烏方進行了大量未經授權的無人機作戰行動，違反商業服務條款。",
-      "en": "SpaceX announced it imposed speed restrictions on Ukraine's access to Starlink satellite internet. The company stated the action was taken due to Ukraine engaging in unauthorized drone operations that breached terms of service.",
-      "source": "BBC Technology / The Guardian World"
+      "title_zh": "俄烏聖誕短暫停火生效 前線部隊戒備並互控違規",
+      "title_en": "Uneasy Christmas Ceasefire Begins in Ukraine as Both Sides Exchange Violation Accusations",
+      "zh": "俄羅斯與烏克蘭達成的48小時聖誕節臨時停火協議正式展開，但前線戰區氣氛依然緊繃。烏克蘭總統澤倫斯基表示大部分戰線暫時平靜，但指控俄軍仍有零星砲擊；歐洲各國領袖則呼籲將停火延長為兩週，以利人道救援。",
+      "en": "A 48-hour Christmas ceasefire between Russia and Ukraine has taken effect, though front-line units remain on high combat alert. Ukrainian President Volodymyr Zelenskyy noted that most sectors remained quiet despite localized artillery fire, while European leaders called for expanding the truce into a two-week holiday pause.",
+      "source": "BBC World, NPR World, The Guardian World"
     },
     {
       "id": "intl-2",
       "number": 2,
-      "title_zh": "俄軍於聖誕停火前空襲烏克蘭 全境遭飛彈襲擊釀最少19死",
-      "title_en": "Russian Strikes Kill 19 in Ukraine Hours Before Scheduled Christmas Truce",
-      "zh": "在俄烏雙方預定展開聖誕節停火協定前數小時，俄羅斯向烏克蘭全境發射大量飛彈與無人機，造成首都基輔大規模停電，並奪走至少19名平民生命。",
-      "en": "Russia launched a barrage of missiles and drones across Ukraine just hours before a scheduled Christmas holiday truce, cutting power to parts of Kyiv and killing at least 19 people.",
-      "source": "BBC World / The Guardian World"
+      "title_zh": "美中達成最新經貿共識 同意延長貿易休戰期六個月",
+      "title_en": "US and China Agree to Extend Bilateral Trade Truce by Six Months",
+      "zh": "美國與中國官方達成最新共識，雙方同意將現行貿易爭端休戰期再延長六個月。這項決定帶動美股道瓊指數大漲逾四百點，儘管華府仍在研議擴大半導體技術管制，但此舉被視為全球兩大經濟體試圖在歲末穩定經貿供應鏈的重要訊號。",
+      "en": "The United States and China have formally agreed to extend their existing trade truce by an additional six months, providing fresh stability to global financial markets. The announcement triggered strong gains on Wall Street, even as Washington continues to draft tighter restrictions on sensitive dual-use technology exports.",
+      "source": "BBC World, 鉅亨網"
     },
     {
       "id": "intl-3",
       "number": 3,
-      "title_zh": "SpaceX成功完成星艦與助推器雙回收 創下航太史新紀錄",
-      "title_en": "SpaceX Achieves Historic Dual Recovery of Starship Spacecraft and Booster",
-      "zh": "美國SpaceX公司宣布，星艦太空船在完成推進器回收後，於本日順利完成太空船本體回收。這是人類航太史上首度成功完整回收軌道級火箭與船體，寫下全新紀錄。",
-      "en": "SpaceX has successfully completed the recovery of both its Starship spacecraft and Super Heavy booster. This marks the first time in aerospace history that an entire orbital rocket system has been fully recovered.",
-      "source": "公視新聞 PTS"
+      "title_zh": "強烈冬季風暴襲擊全美 平安夜逾九千航班取消或延誤",
+      "title_en": "Severe Winter Storm Hits US Coast-to-Coast, Disrupting Over 9,000 Holiday Flights",
+      "zh": "強烈冬季風暴於平安夜橫掃美國中西部與東岸地區，帶來劇烈暴風雪與洪水警報，導致全美超過九千架次航班被迫取消或延誤。公路交通亦陷入混亂，明尼蘇達等州通報數百起車禍，嚴重衝擊數百萬民眾的返鄉團聚行程。",
+      "en": "A powerful winter storm battered the United States on Christmas Eve, dumping heavy snow across the Midwest and causing coastal flooding along the eastern seaboard. More than 9,000 commercial flights were delayed or canceled, paralyzing holiday transit and stranding thousands of travelers nationwide.",
+      "source": "BBC World, NPR World"
     },
     {
       "id": "intl-4",
       "number": 4,
-      "title_zh": "川普會晤以色列新總理艾森科特 稱近期無動武打擊伊朗計畫",
-      "title_en": "Trump Meets New Israeli PM Eisenkot, Signaling No Immediate Plan to Strike Iran",
-      "zh": "美國總統川普於佛羅里達會晤以色列新任總理艾森科特。會後雙方透露，美方目前沒有對伊朗採取進一步軍事行動的即時計畫，並重申兩國穩固的盟友關係。",
-      "en": "US President Donald Trump met with new Israeli Prime Minister Gadi Eisenkot, confirming there is no immediate plan for further military action against Iran while highlighting strong bilateral ties.",
-      "source": "BBC World / NPR World"
+      "title_zh": "荷蘭法院禁止銷售Meta智慧眼鏡 認定具隱私大規模侵犯風險",
+      "title_en": "Dutch Court Bans Sale of Meta Smart Glasses Over Severe Privacy Concerns",
+      "zh": "荷蘭法院裁定即日起全面禁止在境內銷售Meta具備攝影鏡頭的智慧型眼鏡，認定該裝置隨時隨地記錄周遭行人的功能，已構成結構性且大規模的隱私侵權。隱私權倡議團體對此項指標性判決表示歡迎，Meta則宣布將提出上訴。",
+      "en": "A Dutch court has ordered an immediate sales ban on Meta smart glasses equipped with built-in cameras, ruling that the wearable devices pose an unacceptable threat to personal privacy in public spaces. Civil rights groups hailed the landmark decision, though Meta pledged to file an immediate legal appeal.",
+      "source": "BBC World, The Guardian World"
     },
     {
       "id": "intl-5",
       "number": 5,
-      "title_zh": "反擊美國晶片禁令 中國傳正考慮實施稀土出口禁令",
-      "title_en": "China Weighs Rare Earth Export Restrictions Following US AI Chip Curbs",
-      "zh": "外媒報導指出，為了報復美國近期加碼對高階人工智慧晶片的出口限制，中國政府正考慮對關鍵稀土金屬開展新一輪出口管制，甚至不排除祭出全面禁令。",
-      "en": "Reports suggest China is considering new export restrictions or a total ban on critical rare earth minerals in response to tightened US controls on advanced AI chips.",
-      "source": "The Guardian World"
+      "title_zh": "巴基斯坦西北部喪禮遭遇自殺炸彈襲擊 至少20餘人喪生",
+      "title_en": "Suicide Bomber Targets Funeral in Northwestern Pakistan, Killing Over 20 Mourners",
+      "zh": "巴基斯坦西北部開柏普赫圖赫瓦省在一場地方居民的喪禮上發生嚴重自殺炸彈攻擊。一名身穿炸彈背心的襲擊者在人群中引爆，造成至少二十多人死亡、數十人受傷，成為該國近年來死傷最慘重的恐怖攻擊之一。",
+      "en": "A suicide bomber detonated an explosive vest during a crowded funeral gathering in northwestern Pakistan's Khyber Pakhtunkhwa province. The blast claimed the lives of more than 20 mourners and injured scores of others, marking one of the deadliest terrorist strikes in the region this year.",
+      "source": "BBC World, NPR World"
     },
     {
       "id": "intl-6",
       "number": 6,
-      "title_zh": "好萊塢傳奇影星克林伊斯威特辭世 享壽96歲",
-      "title_en": "Hollywood Legend Clint Eastwood Passes Away Aged 96",
-      "zh": "好萊塢傳奇演員兼奧斯卡金獎導演克林伊斯威特於加州家中逝世，享壽96歲。他以硬漢形象深植人心，並憑藉殺無赦等經典作品在電影史留下一代巨擘名聲。",
-      "en": "Acclaimed actor and Oscar-winning director Clint Eastwood has passed away at his home in California at the age of 96. Tributes from across the globe honored his extraordinary legacy in cinema.",
-      "source": "BBC World / 公視新聞 PTS"
+      "title_zh": "國際太空站平安夜太空漫步 冷卻泵氨管接頭卡住維修受阻",
+      "title_en": "Christmas Eve Spacewalk at ISS Stalled by Stubborn Ammonia Coolant Connector",
+      "zh": "兩名太空人在平安夜執行緊急艙外太空漫步任務，維修國際太空站故障的外部冷卻泵系統。然而在拆解過程中，四條液態氨管線中的其中一個接頭嚴重卡死無法脫開，迫使兩名太空人暫停維修作業返航，等待地面工程團隊研議新方案。",
+      "en": "Two astronauts carried out an urgent Christmas Eve spacewalk outside the International Space Station to replace a degrading thermal coolant pump. The mission was thwarted when a stubborn quick-disconnect fitting on one of four ammonia lines jammed, requiring ground engineers to reconsider repair procedures.",
+      "source": "BBC World"
     },
     {
       "id": "intl-7",
       "number": 7,
-      "title_zh": "美國法官頒布臨時禁制令 暫緩驅逐四千多名索馬利亞難民",
-      "title_en": "US Judge Temporarily Blocks Trump Administration from Deporting Somali Refugees",
-      "zh": "美國波士頓聯邦法官頒布臨時禁令，暫停川普政府欲將四千多名以難民身份入境的索馬利亞移民驅逐出境的計畫，法庭將於一月進一步審理相關訴訟。",
-      "en": "A US federal judge in Boston temporarily halted the Trump administration's plan to deport more than 4,400 Somali refugees, allowing time to consider legal challenges.",
+      "title_zh": "玻利維亞金礦遭遇暴雨洪患 26名受困礦工受困兩天後獲救",
+      "title_en": "Bolivian Military Divers Rescue 26 Gold Miners Trapped Underground by Flash Floods",
+      "zh": "受聖嬰現象引發的極端暴雨影響，玻利維亞一座金礦遭暴漲河水灌入，礦坑出口瞬間遭落石與泥流封堵。在歷經長達兩天生死搜救後，軍方潛水搜救隊成功救出受困地底的26名礦工，但仍有一名礦工不幸罹難。",
+      "en": "Military divers in Bolivia successfully rescued 26 gold miners who were trapped underground for nearly two days after severe El Niño-driven flash floods blocked mine exits. While the majority of the workforce survived the ordeal, authorities confirmed one miner tragically drowned during the initial inundation.",
       "source": "The Guardian World"
     },
     {
       "id": "intl-8",
       "number": 8,
-      "title_zh": "香港蘋果日報創辦人黎智英傳病重送醫 英美呼籲人道假釋",
-      "title_en": "Jailed Hong Kong Media Tycoon Jimmy Lai Hospitalized; UK Urges Release",
-      "zh": "服刑中的香港蘋果日報創辦人黎智英傳出因急性肝衰竭緊急送醫治療。英國政府與國際人權團體隨即發表聲明，要求港府保障其醫療權利並進行人道假釋。",
-      "en": "Pro-democracy Hong Kong publisher Jimmy Lai has reportedly been hospitalized due to acute liver failure while serving a 20-year sentence, prompting calls from the UK for his release on humanitarian grounds.",
-      "source": "公視新聞 PTS / The Guardian World / BBC World"
+      "title_zh": "南半球夏日反常降雪 澳洲迎來20年首見白色聖誕",
+      "title_en": "Rare Summer Snowfall Gives Parts of Australia Their First White Christmas in 20 Years",
+      "zh": "正值炎夏的澳洲東南部迎來極為罕見的天候異象，新南威爾斯州與維多利亞州的高山區域在平安夜突然飄落大雪。雪山地區積雪數公分，吸引不少滑雪愛好者驚喜上山慶祝，寫下澳洲本土近二十年來首次的夏日白色聖誕紀錄。",
+      "en": "In a rare meteorological anomaly, high-altitude regions of southeastern Australia experienced heavy summer flurries on Christmas Eve. The unusual blast of Antarctic cold air covered parts of New South Wales in fresh powder, providing the Snowy Mountains with their first true white Christmas in two decades.",
+      "source": "BBC World"
     },
     {
       "id": "intl-9",
       "number": 9,
-      "title_zh": "黎巴嫩真主黨支持者封鎖貝魯特機場道路 抗議解除武裝要求",
-      "title_en": "Hezbollah Supporters Block Access to Beirut Airport Amid Protests",
-      "zh": "黎巴嫩首都貝魯特爆發激烈示威，真主黨支持者封鎖了通往國際機場的主要道路。群眾藉此抗議國際與國內要求解除真主黨武裝的壓力，導致當地交通嚴重受阻。",
-      "en": "Protesters supporting Hezbollah blocked major access roads to Beirut's international airport in Lebanon, demonstrating against escalating demands for the group to surrender its weapons.",
+      "title_zh": "加國官方示警網攻風險引發領現潮 銀行出面呼籲理性",
+      "title_en": "Canadian Banks Reassure Public Following Cash Shortage Fears Triggered by Cyber Warning",
+      "zh": "加拿大政府日前建議民眾在節慶期間儲備適量現金以防範網路攻擊癱瘓數位金融，意外引發全加多地自動提款機排隊領現潮。部分地區一度出現現鈔短缺狀況，加拿大各大主要銀行緊急出面安撫，強調銀行核心系統運作正常無虞。",
+      "en": "A Canadian federal advisory recommending citizens keep emergency cash in the event of holiday cyber disruptions sparked runs on automated teller machines across the country. Major Canadian banks moved swiftly to calm fears, affirming that banking networks remain fully operational and liquidity reserves are entirely adequate.",
       "source": "BBC World"
     },
     {
       "id": "intl-10",
       "number": 10,
-      "title_zh": "西班牙胖子樂透耶誕開獎 總獎金突破千億台幣創紀錄",
-      "title_en": "Spain's El Gordo Christmas Lottery Pays Out Record-Breaking Prizes",
-      "zh": "西班牙一年一度的胖子樂透在平安夜前夕開獎，今年總獎金規模突破新台幣1000億元創下歷史新高。頭獎彩券開在當地葡萄酒產區，共有1400個家庭共同歡慶分享財富。",
-      "en": "Spain's annual El Gordo Christmas lottery awarded a record-breaking total prize pool exceeding 100 billion New Taiwan dollars, bringing festive fortune to over 1,400 winning families in a local wine region.",
-      "source": "公視新聞 PTS"
+      "title_zh": "比利時總理辭職引發政治震盪 國王發表聖誕文告呼籲團結",
+      "title_en": "Belgian King Urges Political Unity in Christmas Message Following Government Collapse",
+      "zh": "在比利時總理因預算爭端請辭導致政府垮台後，國王菲利普在今日聖誕電視文告中罕見發表嚴肅談話。國王批評政黨利益凌駕於公眾福祉之上，呼籲朝野政黨在動盪的國際局勢中保持妥協合作，儘速籌組穩定內閣以結束政治僵局。",
+      "en": "Following the collapse of the Belgian government over contentious fiscal negotiations, King Philippe used his traditional Christmas broadcast to issue a stern call for national cohesion. The monarch warned that partisan interests must not supersede the common good, urging party leaders to resolve the impasse promptly.",
+      "source": "BBC World"
     }
   ],
   "closing": {
-    "zh": "以上是今天的台灣每日雙語晨間新聞。感謝您的收聽，祝您平安夜快樂，我們明天同一時間再會。",
-    "en": "That concludes today's Taiwan Daily Bilingual Morning News Broadcast. Thank you for listening. Have a safe and happy Christmas Eve, and we will see you tomorrow."
+    "zh": "以上是今天2026年12月25日的雙語晨間新聞。聖誕冷氣團正持續發威，請大家出門注意防風保暖，開車通勤也請留意天雨路滑。祝您聖誕平安喜樂，我們明天同一時間再會！",
+    "en": "That wraps up Taiwan's Daily Bilingual Morning News Broadcast for Friday, December 25th, 2026. As the winter chill settles across Taiwan, please stay warm, take care on the roads, and enjoy a peaceful holiday. Have a wonderful Christmas, and see you tomorrow morning."
   }
 }

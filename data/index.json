@@ -1,16 +1,16 @@
 {
-  "latest": "2026-12-24",
-  "updated_at": "2026-12-23T22:21:59Z",
+  "latest": "2026-12-25",
+  "updated_at": "2026-12-24T22:19:22Z",
   "dates": [
     {
-      "date": "2026-12-24",
-      "weekday_zh": "星期四",
-      "weekday_en": "Thursday",
+      "date": "2026-12-25",
+      "weekday_zh": "星期五",
+      "weekday_en": "Friday",
       "taiwan_count": 10,
       "international_count": 10,
-      "lead_zh": "立院初審通過 國安基金規模擬擴至1兆元",
-      "lead_en": "Legislative Yuan Approves Expansion of National Stabilization Fund to NT$1 Trillion",
-      "generated_at": "2026-12-24T06:16:00+08:00"
+      "lead_zh": "美通過新晶片出口管制措施 經濟部評估對台影響有限",
+      "lead_en": "US Imposes New Chip Export Controls; Taiwan MOEA Assesses Limited Impact",
+      "generated_at": "2026-12-25T06:16:20+08:00"
     }
   ]
 }
