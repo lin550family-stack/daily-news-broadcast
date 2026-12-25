@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "date": "2026-12-26",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-12-26T06:16:22+08:00",
+  "weekday_zh": "星期六",
+  "weekday_en": "Saturday",
+  "opening": {
+    "zh": "早安，今天是2026年12月26日星期六，歡迎收看台灣每日雙語早安新聞。我是今天的播報員，為您彙整過去二十四小時國內外的要聞焦點。",
+    "en": "Good morning! Today is Saturday, December 26th, 2026. Welcome to Taiwan Daily Bilingual Morning News. I am your anchor bringing you the top headlines from home and around the world over the past 24 hours."
+  },
+  "taiwan": [
+    {
+      "id": "tw-1",
+      "number": 1,
+      "title_zh": "美國公布半導體出口管制分級 台灣列入A:6與D:3區分",
+      "title_en": "US BIS Export Controls Classify Taiwan in A:6 and D:3 Groups",
+      "zh": "美國商務部最新半導體出口管制名單中，台灣獲列入A:6與D:3分級。這項政策調整正受到各界密切關注，評估其對台灣半導體產業鏈與全球供應鏈的實質影響。",
+      "en": "Under the latest semiconductor export controls issued by the US Department of Commerce, Taiwan has been classified into the A:6 and D:3 groups. Industry experts are closely monitoring how this policy change will impact Taiwan's semiconductor supply chain.",
+      "source": "TechNews 科技新報 / 經濟日報"
+    },
+    {
+      "id": "tw-2",
+      "number": 2,
+      "title_zh": "川普允簽晶片管制法案 影響全球半導體與台廠布局",
+      "title_en": "Trump to Sign Chip Control Bill Impacting Global Tech Sector",
+      "zh": "美國總統川普表示將簽署晶片管制法案，限制關鍵晶片技術輸出。這項法案雖然保留部分總統裁量權，但已引發市場對美中科技角力及台灣相關供應鏈受波及的疑慮。",
+      "en": "US President Trump announced he will sign legislation restricting access to advanced computing chips. While the bill allows for presidential discretion, it has raised market concerns over escalating US-China tech friction and its impact on Taiwanese suppliers.",
+      "source": "UDN 聯合新聞網 / 經濟日報"
+    },
+    {
+      "id": "tw-3",
+      "number": 3,
+      "title_zh": "入冬首波寒流急凍全台 氣象署對18縣市發布低溫特報",
+      "title_en": "Cold Wave Sweeps Across Taiwan Bringing Sub-10 Degree Temperatures",
+      "zh": "入冬首波寒流強勢襲台，中央氣象署對全台十八個縣市發布低溫特報。北部與宜蘭地區最冷時間落在二十六至二十七日，局部地區低溫可能下探攝氏六度，民眾需做好防寒準備。",
+      "en": "The first major cold wave of the winter has arrived in Taiwan, prompting low temperature warnings for 18 counties and cities. Local temperatures in northern areas could drop to 6 degrees Celsius over the weekend.",
+      "source": "Yahoo新聞 / 公視新聞 PTS"
+    },
+    {
+      "id": "tw-4",
+      "number": 4,
+      "title_zh": "紐時揭露中國三管齊下竊取台灣晶片技術",
+      "title_en": "New York Times Highlights Chinese Efforts to Acquire Taiwan Chip Tech",
+      "zh": "紐約時報報導指出，中國近年透過間諜、人頭公司與挖角等三管齊下方式，試圖獲取台積電及台灣半導體關鍵技術。新竹地檢署過去數年已處理超過六十起相關竊密與非法挖角案件。",
+      "en": "A report by the New York Times reveals that China has used corporate espionage, shell companies, and headhunting to target Taiwan's chip technology. Prosecutors in Hsinchu have handled over 60 cases of illegal recruitment and trade secret theft in recent years.",
+      "source": "自由財經 / 風傳媒"
+    },
+    {
+      "id": "tw-5",
+      "number": 5,
+      "title_zh": "全台縣市議會正副議長出爐 國民黨拿下26席",
+      "title_en": "Speakers and Deputy Speakers Sworn In Across Taiwan Local Councils",
+      "zh": "全台二十二縣市議會正副議長選舉結果公布，國民黨總計拿下二十六個席次，其中包括雙北地區。而在新北市副議長選舉中，部分議員投票選擇出現爭議，引發政黨內部關注。",
+      "en": "Elections for council speakers and deputy speakers across 22 Taiwan municipalities have concluded, with the Kuomintang securing 26 seats nationwide. The party won top leadership posts in both Taipei and New Taipei City.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-6",
+      "number": 6,
+      "title_zh": "地方首長展開新任期 蔣萬安喊話簡化行政流程",
+      "title_en": "Taiwan Local Leaders Take Office As Taipei Mayor Pledges Streamlining",
+      "zh": "全台縣市首長二十五日正式就職展開新任期。台北市長蔣萬安要求各局處提出具體方案革新不便民的行政流程；新北市、台中市及高雄市新團隊也紛紛就位推動施政。",
+      "en": "Newly elected local leaders across Taiwan officially took office on December 25th. Taipei Mayor Chiang Wan-an instructed city departments to streamline administrative processes, while municipal teams in other major cities also assumed office.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-7",
+      "number": 7,
+      "title_zh": "宜陽艦歲修起火殉職 國防部證實明年起逐步汰換老舊軍艦",
+      "title_en": "Sailor Killed in Warship Maintenance Fire; MND Plans Ship Retirements",
+      "zh": "海軍宜陽艦在歲修期間發生火警導致一名上士殉職，總統賴清德親自向家屬致意並要求查明原因。國防部長顧立雄證實，包含宜陽艦在內船齡逾五十年的老舊軍艦將自明年起逐步汰換。",
+      "en": "A navy petty officer died in a fire during maintenance aboard the Knox-class frigate Yiyang. Defense Minister Wellington Koo confirmed that five aging warships over 50 years old will be gradually decommissioned starting next year.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-8",
+      "number": 8,
+      "title_zh": "前宜蘭縣長林姿妙涉信大水泥弊案 卸任首日遭羈押禁見",
+      "title_en": "Former Yilan Magistrate Lin Zi-miao Remanded in Custody Over Corruption Case",
+      "zh": "宜蘭前縣長林姿妙因涉嫌在任內捲入信大水泥非常規交易與收賄弊案，二十五日經宜蘭地方法院裁定羈押禁見。法院認為其涉案罪嫌重大且有妨礙搜索之實。",
+      "en": "Former Yilan County Magistrate Lin Zi-miao was ordered detained incommunicado by the Yilan District Court on her first day out of office. The court cited strong evidence of bribery and non-conforming business transactions during her tenure.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-9",
+      "number": 9,
+      "title_zh": "桃機今年逾九百起束帶卡轉盤 呼籲旅客停止使用",
+      "title_en": "Taoyuan Airport Urges Passengers to Avoid Luggage Straps After 900 Incidents",
+      "zh": "桃園國際機場統計，今年已發生超過九百起行李束帶卡住行李轉盤的意外，影響設備運行與行李運送效率。桃機呼籲旅客儘量不要使用束帶，部分旅行業者已宣布將停止發放。",
+      "en": "Taoyuan International Airport reported over 900 instances of luggage straps getting caught in baggage carousels this year. Airport authorities are urging travelers to refrain from using straps, and travel agencies are beginning to phase them out.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-10",
+      "number": 10,
+      "title_zh": "新北割頸案滿三週年 立法院將開少事法修正公聽會",
+      "title_en": "Three Years After School Stabbing, Legislative Yuan to Hold Youth Law Hearing",
+      "zh": "距離新北國中生割頸命案已滿三週年，校園安全與少年事件處理法修正再次成為焦點。立法院預計於十二月二十八日召開公聽會，討論被害人參與制度及離校銜接等修法草案。",
+      "en": "Three years after a fatal junior high school stabbing in New Taipei City, the Legislative Yuan will hold a public hearing on December 28th to discuss proposed amendments to the Juvenile Cases Process Act.",
+      "source": "公視新聞 PTS"
+    }
+  ],
+  "international": [
+    {
+      "id": "intl-1",
+      "number": 1,
+      "title_zh": "俄烏短暫耶誕停火結束 莫斯科拒絕延長停火建議",
+      "title_en": "Russia-Ukraine Christmas Ceasefire Ends as Moscow Rejects Extension",
+      "zh": "由美方協調的俄烏短暫耶誕節停火協議已於二十五日晚間結束。儘管烏克蘭總統澤倫斯基與歐洲領袖呼籲將停火延長至兩週，莫斯科當局仍表明無意延長，雙方並互相指責違反停火。",
+      "en": "A short Christmas ceasefire between Russia and Ukraine ended on Friday evening, with Moscow rejecting calls from Kyiv and European leaders to extend the truce. Both sides accused each other of minor violations during the brief pause.",
+      "source": "The Guardian / BBC World"
+    },
+    {
+      "id": "intl-2",
+      "number": 2,
+      "title_zh": "教宗良十四世發表耶誕文告 關懷戰火兒童並警惕人工智慧",
+      "title_en": "Pope Leo XIV Addresses Global Conflicts and AI Risks in Christmas Message",
+      "zh": "天主教教宗良十四世於梵蒂岡發表耶誕文告，深切關懷烏克蘭、加薩與蘇丹等地受戰火影響的兒童。教宗同時發出警告，呼籲世人在科技快速發展之際，切勿忽視人類尊嚴與人工智慧帶來的風險。",
+      "en": "Pope Leo XIV delivered his traditional Christmas message at the Vatican, calling for an awakening of conscience regarding children suffering in Gaza, Ukraine, and Sudan. He also cautioned against the risks AI poses to human dignity.",
+      "source": "BBC World / CBS News / NPR World"
+    },
+    {
+      "id": "intl-3",
+      "number": 3,
+      "title_zh": "英王查爾斯三世首度於家中發表耶誕致詞 聚焦人性光輝",
+      "title_en": "King Charles III Delivers Christmas Address Emphasizing Humanity Over Tech",
+      "zh": "英國國王查爾斯三世首度於自己家中錄製並發表耶誕致詞。英王在演說中強調，在人工智慧與科技飛速進步的時代，科技絕不能掩蓋人性的同理心與溫暖光輝。",
+      "en": "King Charles III delivered his annual Christmas broadcast from his home for the first time. In his address, the King emphasized that technological advancements must never overshadow human compassion and kindness.",
+      "source": "NBC News / BBC World"
+    },
+    {
+      "id": "intl-4",
+      "number": 4,
+      "title_zh": "強烈冬季暴風雪襲擊美國東北部 數千航班延誤或取消",
+      "title_en": "Severe Winter Storms Disrupt Christmas Travel Across US Northeast",
+      "zh": "美國東北部在耶誕節當天遭到強烈冬季暴風雪侵襲，造成數千戶家戶電力中斷。全美累積已有超過二千七百架次航班延誤、四百多架次航班遭到取消，交通嚴重受阻。",
+      "en": "Heavy winter storms battered the northeastern United States on Christmas Day, causing power outages for thousands of residents. Over 2,700 flights were delayed and more than 400 canceled across the country.",
+      "source": "BBC World"
+    },
+    {
+      "id": "intl-5",
+      "number": 5,
+      "title_zh": "芬蘭於領空擊落疑似俄羅斯巡弋飛彈 引發國際關注",
+      "title_en": "Finland Shoots Down Suspected Russian Cruise Missile in Its Airspace",
+      "zh": "芬蘭軍方宣布在該國領空擊落一個飛行物體，並指出該目標極可能為俄羅斯巡弋飛彈。此一侵犯領空的事件引發周邊國家及國際社會高度關注與譴責。",
+      "en": "Finland announced it shot down an airborne object that was highly likely a Russian cruise missile violating its airspace. The incident has drawn sharp condemnation from Finnish officials and international allies.",
+      "source": "Reuters / CBC / CNN"
+    },
+    {
+      "id": "intl-6",
+      "number": 6,
+      "title_zh": "秘魯豪雨引發嚴重山崩 罹難人數上升至64人",
+      "title_en": "Death Toll Rises to 64 Following Severe Landslides in Southern Peru",
+      "zh": "秘魯南部因聖嬰現象引發連日豪雨與嚴重山崩，土石流沖毀多輛車輛與民宅。救援人員持續在泥濘中搜救，目前證實罹難人數已上升至至少六十四人。",
+      "en": "Torrential rains linked to El Nino triggered massive landslides in southern Peru, sweeping away vehicles and homes. Rescue teams continue working as the death toll reached at least 64 people.",
+      "source": "Al Jazeera / Reuters"
+    },
+    {
+      "id": "intl-7",
+      "number": 7,
+      "title_zh": "澳洲南半球夏季迎罕見耶誕降雪 氣溫驟降刷新紀錄",
+      "title_en": "Australia Experiences Rare Christmas Snow During Southern Summer",
+      "zh": "正處於夏季的澳洲經歷了一場極其罕見的耶誕降雪。來自南極的強烈冷空氣南下，導致新南威爾斯州高地降下大雪，與西澳地區的熾熱高溫形成極端對比。",
+      "en": "In a stark contrast to typical summer weather, parts of southeastern Australia experienced rare Christmas Day snowfall. A pool of cold Antarctic air swept across the region, bringing unseasonal low temperatures.",
+      "source": "The Guardian World"
+    },
+    {
+      "id": "intl-8",
+      "number": 8,
+      "title_zh": "中國野外發現全球唯一全白大熊貓 成功存活至成年",
+      "title_en": "World's Only Known All-White Giant Panda Survives into Adulthood",
+      "zh": "科學界追蹤的全球首例全白大熊貓在中國野外再次被拍攝到。這隻缺乏傳統黑白斑紋的大熊貓估計已滿九歲，影像顯示其在雪地中生活健康，順利存活至成年。",
+      "en": "The world's only known all-white giant panda has been documented thriving in the wild in China. Estimated to be around nine years old, recent images show the unique panda successfully surviving into adulthood.",
+      "source": "The Guardian World"
+    },
+    {
+      "id": "intl-9",
+      "number": 9,
+      "title_zh": "蘇丹正規軍與快速支援部隊於衣索比亞邊境激烈交火",
+      "title_en": "Clashes Erupt Between Sudanese Army and RSF Near Ethiopian Border",
+      "zh": "蘇丹政府軍與對立的快速支援部隊在靠近衣索比亞的邊境地區爆發激烈衝突。蘇丹當局指責快速支援部隊跨越邊境發動攻擊，非洲之角區域局勢再度陷入緊張。",
+      "en": "Heavy fighting broke out between Sudan's military and the rival Rapid Support Forces near the Ethiopian border. Sudan has requested an urgent UN Security Council meeting over escalating regional tensions.",
+      "source": "Reuters / Al Jazeera"
+    },
+    {
+      "id": "intl-10",
+      "number": 10,
+      "title_zh": "世界各地慶祝耶誕節 特色飲食文化引發話題",
+      "title_en": "Unique Christmas Culinary Traditions Celebrated Worldwide",
+      "zh": "隨著耶誕節到來，全球展現豐富多樣的節慶習俗。在日本，吃連鎖店炸雞與草莓奶油蛋糕已成為半世紀以來的傳統；在美國，許多猶太人則習慣在耶誕當天至中餐廳用餐。",
+      "en": "People around the world marked Christmas with distinctive cultural customs. In Japan, eating fried chicken and strawberry shortcake remains a festive staple, while many American Jewish families traditionally dine at Chinese restaurants.",
+      "source": "中時新聞網 / 公視新聞 PTS / BBC"
+    }
+  ],
+  "closing": {
+    "zh": "感謝您收看今天的台灣每日雙語早安新聞，祝您週末愉快、身體健康。我們下次再見！",
+    "en": "Thank you for tuning in to Taiwan Daily Bilingual Morning News. Wish you a wonderful weekend and great health. See you next time!"
+  }
+}

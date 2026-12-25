@@ -1,16 +1,16 @@
 {
-  "latest": "2026-12-25",
-  "updated_at": "2026-12-24T22:19:22Z",
+  "latest": "2026-12-26",
+  "updated_at": "2026-12-25T22:17:57Z",
   "dates": [
     {
-      "date": "2026-12-25",
-      "weekday_zh": "星期五",
-      "weekday_en": "Friday",
+      "date": "2026-12-26",
+      "weekday_zh": "星期六",
+      "weekday_en": "Saturday",
       "taiwan_count": 10,
       "international_count": 10,
-      "lead_zh": "美通過新晶片出口管制措施 經濟部評估對台影響有限",
-      "lead_en": "US Imposes New Chip Export Controls; Taiwan MOEA Assesses Limited Impact",
-      "generated_at": "2026-12-25T06:16:20+08:00"
+      "lead_zh": "美國公布半導體出口管制分級 台灣列入A:6與D:3區分",
+      "lead_en": "US BIS Export Controls Classify Taiwan in A:6 and D:3 Groups",
+      "generated_at": "2026-12-26T06:16:22+08:00"
     }
   ]
 }
