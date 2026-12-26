@@ -1,16 +1,16 @@
 {
-  "latest": "2026-12-26",
-  "updated_at": "2026-12-25T22:17:57Z",
+  "latest": "2026-12-27",
+  "updated_at": "2026-12-26T22:18:58Z",
   "dates": [
     {
-      "date": "2026-12-26",
-      "weekday_zh": "星期六",
-      "weekday_en": "Saturday",
+      "date": "2026-12-27",
+      "weekday_zh": "星期日",
+      "weekday_en": "Sunday",
       "taiwan_count": 10,
       "international_count": 10,
-      "lead_zh": "美國公布半導體出口管制分級 台灣列入A:6與D:3區分",
-      "lead_en": "US BIS Export Controls Classify Taiwan in A:6 and D:3 Groups",
-      "generated_at": "2026-12-26T06:16:22+08:00"
+      "lead_zh": "台鐵新自強號台南柳營出軌 轉向架偏移旅客幸無大礙",
+      "lead_en": "TRA Tze-Chiang Express Derails in Tainan with No Casualties Reported",
+      "generated_at": "2026-12-27T06:15:50+08:00"
     }
   ]
 }

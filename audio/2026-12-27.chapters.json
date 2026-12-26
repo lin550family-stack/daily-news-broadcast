@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-26",
-  "audio_url": "audio/2026-12-26.mp3",
-  "duration": 965.3,
+  "date": "2026-12-27",
+  "audio_url": "audio/2026-12-27.mp3",
+  "duration": 1178.684,
   "zh_voice": "zh-TW-HsiaoChenNeural",
   "en_voice": "en-US-AriaNeural",
-  "generated_at": "2026-12-25T22:18:42Z",
+  "generated_at": "2026-12-26T22:19:55Z",
   "chapters": [
     {
       "index": 0,
@@ -14,10 +14,10 @@
       "section": "opening",
       "lang": "zh",
       "badge": "開場白 · 中文",
-      "title": "2026-12-26 星期六 晨間播報",
+      "title": "2026-12-27 星期日 晨間播報",
       "start": 0.0,
-      "end": 14.64,
-      "duration": 14.64
+      "end": 13.584,
+      "duration": 13.584
     },
     {
       "index": 1,
@@ -26,10 +26,10 @@
       "section": "opening",
       "lang": "en",
       "badge": "Opening · English",
-      "title": "2026-12-26 Saturday Morning Briefing",
-      "start": 14.99,
-      "end": 31.286,
-      "duration": 16.296
+      "title": "2026-12-27 Sunday Morning Briefing",
+      "start": 13.934,
+      "end": 28.574,
+      "duration": 14.64
     },
     {
       "index": 2,
@@ -39,8 +39,8 @@
       "lang": "zh",
       "badge": "台灣頭條導言",
       "title": "台灣 10 大頭條新聞",
-      "start": 31.986,
-      "end": 36.402,
+      "start": 29.274,
+      "end": 33.69,
       "duration": 4.416
     },
     {
@@ -51,8 +51,8 @@
       "lang": "en",
       "badge": "Taiwan Intro",
       "title": "Top 10 Taiwan Headlines",
-      "start": 36.752,
-      "end": 40.832,
+      "start": 34.04,
+      "end": 38.12,
       "duration": 4.08
     },
     {
@@ -62,10 +62,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #1 · 中文",
-      "title": "美國公布半導體出口管制分級 台灣列入A:6與D:3區分",
-      "start": 41.532,
-      "end": 64.812,
-      "duration": 23.28
+      "title": "台鐵新自強號台南柳營出軌 轉向架偏移旅客幸無大礙",
+      "start": 38.82,
+      "end": 67.164,
+      "duration": 28.344
     },
     {
       "index": 5,
@@ -74,10 +74,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #1 · English",
-      "title": "US BIS Export Controls Classify Taiwan in A:6 and D:3 Groups",
-      "start": 65.162,
-      "end": 89.882,
-      "duration": 24.72
+      "title": "TRA Tze-Chiang Express Derails in Tainan with No Casualties Reported",
+      "start": 67.514,
+      "end": 94.634,
+      "duration": 27.12
     },
     {
       "index": 6,
@@ -86,10 +86,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #2 · 中文",
-      "title": "川普允簽晶片管制法案 影響全球半導體與台廠布局",
-      "start": 90.582,
-      "end": 113.166,
-      "duration": 22.584
+      "title": "寒流發威太平山降冰霰 低溫下探6度週一回溫",
+      "start": 95.334,
+      "end": 121.518,
+      "duration": 26.184
     },
     {
       "index": 7,
@@ -98,10 +98,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #2 · English",
-      "title": "Trump to Sign Chip Control Bill Impacting Global Tech Sector",
-      "start": 113.516,
-      "end": 135.524,
-      "duration": 22.008
+      "title": "Cold Surge Hits Taiwan with Graupel on Taipingshan and Temperatures Dropping to 6C",
+      "start": 121.868,
+      "end": 147.284,
+      "duration": 25.416
     },
     {
       "index": 8,
@@ -110,10 +110,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #3 · 中文",
-      "title": "入冬首波寒流急凍全台 氣象署對18縣市發布低溫特報",
-      "start": 136.224,
-      "end": 159.888,
-      "duration": 23.664
+      "title": "國防院示警共機擾台量減質變 侵擾東部空域架次大增37%",
+      "start": 147.984,
+      "end": 178.296,
+      "duration": 30.312
     },
     {
       "index": 9,
@@ -122,10 +122,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #3 · English",
-      "title": "Cold Wave Sweeps Across Taiwan Bringing Sub-10 Degree Temperatures",
-      "start": 160.238,
-      "end": 180.158,
-      "duration": 19.92
+      "title": "Defense Think Tank Warns of Shift in Chinese Incursions into Eastern Airspace",
+      "start": 178.646,
+      "end": 205.838,
+      "duration": 27.192
     },
     {
       "index": 10,
@@ -134,10 +134,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #4 · 中文",
-      "title": "紐時揭露中國三管齊下竊取台灣晶片技術",
-      "start": 180.858,
-      "end": 204.138,
-      "duration": 23.28
+      "title": "前竹檢7年辦逾60起中資挖角 學者籲跨部會防堵技術外流",
+      "start": 206.538,
+      "end": 235.914,
+      "duration": 29.376
     },
     {
       "index": 11,
@@ -146,10 +146,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #4 · English",
-      "title": "New York Times Highlights Chinese Efforts to Acquire Taiwan Chip Tech",
-      "start": 204.488,
-      "end": 227.552,
-      "duration": 23.064
+      "title": "Over 60 Semiconductor Poaching Cases Investigated in Hsinchu over Seven Years",
+      "start": 236.264,
+      "end": 263.552,
+      "duration": 27.288
     },
     {
       "index": 12,
@@ -158,10 +158,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #5 · 中文",
-      "title": "全台縣市議會正副議長出爐 國民黨拿下26席",
-      "start": 228.252,
-      "end": 251.58,
-      "duration": 23.328
+      "title": "盧秀燕證實獲AIT邀約訪美 展開全台巡迴首站赴基隆",
+      "start": 264.252,
+      "end": 290.34,
+      "duration": 26.088
     },
     {
       "index": 13,
@@ -170,10 +170,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #5 · English",
-      "title": "Speakers and Deputy Speakers Sworn In Across Taiwan Local Councils",
-      "start": 251.93,
-      "end": 273.842,
-      "duration": 21.912
+      "title": "Lu Shiow-yen Confirms AIT US Visit Invitation as Listening Tour Begins",
+      "start": 290.69,
+      "end": 317.234,
+      "duration": 26.544
     },
     {
       "index": 14,
@@ -182,10 +182,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #6 · 中文",
-      "title": "地方首長展開新任期 蔣萬安喊話簡化行政流程",
-      "start": 274.542,
-      "end": 297.294,
-      "duration": 22.752
+      "title": "宏都拉斯外長證實完成復交評估 外交部表達尊重",
+      "start": 317.934,
+      "end": 343.302,
+      "duration": 25.368
     },
     {
       "index": 15,
@@ -194,10 +194,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #6 · English",
-      "title": "Taiwan Local Leaders Take Office As Taipei Mayor Pledges Streamlining",
-      "start": 297.644,
-      "end": 318.86,
-      "duration": 21.216
+      "title": "Honduras Completes Diplomatic Assessment on Taiwan Relations",
+      "start": 343.652,
+      "end": 368.588,
+      "duration": 24.936
     },
     {
       "index": 16,
@@ -206,10 +206,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #7 · 中文",
-      "title": "宜陽艦歲修起火殉職 國防部證實明年起逐步汰換老舊軍艦",
-      "start": 319.56,
-      "end": 344.04,
-      "duration": 24.48
+      "title": "行憲紀念日連假迎收假車潮 國道公路局示警11處地雷路段",
+      "start": 369.288,
+      "end": 398.52,
+      "duration": 29.232
     },
     {
       "index": 17,
@@ -218,10 +218,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #7 · English",
-      "title": "Sailor Killed in Warship Maintenance Fire; MND Plans Ship Retirements",
-      "start": 344.39,
-      "end": 365.414,
-      "duration": 21.024
+      "title": "Freeway Bureau Warns of Heavy Congestion on Final Day of Holiday Weekend",
+      "start": 398.87,
+      "end": 425.078,
+      "duration": 26.208
     },
     {
       "index": 18,
@@ -230,10 +230,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #8 · 中文",
-      "title": "前宜蘭縣長林姿妙涉信大水泥弊案 卸任首日遭羈押禁見",
-      "start": 366.114,
-      "end": 388.122,
-      "duration": 22.008
+      "title": "台南殺警案二審逃死引發熱議 苗博雅強調尊重憲政司法",
+      "start": 425.778,
+      "end": 453.33,
+      "duration": 27.552
     },
     {
       "index": 19,
@@ -242,10 +242,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #8 · English",
-      "title": "Former Yilan Magistrate Lin Zi-miao Remanded in Custody Over Corruption Case",
-      "start": 388.472,
-      "end": 410.312,
-      "duration": 21.84
+      "title": "Miao Poya Addresses Murder Verdict Controversy and Respect for Judiciary",
+      "start": 453.68,
+      "end": 480.176,
+      "duration": 26.496
     },
     {
       "index": 20,
@@ -254,10 +254,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #9 · 中文",
-      "title": "桃機今年逾九百起束帶卡轉盤 呼籲旅客停止使用",
-      "start": 411.012,
-      "end": 433.812,
-      "duration": 22.8
+      "title": "台灣新生兒從母姓比例達6.5% 創下民法修法以來新高紀錄",
+      "start": 480.876,
+      "end": 508.668,
+      "duration": 27.792
     },
     {
       "index": 21,
@@ -266,10 +266,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #9 · English",
-      "title": "Taoyuan Airport Urges Passengers to Avoid Luggage Straps After 900 Incidents",
-      "start": 434.162,
-      "end": 457.154,
-      "duration": 22.992
+      "title": "Newborns Taking Mothers' Surnames Hits Record High of 6.5 Percent in Taiwan",
+      "start": 509.018,
+      "end": 535.61,
+      "duration": 26.592
     },
     {
       "index": 22,
@@ -278,10 +278,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #10 · 中文",
-      "title": "新北割頸案滿三週年 立法院將開少事法修正公聽會",
-      "start": 457.854,
-      "end": 481.662,
-      "duration": 23.808
+      "title": "台88快速道路屏東段遊覽車追撞 釀1死8傷悲劇",
+      "start": 536.31,
+      "end": 562.326,
+      "duration": 26.016
     },
     {
       "index": 23,
@@ -290,10 +290,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #10 · English",
-      "title": "Three Years After School Stabbing, Legislative Yuan to Hold Youth Law Hearing",
-      "start": 482.012,
-      "end": 500.996,
-      "duration": 18.984
+      "title": "Tour Bus Collision on Provincial Highway 88 in Pingtung Leaves One Dead and Eight Injured",
+      "start": 562.676,
+      "end": 587.276,
+      "duration": 24.6
     },
     {
       "index": 24,
@@ -303,8 +303,8 @@
       "lang": "zh",
       "badge": "國際頭條導言",
       "title": "國際 10 大頭條新聞",
-      "start": 501.696,
-      "end": 506.088,
+      "start": 587.976,
+      "end": 592.368,
       "duration": 4.392
     },
     {
@@ -315,8 +315,8 @@
       "lang": "en",
       "badge": "World Intro",
       "title": "Top 10 International Headlines",
-      "start": 506.438,
-      "end": 511.022,
+      "start": 592.718,
+      "end": 597.302,
       "duration": 4.584
     },
     {
@@ -326,10 +326,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #1 · 中文",
-      "title": "俄烏短暫耶誕停火結束 莫斯科拒絕延長停火建議",
-      "start": 511.722,
-      "end": 535.266,
-      "duration": 23.544
+      "title": "以軍空襲黎巴嫩鎖定真主黨參謀長 首都貝魯特局勢驟然緊繃",
+      "start": 598.002,
+      "end": 626.442,
+      "duration": 28.44
     },
     {
       "index": 27,
@@ -338,10 +338,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #1 · English",
-      "title": "Russia-Ukraine Christmas Ceasefire Ends as Moscow Rejects Extension",
-      "start": 535.616,
-      "end": 556.64,
-      "duration": 21.024
+      "title": "Israeli Air Strike Targets Top Hezbollah Military Commander in Lebanon",
+      "start": 626.792,
+      "end": 654.56,
+      "duration": 27.768
     },
     {
       "index": 28,
@@ -350,10 +350,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #2 · 中文",
-      "title": "教宗良十四世發表耶誕文告 關懷戰火兒童並警惕人工智慧",
-      "start": 557.34,
-      "end": 583.092,
-      "duration": 25.752
+      "title": "俄烏耶誕停火僅維持48小時 俄軍發射飛彈再襲基輔釀死傷",
+      "start": 655.26,
+      "end": 683.292,
+      "duration": 28.032
     },
     {
       "index": 29,
@@ -362,10 +362,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #2 · English",
-      "title": "Pope Leo XIV Addresses Global Conflicts and AI Risks in Christmas Message",
-      "start": 583.442,
-      "end": 606.026,
-      "duration": 22.584
+      "title": "Russian Missiles Hit Kyiv Hours After Expiration of Holiday Ceasefire",
+      "start": 683.642,
+      "end": 712.442,
+      "duration": 28.8
     },
     {
       "index": 30,
@@ -374,10 +374,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #3 · 中文",
-      "title": "英王查爾斯三世首度於家中發表耶誕致詞 聚焦人性光輝",
-      "start": 606.726,
-      "end": 628.902,
-      "duration": 22.176
+      "title": "沙烏地攔截葉門胡塞飛彈 殘骸墜落首都利雅德釀2平民喪生",
+      "start": 713.142,
+      "end": 739.782,
+      "duration": 26.64
     },
     {
       "index": 31,
@@ -386,10 +386,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #3 · English",
-      "title": "King Charles III Delivers Christmas Address Emphasizing Humanity Over Tech",
-      "start": 629.252,
-      "end": 648.668,
-      "duration": 19.416
+      "title": "Two Women Killed in Riyadh by Debris from Intercepted Houthi Missile",
+      "start": 740.132,
+      "end": 764.948,
+      "duration": 24.816
     },
     {
       "index": 32,
@@ -398,10 +398,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #4 · 中文",
-      "title": "強烈冬季暴風雪襲擊美國東北部 數千航班延誤或取消",
-      "start": 649.368,
-      "end": 672.048,
-      "duration": 22.68
+      "title": "奈及利亞物資發放再度推擠踩踏 連續兩日慘釀逾40人喪生",
+      "start": 765.648,
+      "end": 793.176,
+      "duration": 27.528
     },
     {
       "index": 33,
@@ -410,10 +410,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #4 · English",
-      "title": "Severe Winter Storms Disrupt Christmas Travel Across US Northeast",
-      "start": 672.398,
-      "end": 692.942,
-      "duration": 20.544
+      "title": "Back-to-Back Stampedes at Nigeria Charity Food Drives Leave Over 40 Dead",
+      "start": 793.526,
+      "end": 819.71,
+      "duration": 26.184
     },
     {
       "index": 34,
@@ -422,10 +422,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #5 · 中文",
-      "title": "芬蘭於領空擊落疑似俄羅斯巡弋飛彈 引發國際關注",
-      "start": 693.642,
-      "end": 713.97,
-      "duration": 20.328
+      "title": "美軍艦現蹤古巴外海12公里 川普揚言評估軍事行動",
+      "start": 820.41,
+      "end": 847.626,
+      "duration": 27.216
     },
     {
       "index": 35,
@@ -434,10 +434,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #5 · English",
-      "title": "Finland Shoots Down Suspected Russian Cruise Missile in Its Airspace",
-      "start": 714.32,
-      "end": 733.352,
-      "duration": 19.032
+      "title": "US Warship Spotted off Cuban Coast as Washington Evaluates Action",
+      "start": 847.976,
+      "end": 876.08,
+      "duration": 28.104
     },
     {
       "index": 36,
@@ -446,10 +446,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #6 · 中文",
-      "title": "秘魯豪雨引發嚴重山崩 罹難人數上升至64人",
-      "start": 734.052,
-      "end": 754.956,
-      "duration": 20.904
+      "title": "川普擬簽署新晶片出口管制法案 中國警告將衝擊全球經濟",
+      "start": 876.78,
+      "end": 904.428,
+      "duration": 27.648
     },
     {
       "index": 37,
@@ -458,10 +458,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #6 · English",
-      "title": "Death Toll Rises to 64 Following Severe Landslides in Southern Peru",
-      "start": 755.306,
-      "end": 774.53,
-      "duration": 19.224
+      "title": "Trump Moves to Sign Strict Chip Export Curbs Amid Beijing Warnings",
+      "start": 904.778,
+      "end": 930.314,
+      "duration": 25.536
     },
     {
       "index": 38,
@@ -470,10 +470,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #7 · 中文",
-      "title": "澳洲南半球夏季迎罕見耶誕降雪 氣溫驟降刷新紀錄",
-      "start": 775.23,
-      "end": 796.086,
-      "duration": 20.856
+      "title": "波哥哈蘭突襲查德軍營 造成56名官兵陣亡百餘人受傷",
+      "start": 931.014,
+      "end": 958.446,
+      "duration": 27.432
     },
     {
       "index": 39,
@@ -482,10 +482,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #7 · English",
-      "title": "Australia Experiences Rare Christmas Snow During Southern Summer",
-      "start": 796.436,
-      "end": 816.236,
-      "duration": 19.8
+      "title": "Boko Haram Assault on Chadian Military Base Leaves 56 Soldiers Dead",
+      "start": 958.796,
+      "end": 984.98,
+      "duration": 26.184
     },
     {
       "index": 40,
@@ -494,10 +494,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #8 · 中文",
-      "title": "中國野外發現全球唯一全白大熊貓 成功存活至成年",
-      "start": 816.936,
-      "end": 838.8,
-      "duration": 21.864
+      "title": "巴西南部安養中心聖誕節暗夜失火 奪走14名長者性命",
+      "start": 985.68,
+      "end": 1013.304,
+      "duration": 27.624
     },
     {
       "index": 41,
@@ -506,10 +506,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #8 · English",
-      "title": "World's Only Known All-White Giant Panda Survives into Adulthood",
-      "start": 839.15,
-      "end": 858.494,
-      "duration": 19.344
+      "title": "Christmas Day Retirement Home Fire Kills 14 in Southern Brazil",
+      "start": 1013.654,
+      "end": 1039.19,
+      "duration": 25.536
     },
     {
       "index": 42,
@@ -518,10 +518,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #9 · 中文",
-      "title": "蘇丹正規軍與快速支援部隊於衣索比亞邊境激烈交火",
-      "start": 859.194,
-      "end": 880.818,
-      "duration": 21.624
+      "title": "剛果民主共和國暴雨成災 首都金夏沙洪患釀115人死亡",
+      "start": 1039.89,
+      "end": 1067.922,
+      "duration": 28.032
     },
     {
       "index": 43,
@@ -530,10 +530,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #9 · English",
-      "title": "Clashes Erupt Between Sudanese Army and RSF Near Ethiopian Border",
-      "start": 881.168,
-      "end": 901.4,
-      "duration": 20.232
+      "title": "Torrential Flooding and Mudslides in DR Congo Capital Leave 115 Dead",
+      "start": 1068.272,
+      "end": 1096.256,
+      "duration": 27.984
     },
     {
       "index": 44,
@@ -542,10 +542,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #10 · 中文",
-      "title": "世界各地慶祝耶誕節 特色飲食文化引發話題",
-      "start": 902.1,
-      "end": 924.78,
-      "duration": 22.68
+      "title": "孟加拉流亡前總理哈希納預告返國 邊境小鎮抗議衝突升溫",
+      "start": 1096.956,
+      "end": 1123.14,
+      "duration": 26.184
     },
     {
       "index": 45,
@@ -554,10 +554,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #10 · English",
-      "title": "Unique Christmas Culinary Traditions Celebrated Worldwide",
-      "start": 925.13,
-      "end": 945.434,
-      "duration": 20.304
+      "title": "Tensions Surge in Bangladesh as Ousted Prime Minister Hasina Vows Return",
+      "start": 1123.49,
+      "end": 1149.026,
+      "duration": 25.536
     },
     {
       "index": 46,
@@ -567,9 +567,9 @@
       "lang": "zh",
       "badge": "結語 · 中文",
       "title": "今日新聞播報結語",
-      "start": 946.134,
-      "end": 955.374,
-      "duration": 9.24
+      "start": 1149.726,
+      "end": 1165.038,
+      "duration": 15.312
     },
     {
       "index": 47,
@@ -579,9 +579,9 @@
       "lang": "en",
       "badge": "Closing · English",
       "title": "Broadcast Sign-Off",
-      "start": 955.724,
-      "end": 965.3,
-      "duration": 9.576
+      "start": 1165.388,
+      "end": 1178.684,
+      "duration": 13.296
     }
   ]
 }
