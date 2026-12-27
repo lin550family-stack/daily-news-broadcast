@@ -1,103 +1,103 @@
 {
   "version": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "timezone": "Asia/Taipei",
-  "generated_at": "2026-12-27T06:15:50+08:00",
-  "weekday_zh": "星期日",
-  "weekday_en": "Sunday",
+  "generated_at": "2026-12-28T06:15:55+08:00",
+  "weekday_zh": "星期一",
+  "weekday_en": "Monday",
   "opening": {
-    "zh": "大家早安，今天是2026年12月27日星期日。歡迎收聽台灣早安雙語新聞，為您掌握台海情勢、國內民生與全球重要焦點。",
-    "en": "Good morning. Today is Sunday, December 27th, 2026. Welcome to Taiwan's Daily Bilingual Morning News Broadcast, bringing you the latest in local developments and international headlines."
+    "zh": "各位聽眾早安，歡迎收聽今天2026年12月28日星期一的雙語晨間新聞。今天全台氣溫逐漸回升，提醒您本週跨年夜將有新一波冷空氣報到。以下為您整理今天海內外的重點新聞速報。",
+    "en": "Good morning and welcome to the Daily Bilingual Morning News Broadcast for Monday, December 28th, 2026. Temperatures across Taiwan are beginning to rise today, but another cold surge is expected by New Year's Eve. Here are today's top domestic and international stories."
   },
   "taiwan": [
     {
       "id": "tw-1",
       "number": 1,
-      "title_zh": "台鐵新自強號台南柳營出軌 轉向架偏移旅客幸無大礙",
-      "title_en": "TRA Tze-Chiang Express Derails in Tainan with No Casualties Reported",
-      "zh": "台鐵一輛132次EMU3000新自強號，26日下午行經台南柳營站時，第9車廂轉向架意外出軌。台鐵隨即成立一級應變小組，並引導全車旅客轉乘區間車，所幸車上乘客全數平安，詳細事故原因仍由運安單位深入調查中。",
-      "en": "A Taiwan Railway EMU3000 Tze-Chiang express train suffered a derailment on its ninth carriage bogie at Liuying Station in Tainan on Saturday afternoon. Emergency response teams assisted passengers onto a local commuter train, and fortunately no serious injuries were reported as authorities investigate the cause.",
-      "source": "公視新聞 PTS, 中央社 CNA"
+      "title_zh": "台鐵新自強號柳營出軌 運安會發現軌道異物拖行痕跡",
+      "title_en": "TRA Liuying Derailment: Investigators Find Foreign Object Drag Marks",
+      "zh": "台鐵132次新自強號日前行經台南柳營站時發生出軌意外，運安會初步勘驗發現，軌道上有異物拖行的痕跡。另外，事故車廂在拖移至新營站途中一度發生脫落，台鐵表示已緊急排除，未影響整體班車運轉。",
+      "en": "Taiwan Railway's Tze-chiang train number 132 derailed near Tainan's Liuying Station, with investigators discovering drag marks from a foreign object on the tracks. A damaged carriage also briefly decoupled during transport to Xinying Station, though officials confirmed passenger services remained unaffected.",
+      "source": "公視新聞 PTS"
     },
     {
       "id": "tw-2",
       "number": 2,
-      "title_zh": "寒流發威太平山降冰霰 低溫下探6度週一回溫",
-      "title_en": "Cold Surge Hits Taiwan with Graupel on Taipingshan and Temperatures Dropping to 6C",
-      "zh": "強烈冷氣團持續發威，宜蘭太平山清晨氣溫降至零下1度並降下冰霰，吸引大批民眾上山追雪，園區隨即實施交通管制。氣象署提醒，各地低溫可能下探6度，預計要到下週一白天冷空氣減弱後才會逐漸回溫。",
-      "en": "A powerful cold surge brought temperatures down to minus one degree Celsius at Yilan's Taipingshan, triggering graupel showers and prompting traffic controls as visitors flocked to the mountain. Meteorologists warn that local lows could dip to six degrees before warmer conditions return on Monday.",
+      "title_zh": "澎湖跨海大橋海域現疑似中製水下無人載具 海巡署送台北鑑定",
+      "title_en": "Suspected Chinese Underwater Drone Found off Penghu Sent for Inspection",
+      "zh": "海巡署人員在澎湖跨海大橋附近海域，發現一具外型類似魚雷且疑似中國製造的水下無人載具。該載具目前暫置岸巡隊，將儘速運回台北由相關單位進行專業鑑定與分析。",
+      "en": "Taiwan Coast Guard personnel discovered a suspected Chinese-made torpedo-shaped underwater drone near Penghu's Great Bridge. The unmanned vehicle is being transferred to Taipei for formal technical inspection and analysis.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-3",
       "number": 3,
-      "title_zh": "國防院示警共機擾台量減質變 侵擾東部空域架次大增37%",
-      "title_en": "Defense Think Tank Warns of Shift in Chinese Incursions into Eastern Airspace",
-      "zh": "國防院最新分析指出，今年共軍擾台模式出現量減質變，共機整體架次雖減少近半，但進入台灣東部空域的架次反而暴增37%。軍方智庫指出共軍正強化多機種協同作戰，公務船威脅同步升高，建議軍方加速籌建長滯空無人機因應。",
-      "en": "Taiwan's defense think tank reports that while total Chinese military flights decreased this year, sorties entering eastern airspace surged by 37 percent. Experts note Beijing is emphasizing joint system operations and maritime gray-zone pressures, urging Taiwan to expand its long-endurance drone capabilities.",
-      "source": "公視新聞 PTS, 中央社 CNA"
+      "title_zh": "全台今日白天逐步回溫 跨年夜元旦將迎新一波冷氣團",
+      "title_en": "Milder Weather to Start the Week Before New Year's Cold Surge",
+      "zh": "歷經週末低溫後，全台各地今天開始將逐漸回溫，但日夜溫差依然偏大。氣象單位提醒，跨年夜至元旦期間預計將有新一波大陸冷氣團南下，民眾出門迎新年請務必做好保暖準備。",
+      "en": "Temperatures across Taiwan are gradually climbing today following a chilly weekend, though day-night temperature differences remain significant. Forecasters advise that a new continental cold air mass is expected to arrive between New Year's Eve and New Year's Day.",
+      "source": "公視新聞 PTS / 自由時報"
     },
     {
       "id": "tw-4",
       "number": 4,
-      "title_zh": "前竹檢7年辦逾60起中資挖角 學者籲跨部會防堵技術外流",
-      "title_en": "Over 60 Semiconductor Poaching Cases Investigated in Hsinchu over Seven Years",
-      "zh": "針對中方透過偽裝中資、高薪挖角與規避出口管制等手法竊取台灣半導體機密，新竹檢方過去7年已累計偵辦超過60起案件。學者警示中小型科技業者容易成為破口，經濟部則表示正研擬擴大高科技管制清單，並強化跨部會聯防體系。",
-      "en": "Prosecutors in Hsinchu have handled over 60 cases of illicit semiconductor poaching and intellectual property theft by Chinese-backed entities over the past seven years. Scholars warn that small and medium-sized tech firms remain vulnerable, prompting the Ministry of Economic Affairs to review and tighten export controls.",
+      "title_zh": "公費篩檢排程塞車 放射師薪資停滯公會籲政府協調加薪",
+      "title_en": "Radiology Techs Face Wage Stagnation Amid Severe CT Scan Backlogs",
+      "zh": "隨著政府擴大公費癌症篩檢，第一線醫事放射師正面臨嚴重人力缺口與離職潮，部分大型醫院電腦斷層排程甚至需等候半年。放射師公會呼籲主管機關正視薪資停滯問題，並敦促各醫療機構實質調薪留才。",
+      "en": "Expanded public cancer screenings have led to severe hospital staffing shortages and backlogs, with patients waiting up to six months for CT scans. The national radiologic technologists association is urging the government to address stagnant wages and encourage hospitals to boost compensation.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-5",
       "number": 5,
-      "title_zh": "盧秀燕證實獲AIT邀約訪美 展開全台巡迴首站赴基隆",
-      "title_en": "Lu Shiow-yen Confirms AIT US Visit Invitation as Listening Tour Begins",
-      "zh": "前台中市長盧秀燕證實已接獲美國在台協會處長谷立言的訪美邀請，引發政壇對2028大選的高度關注。盧秀燕卸任後啟動全台聽台灣之旅，首站回到出生地基隆，強調在野陣營唯有合作團結才能贏得支持。",
-      "en": "Former Taichung Mayor Lu Shiow-yen confirmed receiving an invitation from AIT Director Raymond Greene to visit the United States, sparking political speculation. Kicking off her nationwide listening tour in Keelung, Lu emphasized the importance of opposition solidarity for future national leadership.",
-      "source": "公視新聞 PTS, 自由時報"
+      "title_zh": "元旦起全面禁止廚餘養豬 環境部推惜食運動防非洲豬瘟",
+      "title_en": "Kitchen Waste Pig Feed Ban Takes Effect Jan 1 to Deter Swine Fever",
+      "zh": "為防堵非洲豬瘟威脅，環境部宣布自明年元旦起全面禁止使用廚餘養豬，並同步推廣珍惜食物運動以促進源頭減量。部分餐飲業者則表示，因清運管道調整，營運處理費用已面臨上漲壓力。",
+      "en": "To safeguard livestock against African swine fever, the Ministry of Environment is prohibiting food waste in pig feed starting January 1st, while rolling out campaigns to reduce food waste. Some restaurant operators noted that adjusting disposal channels has driven up waste processing costs.",
+      "source": "公視新聞 PTS"
     },
     {
       "id": "tw-6",
       "number": 6,
-      "title_zh": "宏都拉斯外長證實完成復交評估 外交部表達尊重",
-      "title_en": "Honduras Completes Diplomatic Assessment on Taiwan Relations",
-      "zh": "與台灣斷交3年的宏都拉斯出現外交轉折，宏國外交部長證實已完成與台灣復交的相關評估報告，並呈交總統審閱。我國外交部對此表示尊重，並重申台灣樂意在互惠基礎上持續推動各項實質交流與合作。",
-      "en": "Three years after severing diplomatic ties, Honduras has completed a formal assessment regarding the potential resumption of relations with Taiwan. Taiwan's Ministry of Foreign Affairs welcomed the evaluation, reaffirming its commitment to bilateral cooperation based on mutual respect and shared benefits.",
+      "title_zh": "防堵過度槓桿買股 金管會擬收緊無擔保個人信貸規範",
+      "title_en": "FSC to Tighten Personal Credit Loan Rules on Stock Speculation",
+      "zh": "針對投資人利用借貸資金槓桿投入股市的現象，金管會近期函示金融機構，無擔保授信將嚴格回歸不得超過平均月收入22倍的上限。官方也明確要求，股票及指數型基金市值不宜折算計入月收入。",
+      "en": "To curb excessive financial leverage in the stock market, the Financial Supervisory Commission instructed banks to strictly enforce the cap on unsecured personal loans at 22 times monthly income. The regulator also clarified that stock and ETF market values cannot be counted toward personal monthly earnings.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-7",
       "number": 7,
-      "title_zh": "行憲紀念日連假迎收假車潮 國道公路局示警11處地雷路段",
-      "title_en": "Freeway Bureau Warns of Heavy Congestion on Final Day of Holiday Weekend",
-      "zh": "行憲紀念日連假進入收假日，國道前一日累計發生多起零星擦撞，導致北上車流受阻。交通部高速公路局預估，今天午後國道將迎來北返車流高峰，並點名國道一號與國道三號等11處路段極易壅塞，呼籲駕駛提早規劃避開尖峰時段。",
-      "en": "As the Constitution Day long weekend draws to a close, Taiwan's Freeway Bureau warns of heavy northbound traffic following multiple minor collisions on Saturday. Transportation officials highlighted eleven major bottleneck sections along National Freeways One and Three, urging drivers to travel during off-peak hours.",
-      "source": "Yahoo新聞, 經濟日報"
+      "title_zh": "米津玄師首登大巨蛋開唱 8.4萬歌迷嚴格遵守禁拍規定",
+      "title_en": "Kenshi Yonezu Plays Taipei Dome Drawing 84,000 Fans Under Strict Phone Ban",
+      "zh": "日本知名歌手米津玄師在台北大巨蛋舉行大型演唱會，共吸引8.4萬名樂迷入場共襄盛舉。主辦單位實施嚴格的手機拍照限制，全場歌迷高度配合未外流演出片段，獲得演出團隊熱烈讚賞。",
+      "en": "Acclaimed Japanese singer-songwriter Kenshi Yonezu held a massive two-day concert at the Taipei Dome, drawing 84,000 fans. The audience strictly observed rigorous venue rules banning mobile phone filming, drawing praise from organizers.",
+      "source": "自由娛樂"
     },
     {
       "id": "tw-8",
       "number": 8,
-      "title_zh": "台南殺警案二審逃死引發熱議 苗博雅強調尊重憲政司法",
-      "title_en": "Miao Poya Addresses Murder Verdict Controversy and Respect for Judiciary",
-      "zh": "台南殺警案兇嫌林信吾二審改判無期徒刑，再度引發社會對死刑存廢與司法正義的激辯。甫宣誓就職的台北市議員苗博雅面對各界追問時首度回應，強調不應政治干預審判，任何司法爭議都必須回歸憲政體制與法治原則。",
-      "en": "The appellate court decision overturning the death sentence for the perpetrator in the Tainan police officer murder case has reignited public debate over capital punishment. Newly inaugurated Taipei City Councilor Miao Poya responded to questions by emphasizing non-interference in judicial rulings and upholding constitutional order.",
-      "source": "Yahoo新聞, ETtoday新聞雲"
+      "title_zh": "八席立委補選元月初受理登記 各黨派展開協調整合",
+      "title_en": "Candidate Nominations Begin for Eight Legislative By-Election Seats",
+      "zh": "九合一選後留下的八席區域立委缺額，將於明年1月4日正式受理登記。民進黨預計本週三拍板人選，民眾黨也宣布徵召人選進軍台中，藍營地方黨部則表達樂見在野力量進一步整合協商。",
+      "en": "Registration for eight vacant legislative seats left after the recent local elections will begin on January 4th. The ruling DPP plans to finalize its slate on Wednesday, while the TPP has drafted its Taichung candidate, with local KMT officials welcoming opposition cooperation discussions.",
+      "source": "公視新聞 PTS"
     },
     {
       "id": "tw-9",
       "number": 9,
-      "title_zh": "台灣新生兒從母姓比例達6.5% 創下民法修法以來新高紀錄",
-      "title_en": "Newborns Taking Mothers' Surnames Hits Record High of 6.5 Percent in Taiwan",
-      "zh": "內政部公布最新統計，今年前11個月全台出生嬰兒中，約定從母姓的比例達到6.5%，創下歷年新高。民法修正放寬子女姓氏約定即將屆滿20年，數據顯示台灣社會性別平權與家庭價值觀念持續轉變。",
-      "en": "According to the latest Interior Ministry statistics, 6.5 percent of newborns in Taiwan took their mother's surname in the first eleven months of this year, setting a historic high. The milestone approaches the twentieth anniversary of civil code amendments promoting parental choice and gender equality in family naming.",
+      "title_zh": "墾丁珊瑚群再遭遊客刻字 墾管處蒐證嚴懲破壞者",
+      "title_en": "Kenting Coral Reefs Vandalized Again as Authorities Vow Penalties",
+      "zh": "屏東墾丁國家公園海域日前才傳出珊瑚遭刻字，近日又有潛水教練在微孔珊瑚上發現新的英文刻痕。墾丁國家公園管理處已展開蒐證並調閱入出海紀錄，強調將循線追查到底並依法祭出重罰。",
+      "en": "Weeks after previous vandalism, diving instructors found fresh English engravings carved into massive porites coral in Kenting National Park waters. Park authorities are reviewing diving logs and vessel records, vowing to track down the offenders and impose heavy fines.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-10",
       "number": 10,
-      "title_zh": "台88快速道路屏東段遊覽車追撞 釀1死8傷悲劇",
-      "title_en": "Tour Bus Collision on Provincial Highway 88 in Pingtung Leaves One Dead and Eight Injured",
-      "zh": "台88快速道路屏東萬丹路段26日中午發生嚴重車禍，一輛開往墾丁的台灣好行遊覽車追撞砂石車。事故造成遊覽車車頭全毀，司機受困送醫搶救後宣告不治，車上另有8名乘客受到輕傷送醫治療。",
-      "en": "A fatal traffic accident occurred on Provincial Highway 88 in Pingtung on Saturday noon when a tourist bus heading for Kenting rear-ended a gravel truck. The bus driver suffered fatal injuries despite emergency medical efforts, while eight passengers sustained minor injuries.",
+      "title_zh": "花蓮瓦拉米步道現黑熊蹤跡 監測相機捕捉挖樹洞食蜜影像",
+      "title_en": "Formosan Black Bear Filmed Digging for Honey along Hualien Trail",
+      "zh": "花蓮瓦拉米步道紅外線監測相機日前拍攝到珍貴畫面，一隻野生台灣黑熊在林中費力挖掘樹洞尋找蜂蜜食用。林業保育單位提醒山友，山區活動若遇黑熊應保持冷靜，緩步後退並落實無痕山林原則。",
+      "en": "An infrared wildlife camera on Hualien's Walami Trail captured rare footage of a wild Formosan black bear digging into a tree trunk to forage for honey. Forestry officials remind hikers to remain calm, avoid sudden movements, and carry out all food waste if encountering bears.",
       "source": "公視新聞 PTS"
     }
   ],
@@ -105,96 +105,96 @@
     {
       "id": "intl-1",
       "number": 1,
-      "title_zh": "以軍空襲黎巴嫩鎖定真主黨參謀長 首都貝魯特局勢驟然緊繃",
-      "title_en": "Israeli Air Strike Targets Top Hezbollah Military Commander in Lebanon",
-      "zh": "以色列軍方證實對黎巴嫩境內發動精準空襲，目標鎖定真主黨最高軍事指揮官，這也是以色列新政府上任以來最重大的軍事行動。與此同時，黎巴嫩真主黨支持者重返貝魯特國際機場阻斷聯外道路，引發外界對中東戰火升級的憂慮。",
-      "en": "The Israeli military confirmed conducting targeted air strikes deep inside Lebanon aimed at Hezbollah's top military chief, marking the most significant attack since the new Israeli cabinet took office. Concurrently, Hezbollah-linked protests resumed around Beirut's international airport, stoking fears of widespread regional escalation.",
-      "source": "BBC World, Axios, Reuters"
+      "title_zh": "川普表態拒簽國會高票通過之高階AI晶片出口管制法案",
+      "title_en": "Trump Vows Not to Sign Congressional AI Chip Export Control Bill",
+      "zh": "美國總統川普公開表示，他不會簽署國會一致通過的高階人工智慧晶片出口管制法案。川普認為該項法案缺乏必要性，且恐將進一步損害美中外交與經貿關係，引發科技與政界廣泛討論。",
+      "en": "U.S. President Donald Trump announced that he will refuse to sign a bill imposing tight export limits on AI chips, despite its unanimous passage in Congress. Trump argued the legislation is unnecessary and warned it would further damage relations with China.",
+      "source": "BBC Business"
     },
     {
       "id": "intl-2",
       "number": 2,
-      "title_zh": "俄烏耶誕停火僅維持48小時 俄軍發射飛彈再襲基輔釀死傷",
-      "title_en": "Russian Missiles Hit Kyiv Hours After Expiration of Holiday Ceasefire",
-      "zh": "俄羅斯與烏克蘭為期48小時的耶誕停火結束僅一小時，俄軍便對烏克蘭首都基輔發射多枚彈道飛彈。空襲造成平民死傷、多棟住宅毀損以及水電供暖中斷，烏克蘭總統澤倫斯基示警俄軍跨年前可能發動更大規模打擊。",
-      "en": "Just an hour after the conclusion of a 48-hour Christmas truce, Russian forces launched ballistic missiles targeting Kyiv, killing at least one person and injuring multiple civilians. The strikes damaged residential buildings and knocked out heating networks, leading Ukrainian President Volodymyr Zelensky to warn of further massive bombardments before New Year's Day.",
-      "source": "The Guardian World, BBC World, 公視新聞 PTS"
+      "title_zh": "烏克蘭首次動用自製彈道飛彈深入打擊俄羅斯境內設施",
+      "title_en": "Ukraine Launches First Strike on Russian Target with Domestic Missiles",
+      "zh": "烏克蘭總統澤倫斯基證實，烏軍首次使用完全自主研發製造的彈道飛彈，成功打擊俄羅斯境內的軍事工業目標。基輔當局稱此舉為國防工業自主化的重要里程碑，顯示其長程打擊能力顯著提升。",
+      "en": "Ukrainian President Volodymyr Zelensky confirmed that Ukrainian forces struck a military plant inside Russia using domestically developed ballistic missiles for the first time. Officials hailed the operation as a major milestone for Ukraine's defense industry.",
+      "source": "DW.com / CNN"
     },
     {
       "id": "intl-3",
       "number": 3,
-      "title_zh": "沙烏地攔截葉門胡塞飛彈 殘骸墜落首都利雅德釀2平民喪生",
-      "title_en": "Two Women Killed in Riyadh by Debris from Intercepted Houthi Missile",
-      "zh": "沙烏地阿拉伯防空部隊在首都利雅德上空成功攔截一枚由葉門胡塞武裝發射的彈道飛彈，但墜落的飛彈碎片不幸擊中民宅，造成兩名女性喪生。此一襲擊事件顯示葉門衝突再度外溢，波灣安全情勢再度拉起警報。",
-      "en": "Saudi air defense systems intercepted a ballistic missile launched by Yemen's Houthi militia over the capital city of Riyadh, but falling shrapnel struck a home, killing two women. The deadly incident underscores intensifying border crossfire and growing security concerns across the Arabian Peninsula.",
-      "source": "Reuters, CNN"
+      "title_zh": "塞爾維亞總統大選初步計票 學生運動學者賽契奇取得壓倒性勝利",
+      "title_en": "Student-Backed Saicic Set for Landslide Win in Serbian Presidential Vote",
+      "zh": "塞爾維亞舉行總統大選，根據獨立民調機構公布的初步開票結果，獲得學生抗爭運動背書的化學教授賽契奇囊括超過八成選票。本場選舉雖受到部分主要反對黨抵制，但賽契奇已先行宣布勝選。",
+      "en": "Preliminary results from pollsters show student-backed chemistry professor Radomir Saicic securing over 80 percent of the vote in Serbia's presidential election. Although boycotted by key opposition factions, the student movement has declared a landslide victory.",
+      "source": "BBC World / Reuters"
     },
     {
       "id": "intl-4",
       "number": 4,
-      "title_zh": "奈及利亞物資發放再度推擠踩踏 連續兩日慘釀逾40人喪生",
-      "title_en": "Back-to-Back Stampedes at Nigeria Charity Food Drives Leave Over 40 Dead",
-      "zh": "西非國家奈及利亞在耶誕慈善發放物資活動中接連發生兩起嚴重踩踏慘劇，造成至少40人不幸喪命，死者多為婦女。受到通貨膨脹高漲與經濟困境影響，大批飢餓民眾爭搶領取免費糧食，場面失控釀成悲劇。",
-      "en": "Over forty people, mostly women, have died in Nigeria following two consecutive crowd crushes at Christmas food distribution events. Severe cost-of-living hardships and soaring food inflation drove massive crowds to charitable handouts, resulting in tragic stampedes that overwhelmed event organizers.",
-      "source": "AP News, BBC World"
+      "title_zh": "美古局勢升溫川普稱迎解放契機 加勒比海各國表態願出面調解",
+      "title_en": "US-Cuba Tensions Escalate as Caribbean Nations Offer Mediation",
+      "zh": "因古巴發展無人機與飛彈引發美國不滿，美軍在周邊展開軍事演習，川普總統更公開宣稱出現解放古巴的良機。面對雙方緊張情勢急遽升高，多個加勒比海鄰國已主動表態願意出面擔任調停角色。",
+      "en": "Tensions between Washington and Havana escalated following U.S. military exercises, with President Trump publicly remarking on an opportunity to free Cuba over alleged drone developments. In response, several Caribbean nations have offered to mediate talks to prevent military escalation.",
+      "source": "The Guardian / NPR"
     },
     {
       "id": "intl-5",
       "number": 5,
-      "title_zh": "美軍艦現蹤古巴外海12公里 川普揚言評估軍事行動",
-      "title_en": "US Warship Spotted off Cuban Coast as Washington Evaluates Action",
-      "zh": "美古緊張局勢持續升溫，一艘美國軍艦在平安夜航行至距古巴海岸僅12公里的海域巡弋。美國總統川普表示未來數週將評估是否對古巴採取軍事施壓，古巴軍方則全面提升戒備，加勒比海周邊國家已開始撤離外交人員。",
-      "en": "Tensions between Washington and Havana reached a boiling point after a US warship was spotted operating just twelve kilometers off the Cuban coast over Christmas. President Donald Trump indicated his administration is evaluating potential actions against Cuba, prompting Havana to raise troop readiness while neighboring Caribbean nations withdrew diplomats.",
-      "source": "公視新聞 PTS"
+      "title_zh": "以色列對貝魯特周邊發動空襲 擊斃真主黨高階軍事指揮官",
+      "title_en": "Israel Kills Senior Hezbollah Commander in Airstrike Near Beirut",
+      "zh": "以色列軍方對黎巴嫩首都貝魯特南部發動精準空襲，擊斃真主黨重要軍事指揮官。這是以色列新任總理艾森科特上任以來最具指標性的打擊行動，真主黨隨後舉行大規模葬禮誓言反擊。",
+      "en": "The Israeli military conducted an airstrike south of Beirut, killing a high-ranking Hezbollah military commander. The strike marks the most significant operation against the group since Prime Minister Gadi Eisenkot took office, triggering vows of retaliation.",
+      "source": "Bloomberg / BBC World"
     },
     {
       "id": "intl-6",
       "number": 6,
-      "title_zh": "川普擬簽署新晶片出口管制法案 中國警告將衝擊全球經濟",
-      "title_en": "Trump Moves to Sign Strict Chip Export Curbs Amid Beijing Warnings",
-      "zh": "美國總統川普準備簽署最新的半導體與先進晶片出口管制法案，以防堵技術轉運並擴大對中AI優勢。中國商務部對此發出嚴正警告，指控美方泛化國安概念濫用禁令，將嚴重破壞全球半導體供應鏈穩定並引發經濟動盪。",
-      "en": "President Donald Trump is poised to sign strict semiconductor export control legislation designed to curb illicit shipments and preserve America's lead in artificial intelligence. Beijing warned that the measure weaponizes national security and risks disrupting the delicate balance of the global semiconductor supply chain.",
-      "source": "BBC, 經濟日報"
+      "title_zh": "蘇丹指控衣索比亞發動越境攻擊 雙方邊境衝突升高已召回大使",
+      "title_en": "Sudan Labels Ethiopia an Aggressor State Following Border Clashes",
+      "zh": "蘇丹政府正式將鄰國衣索比亞列為侵略國，指控準軍事武裝團體從衣國境內越境發動突襲，導致邊境城鎮數千居民逃難。蘇丹當局已宣布召回駐阿迪斯阿貝巴大使，國際社會呼籲各方克制。",
+      "en": "Sudan formally declared Ethiopia an aggressor state, alleging cross-border paramilitary assaults near Gallabat that forced thousands to flee. Khartoum has recalled its ambassador to Addis Ababa as international observers urge restraint along the volatile border.",
+      "source": "Al Jazeera / Reuters"
     },
     {
       "id": "intl-7",
       "number": 7,
-      "title_zh": "波哥哈蘭突襲查德軍營 造成56名官兵陣亡百餘人受傷",
-      "title_en": "Boko Haram Assault on Chadian Military Base Leaves 56 Soldiers Dead",
-      "zh": "非洲查德軍方證實，激進組織波哥哈蘭在鄰近尼日邊境的查德湖地區發動猛烈突襲，造成56名查德士兵身亡、近150人受傷。查德總統親自指揮反恐追擊，西非多國近期聖戰動亂再度死灰復燃引發國際關注。",
-      "en": "Chadian authorities reported that an assault by Boko Haram militants near the Niger border in the Lake Chad basin left 56 soldiers dead and nearly 150 wounded. Chad's military has launched counter-offensives across the border area amid an alarming resurgence of jihadist violence throughout West Africa.",
-      "source": "BBC World, Euronews"
+      "title_zh": "喀麥隆首都演唱會發生嚴重踩踏推擠 造成至少21人死亡",
+      "title_en": "At Least 21 Dead in Crowd Crush at Cameroon Stadium Concert",
+      "zh": "喀麥隆首都雅溫德一座體育場在舉辦饒舌歌手演唱會前，因數千名歌迷同時湧入狹窄入口而爆發嚴重踩踏事故。當地官員證實，事故已造成至少21人不幸罹難，另有超過30人受傷送醫。",
+      "en": "A catastrophic crowd crush occurred at a stadium entrance in Cameroon's capital, Yaounde, ahead of a concert by rapper Tiakola. Local authorities confirmed that at least 21 people were killed and over 30 injured as crowds surged through narrow gates.",
+      "source": "BBC World / The Guardian"
     },
     {
       "id": "intl-8",
       "number": 8,
-      "title_zh": "巴西南部安養中心聖誕節暗夜失火 奪走14名長者性命",
-      "title_en": "Christmas Day Retirement Home Fire Kills 14 in Southern Brazil",
-      "zh": "巴西南部聖卡塔琳娜州一所養老院在聖誕節當晚發生致命火警，火勢迅速蔓延整棟建築，造成至少14名高齡住民不幸喪生。消防隊員連夜搶救出多名受困老人與員工，當地警方正全力調查起火原因與逃生設施是否合格。",
-      "en": "A tragic fire swept through a senior retirement residence in southern Brazil's Santa Catarina state on Christmas night, killing at least 14 elderly residents. Firefighters managed to rescue several survivors from the blaze, as local investigators work to determine whether building safety regulations were breached.",
-      "source": "Reuters, BBC World"
+      "title_zh": "剛果民主共和國伊波拉疫情蔓延 累計確診突破1.4萬例",
+      "title_en": "DR Congo Ebola Outbreak Surpasses 14,000 Confirmed Cases",
+      "zh": "剛果民主共和國衛生部公布最新數據，自今年5月爆發伊波拉疫情以來，全國累計確診病例已突破1.4萬例，並導致7千餘人死亡。國際公衛組織正積極提供醫療物資與疫苗，全力遏止病毒擴散。",
+      "en": "The Democratic Republic of Congo reported that confirmed cases from its ongoing Ebola outbreak have topped 14,000, with over 7,000 deaths recorded since May. International public health agencies are scaling up vaccine deliveries to contain the disease.",
+      "source": "NPR World"
     },
     {
       "id": "intl-9",
       "number": 9,
-      "title_zh": "剛果民主共和國暴雨成災 首都金夏沙洪患釀115人死亡",
-      "title_en": "Torrential Flooding and Mudslides in DR Congo Capital Leave 115 Dead",
-      "zh": "受到極端暴雨侵襲，非洲剛果民主共和國首都金夏沙爆發大規模洪災與土石流，目前已確認奪走115條人命，並有多人失蹤。包括南美巴拉圭與厄瓜多近日也受聖嬰現象衝擊面臨歷史級水災，全球極端氣候災情頻傳。",
-      "en": "Torrential rain triggered devastating flash floods and landslides across Kinshasa, the capital of the Democratic Republic of Congo, claiming at least 115 lives and displacing thousands. Alongside severe floods in Ecuador and Paraguay, the disaster highlights the escalating toll of El Nino-linked extreme weather worldwide.",
-      "source": "公視新聞 PTS, Euronews"
+      "title_zh": "太空人完成長達6小時太空漫步 成功修復國際太空站故障幫浦",
+      "title_en": "Astronauts Complete Six-Hour Spacewalk to Repair ISS Cooling Pump",
+      "zh": "兩名太空人在國際太空站外完成了耗時超過6小時的艙外任務，順利檢修並排除冷卻系統幫浦的故障問題。這項關鍵修復確保了太空站各項科學儀器與生活模組在未來能維持穩定運轉。",
+      "en": "Two astronauts completed a grueling six-hour spacewalk outside the International Space Station to fix a malfunctioning cooling pump. NASA confirmed the critical repairs successfully restored normal operational thermal controls across the orbital laboratory.",
+      "source": "BBC World"
     },
     {
       "id": "intl-10",
       "number": 10,
-      "title_zh": "孟加拉流亡前總理哈希納預告返國 邊境小鎮抗議衝突升溫",
-      "title_en": "Tensions Surge in Bangladesh as Ousted Prime Minister Hasina Vows Return",
-      "zh": "遭到罷黜後流亡印度的孟加拉前總理哈希納重申即將返國，隨即引發國內政局劇烈動盪。支持與反對陣營在邊境城鎮爆發激烈對峙並設置路障，軍警全面提升維安層級，防範引爆新一輪大規模流血衝突。",
-      "en": "Political tensions are escalating rapidly in Bangladesh as ousted Prime Minister Sheikh Hasina reiterated plans to end her exile in India and return home. Border towns witnessed rival street protests and barricades, prompting security forces to deploy heavily to prevent deadly confrontations.",
-      "source": "Al Jazeera, BBC World"
+      "title_zh": "聖嬰現象加劇喜馬拉雅山區極端雨雪 引發雪崩與土石流警戒",
+      "title_en": "Record Himalayan Snow and Rain Raise Avalanche and Landslide Risks",
+      "zh": "喜馬拉雅山區近期降下罕見的破紀錄強降雪與暴雨，兩天內已造成至少12人喪生。氣象專家指出，異常降雨與聖嬰現象密切相關，相關單位已對周邊多個地區發布高度雪崩與土石流警戒。",
+      "en": "Record-breaking precipitation across the Himalayas has claimed at least 12 lives over the past 48 hours, prompting severe avalanche and landslide warnings. Scientists link the extreme weather to El Nino patterns affecting South Asian winter systems.",
+      "source": "BBC World / AP News"
     }
   ],
   "closing": {
-    "zh": "以上是今天的早安雙語新聞，感謝您的收聽。適逢強烈冷氣團來襲與收假車潮，提醒大家出門注意保暖與行車平安。祝您週日愉快，我們明天見！",
-    "en": "That concludes today's bilingual morning broadcast. As a cold front continues and holiday traffic peaks, stay warm and drive safely. Have a wonderful Sunday, and see you tomorrow morning."
+    "zh": "以上是今天2026年12月28日的雙語晨間新聞。上班上學請注意保暖與路況安全，祝您擁有充實美好的一週。我們明天同一時間再會！",
+    "en": "That concludes the Daily Bilingual Morning News Broadcast for Monday, December 28th, 2026. Stay warm, travel safely, and have a wonderful week ahead. Tune in again tomorrow!"
   }
 }
