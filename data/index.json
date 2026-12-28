@@ -1,16 +1,16 @@
 {
-  "latest": "2026-12-28",
-  "updated_at": "2026-12-27T22:17:35Z",
+  "latest": "2026-12-29",
+  "updated_at": "2026-12-28T22:17:46Z",
   "dates": [
     {
-      "date": "2026-12-28",
-      "weekday_zh": "星期一",
-      "weekday_en": "Monday",
+      "date": "2026-12-29",
+      "weekday_zh": "星期二",
+      "weekday_en": "Tuesday",
       "taiwan_count": 10,
       "international_count": 10,
-      "lead_zh": "台鐵新自強號柳營出軌 運安會發現軌道異物拖行痕跡",
-      "lead_en": "TRA Liuying Derailment: Investigators Find Foreign Object Drag Marks",
-      "generated_at": "2026-12-28T06:15:55+08:00"
+      "lead_zh": "11月景氣燈號續亮紅燈 創歷史最長連12紅紀錄",
+      "lead_en": "Taiwan Monitoring Indicator Stays Red for Record 12th Straight Month",
+      "generated_at": "2026-12-29T06:15:59+08:00"
     }
   ]
 }
