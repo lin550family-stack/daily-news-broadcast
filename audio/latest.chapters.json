@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-29",
-  "audio_url": "audio/2026-12-29.mp3",
-  "duration": 1368.548,
+  "date": "2026-12-30",
+  "audio_url": "audio/2026-12-30.mp3",
+  "duration": 1067.948,
   "zh_voice": "zh-TW-HsiaoChenNeural",
   "en_voice": "en-US-AriaNeural",
-  "generated_at": "2026-12-28T22:18:33Z",
+  "generated_at": "2026-12-29T22:18:45Z",
   "chapters": [
     {
       "index": 0,
@@ -14,10 +14,10 @@
       "section": "opening",
       "lang": "zh",
       "badge": "開場白 · 中文",
-      "title": "2026-12-29 星期二 晨間播報",
+      "title": "2026-12-30 星期三 晨間播報",
       "start": 0.0,
-      "end": 14.256,
-      "duration": 14.256
+      "end": 12.696,
+      "duration": 12.696
     },
     {
       "index": 1,
@@ -26,10 +26,10 @@
       "section": "opening",
       "lang": "en",
       "badge": "Opening · English",
-      "title": "2026-12-29 Tuesday Morning Briefing",
-      "start": 14.606,
-      "end": 29.006,
-      "duration": 14.4
+      "title": "2026-12-30 Wednesday Morning Briefing",
+      "start": 13.046,
+      "end": 27.182,
+      "duration": 14.136
     },
     {
       "index": 2,
@@ -39,8 +39,8 @@
       "lang": "zh",
       "badge": "台灣頭條導言",
       "title": "台灣 10 大頭條新聞",
-      "start": 29.706,
-      "end": 34.122,
+      "start": 27.882,
+      "end": 32.298,
       "duration": 4.416
     },
     {
@@ -51,8 +51,8 @@
       "lang": "en",
       "badge": "Taiwan Intro",
       "title": "Top 10 Taiwan Headlines",
-      "start": 34.472,
-      "end": 38.552,
+      "start": 32.648,
+      "end": 36.728,
       "duration": 4.08
     },
     {
@@ -62,10 +62,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #1 · 中文",
-      "title": "11月景氣燈號續亮紅燈 創歷史最長連12紅紀錄",
-      "start": 39.252,
-      "end": 68.58,
-      "duration": 29.328
+      "title": "台股強彈904點收復3萬8 外資大舉回補224億元",
+      "start": 37.428,
+      "end": 63.42,
+      "duration": 25.992
     },
     {
       "index": 5,
@@ -74,10 +74,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #1 · English",
-      "title": "Taiwan Monitoring Indicator Stays Red for Record 12th Straight Month",
-      "start": 68.93,
-      "end": 97.226,
-      "duration": 28.296
+      "title": "Taiwan Stock Index Surges 904 Points as Foreign Investors Buy In",
+      "start": 63.77,
+      "end": 91.466,
+      "duration": 27.696
     },
     {
       "index": 6,
@@ -86,10 +86,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #2 · 中文",
-      "title": "0至18歲兒少成長津貼元旦上路 每月發放5000元",
-      "start": 97.926,
-      "end": 127.614,
-      "duration": 29.688
+      "title": "跨年夜強烈冷氣團南下 低溫下探11度連凍三天",
+      "start": 92.166,
+      "end": 116.382,
+      "duration": 24.216
     },
     {
       "index": 7,
@@ -98,10 +98,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #2 · English",
-      "title": "New Youth Allowance of NT$5,000 Monthly Launches on New Year's Day",
-      "start": 127.964,
-      "end": 161.996,
-      "duration": 34.032
+      "title": "Strong Cold Air Mass to Hit Taiwan Over New Year Holiday",
+      "start": 116.732,
+      "end": 139.148,
+      "duration": 22.416
     },
     {
       "index": 8,
@@ -110,10 +110,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #3 · 中文",
-      "title": "跨年夜冷氣團接力報到 周末低溫下探9度",
-      "start": 162.696,
-      "end": 189.456,
-      "duration": 26.76
+      "title": "數發部MyData遭AI攻擊 45萬筆戶籍資料外流",
+      "start": 139.848,
+      "end": 164.112,
+      "duration": 24.264
     },
     {
       "index": 9,
@@ -122,10 +122,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #3 · English",
-      "title": "Cold Air Surge Arrives for New Year's Eve with Weekend Lows of 9 Degrees",
-      "start": 189.806,
-      "end": 216.014,
-      "duration": 26.208
+      "title": "Digital Ministry MyData Platform Hit by AI Hack, Leaking 450,000 Records",
+      "start": 164.462,
+      "end": 191.462,
+      "duration": 27.0
     },
     {
       "index": 10,
@@ -134,10 +134,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #4 · 中文",
-      "title": "美眾議員金映玉訪台 接受總統頒授大綬景星勳章",
-      "start": 216.714,
-      "end": 246.042,
-      "duration": 29.328
+      "title": "桃機雙航廈行李大塞車 旅客苦等逾兩小時惹怨",
+      "start": 192.162,
+      "end": 216.21,
+      "duration": 24.048
     },
     {
       "index": 11,
@@ -146,10 +146,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #4 · English",
-      "title": "US Representative Young Kim Visits Taiwan to Receive Grand Cordon Medal",
-      "start": 246.392,
-      "end": 278.504,
-      "duration": 32.112
+      "title": "Taoyuan Airport Plagued by Severe Luggage Delays Due to Labor Shortage",
+      "start": 216.56,
+      "end": 240.008,
+      "duration": 23.448
     },
     {
       "index": 12,
@@ -158,10 +158,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #5 · 中文",
-      "title": "一週5家科技廠通報資安事件 數發部全力調查防範",
-      "start": 279.204,
-      "end": 310.332,
-      "duration": 31.128
+      "title": "美新版晶片法案下月生效 經濟部評估對台衝擊可控",
+      "start": 240.708,
+      "end": 265.332,
+      "duration": 24.624
     },
     {
       "index": 13,
@@ -170,10 +170,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #5 · English",
-      "title": "Five Tech Firms Hit by Cyber Incidents in a Week as Cyber Agency Probes",
-      "start": 310.682,
-      "end": 344.378,
-      "duration": 33.696
+      "title": "US Chip Export Rules to Take Effect; Economic Ministry Deems Impact Manageable",
+      "start": 265.682,
+      "end": 293.114,
+      "duration": 27.432
     },
     {
       "index": 14,
@@ -182,10 +182,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #6 · 中文",
-      "title": "台南七股光電弊案一審宣判 陳凱凌與古盛煇遭判刑",
-      "start": 345.078,
-      "end": 379.47,
-      "duration": 34.392
+      "title": "類流感單週就醫飆8.8萬人次 疾管署放寬疫苗接種對象",
+      "start": 293.814,
+      "end": 317.43,
+      "duration": 23.616
     },
     {
       "index": 15,
@@ -194,10 +194,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #6 · English",
-      "title": "Former Tainan Official and Solar Firm Chief Sentenced in Solar Scam Case",
-      "start": 379.82,
-      "end": 412.292,
-      "duration": 32.472
+      "title": "Flu Cases Surge Ahead of New Year; Taiwan CDC Expands Vaccine Eligibility",
+      "start": 317.78,
+      "end": 342.332,
+      "duration": 24.552
     },
     {
       "index": 16,
@@ -206,10 +206,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #7 · 中文",
-      "title": "駕照管理新制12月31日上路 路考新增無號誌路口",
-      "start": 412.992,
-      "end": 444.984,
-      "duration": 31.992
+      "title": "中華郵政推無人機送信 明年元月中旬嘉投山區試辦",
+      "start": 343.032,
+      "end": 366.456,
+      "duration": 23.424
     },
     {
       "index": 17,
@@ -218,10 +218,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #7 · English",
-      "title": "Driver's License Reforms Take Effect Dec. 31 Adding Unsignalized Crossings",
-      "start": 445.334,
-      "end": 482.534,
-      "duration": 37.2
+      "title": "Chunghwa Post to Trial Drone Mail Delivery in Mountain Areas Next Month",
+      "start": 366.806,
+      "end": 388.886,
+      "duration": 22.08
     },
     {
       "index": 18,
@@ -230,10 +230,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #8 · 中文",
-      "title": "詐團冒名黃仁勳跨國行騙 15人受害財損高達9.3億",
-      "start": 483.234,
-      "end": 516.57,
-      "duration": 33.336
+      "title": "少子化海嘯蔓延高教 全台63個碩博士班註冊率掛零",
+      "start": 389.586,
+      "end": 414.474,
+      "duration": 24.888
     },
     {
       "index": 19,
@@ -242,10 +242,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #8 · English",
-      "title": "Cross-Border Fraud Ring Impersonating Jensen Huang Scams NT$930M",
-      "start": 516.92,
-      "end": 551.144,
-      "duration": 34.224
+      "title": "Demographic Decline Hits Higher Education as 63 Graduate Programs See Zero Enrollment",
+      "start": 414.824,
+      "end": 441.416,
+      "duration": 26.592
     },
     {
       "index": 20,
@@ -254,10 +254,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #9 · 中文",
-      "title": "立委鄭正鈐辦公室遭檢調搜索 本人配合偵訊釐清案情",
-      "start": 551.844,
-      "end": 583.332,
-      "duration": 31.488
+      "title": "全國全面禁止廚餘養豬倒數 環境部祭出設備補助補貼",
+      "start": 442.116,
+      "end": 466.116,
+      "duration": 24.0
     },
     {
       "index": 21,
@@ -266,10 +266,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #9 · English",
-      "title": "Prosecutors Search Lawmaker Cheng Cheng-chien's Office and Residence",
-      "start": 583.682,
-      "end": 614.042,
-      "duration": 30.36
+      "title": "Ban on Feeding Food Waste to Pigs Nears as Environment Ministry Offers Subsidies",
+      "start": 466.466,
+      "end": 492.098,
+      "duration": 25.632
     },
     {
       "index": 22,
@@ -278,10 +278,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #10 · 中文",
-      "title": "水試所跨國合作解密歐洲鰻研究 有望掌握台灣鰻苗分布",
-      "start": 614.742,
-      "end": 646.518,
-      "duration": 31.776
+      "title": "AirPods Pro 3韌體更新傳異常 頻繁下載恐塞爆手機容量",
+      "start": 492.798,
+      "end": 517.446,
+      "duration": 24.648
     },
     {
       "index": 23,
@@ -290,10 +290,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #10 · English",
-      "title": "Fisheries Agency Decodes Eel Migration to Enhance Taiwan Glass Eel Stock",
-      "start": 646.868,
-      "end": 681.452,
-      "duration": 34.584
+      "title": "AirPods Pro 3 Firmware Bug Triggers Repeated Downloads, Consuming iPhone Storage",
+      "start": 517.796,
+      "end": 543.764,
+      "duration": 25.968
     },
     {
       "index": 24,
@@ -303,8 +303,8 @@
       "lang": "zh",
       "badge": "國際頭條導言",
       "title": "國際 10 大頭條新聞",
-      "start": 682.152,
-      "end": 686.544,
+      "start": 544.464,
+      "end": 548.856,
       "duration": 4.392
     },
     {
@@ -315,8 +315,8 @@
       "lang": "en",
       "badge": "World Intro",
       "title": "Top 10 International Headlines",
-      "start": 686.894,
-      "end": 691.478,
+      "start": 549.206,
+      "end": 553.79,
       "duration": 4.584
     },
     {
@@ -326,10 +326,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #1 · 中文",
-      "title": "美軍空襲哈瓦那軍事設施 川普稱精準摧毀古巴無人機庫",
-      "start": 692.178,
-      "end": 726.522,
-      "duration": 34.344
+      "title": "美軍突襲古巴軍事港口 聯合國安理會與多國譴責違法",
+      "start": 554.49,
+      "end": 578.346,
+      "duration": 23.856
     },
     {
       "index": 27,
@@ -338,10 +338,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #1 · English",
-      "title": "US Launches Air Strikes on Havana as Cuba Sever Diplomatic Ties",
-      "start": 726.872,
-      "end": 759.512,
-      "duration": 32.64
+      "title": "UN Security Council and Global Leaders Condemn US Strikes on Cuban Port",
+      "start": 578.696,
+      "end": 605.312,
+      "duration": 26.616
     },
     {
       "index": 28,
@@ -350,10 +350,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #2 · 中文",
-      "title": "俄羅斯在擬定停火前突襲烏克蘭 釀4人喪生引發大規模停電",
-      "start": 760.212,
-      "end": 791.676,
-      "duration": 31.464
+      "title": "俄烏達成跨年假期停火協議 雙方將互換1400名戰俘",
+      "start": 606.012,
+      "end": 630.396,
+      "duration": 24.384
     },
     {
       "index": 29,
@@ -362,10 +362,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #2 · English",
-      "title": "Russian Strikes Hit Ukraine Ahead of Ceasefire Killing Four and Causing Blackouts",
-      "start": 792.026,
-      "end": 822.17,
-      "duration": 30.144
+      "title": "Russia and Ukraine Agree on New Year Truce and Exchange of 1,400 POWs",
+      "start": 630.746,
+      "end": 656.93,
+      "duration": 26.184
     },
     {
       "index": 30,
@@ -374,10 +374,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #3 · 中文",
-      "title": "普丁承認俄巡弋飛彈誤入芬蘭領空 歸咎技術故障並致歉",
-      "start": 822.87,
-      "end": 853.062,
-      "duration": 30.192
+      "title": "俄飛彈罕見侵犯芬蘭領空 普丁致電芬蘭總統道歉稱故障",
+      "start": 657.63,
+      "end": 682.518,
+      "duration": 24.888
     },
     {
       "index": 31,
@@ -386,10 +386,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #3 · English",
-      "title": "Putin Admits Cruise Missile Incursion into Finnish Airspace Due to Fault",
-      "start": 853.412,
-      "end": 882.188,
-      "duration": 28.776
+      "title": "Putin Apologizes to Finnish President After Russian Missile Enters Airspace",
+      "start": 682.868,
+      "end": 707.588,
+      "duration": 24.72
     },
     {
       "index": 32,
@@ -398,10 +398,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #4 · 中文",
-      "title": "斯洛伐克總理費科罕見訪莫斯科 會晤普丁呼籲全面停火",
-      "start": 882.888,
-      "end": 913.824,
-      "duration": 30.936
+      "title": "加薩衝突死亡人數突破7萬5千人 國際人道危機持續惡化",
+      "start": 708.288,
+      "end": 731.88,
+      "duration": 23.592
     },
     {
       "index": 33,
@@ -410,10 +410,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #4 · English",
-      "title": "Slovak PM Fico Meets Putin in Moscow in Rare Visit by EU Leader",
-      "start": 914.174,
-      "end": 944.894,
-      "duration": 30.72
+      "title": "Gaza Death Toll Surpasses 75,000 as Humanitarian Crisis Deepens",
+      "start": 732.23,
+      "end": 755.63,
+      "duration": 23.4
     },
     {
       "index": 34,
@@ -422,10 +422,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #5 · 中文",
-      "title": "日本相模原19死安養院慘案 主謀植松聖等2名死刑犯伏法",
-      "start": 945.594,
-      "end": 976.194,
-      "duration": 30.6
+      "title": "蒙古迎立11歲男童為最高宗教領袖 引發北京強烈關切",
+      "start": 756.33,
+      "end": 779.946,
+      "duration": 23.616
     },
     {
       "index": 35,
@@ -434,10 +434,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #5 · English",
-      "title": "Japan Executes Sagamihara Mass Killer and Another Death Row Inmate",
-      "start": 976.544,
-      "end": 1010.312,
-      "duration": 33.768
+      "title": "Mongolia Enthrones 11-Year-Old Spiritual Leader, Drawing Chinese Criticism",
+      "start": 780.296,
+      "end": 801.632,
+      "duration": 21.336
     },
     {
       "index": 36,
@@ -446,10 +446,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #6 · 中文",
-      "title": "新加坡起訴Megaspeed等7家企業 涉非法轉運輝達晶片伺服器",
-      "start": 1011.012,
-      "end": 1043.124,
-      "duration": 32.112
+      "title": "太空人完成三次艙外活動 成功修復國際太空站冷卻系統",
+      "start": 802.332,
+      "end": 825.78,
+      "duration": 23.448
     },
     {
       "index": 37,
@@ -458,10 +458,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #6 · English",
-      "title": "Singapore Charges Megaspeed and Seven Firms Over Illegal Nvidia Chip Exports",
-      "start": 1043.474,
-      "end": 1078.274,
-      "duration": 34.8
+      "title": "Astronauts Restore ISS Cooling System During Final Spacewalk",
+      "start": 826.13,
+      "end": 848.834,
+      "duration": 22.704
     },
     {
       "index": 38,
@@ -470,10 +470,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #7 · 中文",
-      "title": "加薩走廊死亡人數突破7萬5千人 聯合國重申人道危機嚴峻",
-      "start": 1078.974,
-      "end": 1111.014,
-      "duration": 32.04
+      "title": "冬季暴風雪肆虐美國東北部 釀4人罹難多處停電淹水",
+      "start": 849.534,
+      "end": 872.934,
+      "duration": 23.4
     },
     {
       "index": 39,
@@ -482,10 +482,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #7 · English",
-      "title": "Gaza Death Toll Surpasses 75,000 as Humanitarian Crisis Deepens",
-      "start": 1111.364,
-      "end": 1141.964,
-      "duration": 30.6
+      "title": "Severe Winter Storms Batter US Northeast, Killing Four and Flooding Roads",
+      "start": 873.284,
+      "end": 895.46,
+      "duration": 22.176
     },
     {
       "index": 40,
@@ -494,10 +494,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #8 · 中文",
-      "title": "孟加拉前總理哈希納返國受阻 矢言將繼續爭取終結流亡",
-      "start": 1142.664,
-      "end": 1173.912,
-      "duration": 31.248
+      "title": "德國勒沃庫森公寓驚傳爆炸倒塌 釀2死多人失蹤搜救中",
+      "start": 896.16,
+      "end": 920.256,
+      "duration": 24.096
     },
     {
       "index": 41,
@@ -506,10 +506,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #8 · English",
-      "title": "Ousted Bangladesh PM Sheikh Hasina Blocked from Returning Home",
-      "start": 1174.262,
-      "end": 1202.486,
-      "duration": 28.224
+      "title": "Deadly Apartment Explosion and Collapse in Leverkusen, Germany Leaves Two Dead",
+      "start": 920.606,
+      "end": 943.358,
+      "duration": 22.752
     },
     {
       "index": 42,
@@ -518,10 +518,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #9 · 中文",
-      "title": "極端暴雪襲擊喀什米爾釀9死 日本北海道零下32度航班大亂",
-      "start": 1203.186,
-      "end": 1234.722,
-      "duration": 31.536
+      "title": "澳洲新銳作家奪8項文學獎 爆出全用生成式AI寫作爭議",
+      "start": 944.058,
+      "end": 968.586,
+      "duration": 24.528
     },
     {
       "index": 43,
@@ -530,10 +530,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #9 · English",
-      "title": "Extreme Snowfall Kills Nine in Kashmir as Arctic Blast Paralyzes Northern Japan",
-      "start": 1235.072,
-      "end": 1269.104,
-      "duration": 34.032
+      "title": "Australian Debut Author Accused of Using Generative AI to Win Literary Prizes",
+      "start": 968.936,
+      "end": 992.672,
+      "duration": 23.736
     },
     {
       "index": 44,
@@ -542,10 +542,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #10 · 中文",
-      "title": "醫學新發現：例行眼科檢查可及早篩檢GLP-1減重藥視力風險",
-      "start": 1269.804,
-      "end": 1302.324,
-      "duration": 32.52
+      "title": "夏威夷基拉韋厄火山兩年內第59次噴發 創下歷史新紀錄",
+      "start": 993.372,
+      "end": 1018.836,
+      "duration": 25.464
     },
     {
       "index": 45,
@@ -554,10 +554,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #10 · English",
-      "title": "Eye Exams May Detect Rare Vision Risks Linked to GLP-1 Weight-Loss Drugs",
-      "start": 1302.674,
-      "end": 1336.178,
-      "duration": 33.504
+      "title": "Hawaii's Kilauea Volcano Records 59th Eruption Since 2024",
+      "start": 1019.186,
+      "end": 1044.578,
+      "duration": 25.392
     },
     {
       "index": 46,
@@ -567,9 +567,9 @@
       "lang": "zh",
       "badge": "結語 · 中文",
       "title": "今日新聞播報結語",
-      "start": 1336.878,
-      "end": 1351.518,
-      "duration": 14.64
+      "start": 1045.278,
+      "end": 1056.894,
+      "duration": 11.616
     },
     {
       "index": 47,
@@ -579,9 +579,9 @@
       "lang": "en",
       "badge": "Closing · English",
       "title": "Broadcast Sign-Off",
-      "start": 1351.868,
-      "end": 1368.548,
-      "duration": 16.68
+      "start": 1057.244,
+      "end": 1067.948,
+      "duration": 10.704
     }
   ]
 }

@@ -1,200 +1,200 @@
 {
   "version": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "timezone": "Asia/Taipei",
-  "generated_at": "2026-12-29T06:15:59+08:00",
-  "weekday_zh": "星期二",
-  "weekday_en": "Tuesday",
+  "generated_at": "2026-12-30T06:15:48+08:00",
+  "weekday_zh": "星期三",
+  "weekday_en": "Wednesday",
   "opening": {
-    "zh": "早安，今天是2026年12月29日星期二。歡迎收聽今天清晨的台英雙語晨間新聞，帶您用最清晰的視野，掌握台灣與全球的核心脈動。",
-    "en": "Good morning. Today is Tuesday, December 29th, 2026. Welcome to Taiwan's Daily Bilingual Morning News Broadcast, bringing you the essential local and international stories to start your day."
+    "zh": "早安，歡迎收聽今天的新聞早報，今天是2026年12月30日星期三。為您整理過去24小時台灣與全球的重要焦點。",
+    "en": "Good morning. Welcome to your daily bilingual morning news broadcast for Wednesday, December 30, 2026. Here are the top stories from Taiwan and around the globe over the past 24 hours."
   },
   "taiwan": [
     {
       "id": "tw-1",
       "number": 1,
-      "title_zh": "11月景氣燈號續亮紅燈 創歷史最長連12紅紀錄",
-      "title_en": "Taiwan Monitoring Indicator Stays Red for Record 12th Straight Month",
-      "zh": "國家發展委員會公布11月景氣對策信號，燈號續呈代表景氣熱絡的紅燈，寫下連續第12顆紅燈的歷史最長紀錄。受惠於全球人工智慧與高效能運算需求維持強勁，帶動出口與生產動能，不過國發會也提醒，明年全球經濟成長可能逐步趨向溫和。",
-      "en": "Taiwan's National Development Council reported that the November economic monitoring indicator remained in the red boom territory for a record-breaking 12th consecutive month. The sustained momentum has been driven by resilient global demand for artificial intelligence and high-performance computing, though officials anticipate economic growth will moderate into the coming year.",
+      "title_zh": "台股強彈904點收復3萬8 外資大舉回補224億元",
+      "title_en": "Taiwan Stock Index Surges 904 Points as Foreign Investors Buy In",
+      "zh": "台股在人工智慧與光通訊族群領軍反攻下，強勢上漲904點，終場收在38774點。外資終止觀望大舉買超224億元，帶動相關電子類股集體走揚，市場信心顯著回溫。",
+      "en": "Taiwan shares surged 904 points to close at 38,774, driven by a strong rebound in artificial intelligence and optical communication stocks. Foreign institutional investors poured 22.4 billion New Taiwan dollars into the market, significantly bolstering market sentiment.",
       "source": "Yahoo股市"
     },
     {
       "id": "tw-2",
       "number": 2,
-      "title_zh": "0至18歲兒少成長津貼元旦上路 每月發放5000元",
-      "title_en": "New Youth Allowance of NT$5,000 Monthly Launches on New Year's Day",
-      "zh": "衛福部公布多項明年元旦起推行的新制，其中最受關注的0至18歲兒少成長津貼，每人每月補助5000元，預估全台將有超過306萬名兒少受惠。行政院預計於本週四院會公布申請細節，兒少團體也呼籲政府應同步加強理財教育與防詐宣導。",
-      "en": "Taiwan's Ministry of Health and Welfare announced several new livelihood policies taking effect on New Year's Day, highlighted by a child and youth growth subsidy providing 5,000 New Taiwan dollars monthly per person aged 0 to 18. An estimated 3.06 million youths are expected to benefit, with administrative details scheduled for release this Thursday as child advocacy groups urge accompanying financial literacy measures.",
-      "source": "公視新聞 PTS"
+      "title_zh": "跨年夜強烈冷氣團南下 低溫下探11度連凍三天",
+      "title_en": "Strong Cold Air Mass to Hit Taiwan Over New Year Holiday",
+      "zh": "氣象署提醒，跨年夜將有一波強烈冷氣團南下，北台灣氣溫將一路下滑，低溫恐下探11至12度。這波濕冷天氣將涵蓋整個元旦三天連假，提醒出遊或參加跨年活動的民眾務必加強保暖。",
+      "en": "Taiwan's weather bureau warns that a strong cold air mass will arrive on New Year's Eve, sending temperatures across northern Taiwan plunging to around 11 degrees Celsius. The chilly conditions will blanket the three-day holiday weekend, and revelers are urged to bundle up.",
+      "source": "聯合新聞網"
     },
     {
       "id": "tw-3",
       "number": 3,
-      "title_zh": "跨年夜冷氣團接力報到 周末低溫下探9度",
-      "title_en": "Cold Air Surge Arrives for New Year's Eve with Weekend Lows of 9 Degrees",
-      "zh": "氣象署提醒，今天起各地水氣增多且降雨機率提高，跨年夜將有另一波大陸冷氣團南下，全台氣溫顯著下滑。這波冷空氣預計在週末達到最強，中部以北沿海空曠地區低溫可能下探攝氏9度，民眾外出迎接新年務必做好防寒保暖。",
-      "en": "Taiwan's Central Weather Administration reports increasing rain chances today across the island, followed by a continental cold air surge arriving on New Year's Eve. Temperatures are forecast to drop sharply over the holiday weekend, with lows in northern and central open coastal areas potentially dipping to 9 degrees Celsius.",
-      "source": "UDN"
+      "title_zh": "數發部MyData遭AI攻擊 45萬筆戶籍資料外流",
+      "title_en": "Digital Ministry MyData Platform Hit by AI Hack, Leaking 450,000 Records",
+      "zh": "數位發展部證實，個人化資料自主運用MyData平台遭到駭客利用人工智慧工具攻擊，造成多達45萬戶家庭的戶籍謄本外洩。數發部已出面公開致歉，並全面強化身分驗證機制以防堵漏洞。",
+      "en": "The Ministry of Digital Affairs confirmed that its MyData personal data platform was breached by hackers using artificial intelligence tools, exposing household registration records of 450,000 families. The ministry publicly apologized and immediately upgraded authentication protocols.",
+      "source": "公視新聞"
     },
     {
       "id": "tw-4",
       "number": 4,
-      "title_zh": "美眾議員金映玉訪台 接受總統頒授大綬景星勳章",
-      "title_en": "US Representative Young Kim Visits Taiwan to Receive Grand Cordon Medal",
-      "zh": "美國聯邦眾議員金映玉率團抵達台灣訪問，訪台期間將晉見賴清德總統，並由總統親自頒授大綬景星勳章，以表彰她長期對深化台美友好關係及區域安全合作的堅定貢獻。外交部對金映玉的到訪表達誠摯歡迎，期盼持續推進台美雙邊經貿與防衛交流。",
-      "en": "United States Representative Young Kim has arrived in Taiwan for a diplomatic visit, during which President Lai Ching-te will confer upon her the Order of Brilliant Star with Grand Cordon in recognition of her steadfast contributions to bilateral relations. Taiwan's Ministry of Foreign Affairs warmly welcomed the delegation, expressing optimism for further deepening trade, security, and diplomatic partnerships.",
-      "source": "中央社 CNA"
+      "title_zh": "桃機雙航廈行李大塞車 旅客苦等逾兩小時惹怨",
+      "title_en": "Taoyuan Airport Plagued by Severe Luggage Delays Due to Labor Shortage",
+      "zh": "桃園國際機場兩座航廈日前發生嚴重的行李提領延誤，大批抵台旅客在轉盤前苦等超過兩小時。機場公司證實是地勤人力調度不足所致，將邀集航空公司及地勤業者全面檢討作業流程。",
+      "en": "Taoyuan International Airport experienced severe baggage claim delays across both terminals, leaving inbound passengers stranded at carousels for over two hours. Airport authorities acknowledged ground handling staff shortages and pledged a thorough operational review.",
+      "source": "Yahoo新聞"
     },
     {
       "id": "tw-5",
       "number": 5,
-      "title_zh": "一週5家科技廠通報資安事件 數發部全力調查防範",
-      "title_en": "Five Tech Firms Hit by Cyber Incidents in a Week as Cyber Agency Probes",
-      "zh": "記憶體大廠華邦電發布重大訊息，證實部分資訊系統遭到不明人士存取，使台灣科技業在過去一週內已有5家上市櫃公司通報資安事件。數位發展部資安署表示，台灣關鍵供應鏈一直是國際駭客的高風險目標，目前已介入掌握各案狀況，並全面協助業者補強資安防禦。",
-      "en": "Memory chip manufacturer Winbond Electronics confirmed unauthorized access to parts of its internal IT network, marking the fifth listed Taiwanese tech firm to report a cyber incident within a single week. Taiwan's Administration for Cyber Security stated that key global supply chain nodes remain primary targets for malicious actors, adding that officials are actively investigating and assisting companies to harden their defenses.",
-      "source": "公視新聞 PTS"
+      "title_zh": "美新版晶片法案下月生效 經濟部評估對台衝擊可控",
+      "title_en": "US Chip Export Rules to Take Effect; Economic Ministry Deems Impact Manageable",
+      "zh": "針對美國即將於明年一月生效的新一波晶片管制法案，經濟部長龔明鑫表示，對台灣人工智慧與半導體供應鏈的影響仍在可控範圍。此外，中研院預估台灣今年經濟成長率可達百分之13.62。",
+      "en": "Addressing upcoming US semiconductor export controls taking effect in January, Economic Affairs Minister Kung Ming-hsin stated that the impact on Taiwan's AI supply chain remains manageable. Academia Sinica also projected Taiwan's economic growth to reach 13.62 percent this year.",
+      "source": "公視新聞"
     },
     {
       "id": "tw-6",
       "number": 6,
-      "title_zh": "台南七股光電弊案一審宣判 陳凱凌與古盛煇遭判刑",
-      "title_en": "Former Tainan Official and Solar Firm Chief Sentenced in Solar Scam Case",
-      "zh": "針對力暘集團涉嫌規避小二甲農地禁令的台南七股光電弊案，台南地方法院一審宣判，前台南市經發局長陳凱凌遭判處有期徒刑5年10個月，力暘集團總裁古盛煇獲刑4年6個月，前能源署組長林文信則獲判無罪，全案仍可上訴。檢方起訴指控涉案官員與業者合謀放水74處案場違法過關。",
-      "en": "The Tainan District Court handed down first-instance verdicts in the Qigu solar farm corruption scandal involving the Li-Yang Group, sentencing former Tainan Economic Development Bureau chief Chen Kai-ling to five years and ten months in prison. Group chairman Gu Sheng-hui received a four-and-a-half-year sentence for illegally circumventing farmland restrictions, while a former energy official was acquitted, with all rulings eligible for appeal.",
-      "source": "公視新聞 PTS"
+      "title_zh": "類流感單週就醫飆8.8萬人次 疾管署放寬疫苗接種對象",
+      "title_en": "Flu Cases Surge Ahead of New Year; Taiwan CDC Expands Vaccine Eligibility",
+      "zh": "疾管署示警，上週全台類流感門急診突破8.8萬人次，跨年後疫情恐將進一步攀升並在春節達到高峰。為提升群體免疫力，疾管署已宣布放寬加強型流感疫苗的接種對象。",
+      "en": "The Centers for Disease Control reported over 88,000 flu-like outpatient and emergency visits last week, warning that infections could peak around the Lunar New Year. To build community immunity, authorities have relaxed eligibility rules for enhanced flu vaccines.",
+      "source": "公視新聞"
     },
     {
       "id": "tw-7",
       "number": 7,
-      "title_zh": "駕照管理新制12月31日上路 路考新增無號誌路口",
-      "title_en": "Driver's License Reforms Take Effect Dec. 31 Adding Unsignalized Crossings",
-      "zh": "交通部公路局宣布多項駕駛人管理加嚴措施將於12月31日起上路，未來小型車實際路考將強制納入無號誌路口項目，若未依規定停讓減速將直接扣32分淘汰。此外，滿75歲以上且曾違規肇事的駕駛人，必須自費完成2小時的再教育駕駛訓練才能換發駕照。",
-      "en": "Taiwan's Highway Bureau announced that tightened driver licensing regulations will take effect on December 31st, requiring small-vehicle road driving tests to evaluate unsignalized intersections where failing to yield or decelerate will result in an immediate disqualifying 32-point penalty. In addition, drivers aged 75 and above who were involved in traffic violations or accidents must now self-fund two hours of remedial retraining to renew their licenses.",
-      "source": "公視新聞 PTS"
+      "title_zh": "中華郵政推無人機送信 明年元月中旬嘉投山區試辦",
+      "title_en": "Chunghwa Post to Trial Drone Mail Delivery in Mountain Areas Next Month",
+      "zh": "中華郵政宣布已採購無人機隊，最快將於明年一月中旬在嘉義與南投偏遠山區試辦投遞業務。原本需耗費一百分鐘的崎嶇山路配送，未來運用無人機可望大幅縮短至三十分鐘以內。",
+      "en": "Chunghwa Post announced plans to trial drone mail delivery in remote mountainous areas of Chiayi and Nantou starting in mid-January. The initiative aims to cut delivery times along difficult mountain routes from 100 minutes down to just 30 minutes.",
+      "source": "公視新聞"
     },
     {
       "id": "tw-8",
       "number": 8,
-      "title_zh": "詐團冒名黃仁勳跨國行騙 15人受害財損高達9.3億",
-      "title_en": "Cross-Border Fraud Ring Impersonating Jensen Huang Scams NT$930M",
-      "zh": "刑事局偵破一起冒名輝達執行長黃仁勳的跨國假投資詐騙案，詐團專門鎖定海外華人誘騙投資，並派遣台灣籍車手前往海外面交取款，共計造成15名受害人損失高達9億3000萬元。警方根據被害人提供的收款單據指紋循線追查，已在台陸續逮捕18名涉案車手與水房成員移送法辦。",
-      "en": "Taiwan's Criminal Investigation Bureau busted a transnational investment fraud ring that impersonated Nvidia CEO Jensen Huang, duping 15 overseas Chinese victims out of 930 million New Taiwan dollars. Investigators traced physical receipt fingerprints left during overseas face-to-face cash collections, successfully arresting 18 couriers and money-laundering operatives across Taiwan.",
-      "source": "公視新聞 PTS"
+      "title_zh": "少子化海嘯蔓延高教 全台63個碩博士班註冊率掛零",
+      "title_en": "Demographic Decline Hits Higher Education as 63 Graduate Programs See Zero Enrollment",
+      "zh": "教育部公布最新大專校院新生註冊率，受少子女化衝擊，全台有多達63個公私立碩博士班完全無人註冊。此外，日間部學士班亦有3所學校註冊率跌破六成，高教生源危機持續擴大。",
+      "en": "Taiwan's Ministry of Education released its latest university enrollment figures, revealing that 63 public and private master's and doctoral programs enrolled zero students. In addition, undergraduate enrollment fell below 60 percent at three institutions amid a shrinking youth population.",
+      "source": "公視新聞"
     },
     {
       "id": "tw-9",
       "number": 9,
-      "title_zh": "立委鄭正鈐辦公室遭檢調搜索 本人配合偵訊釐清案情",
-      "title_en": "Prosecutors Search Lawmaker Cheng Cheng-chien's Office and Residence",
-      "zh": "國民黨立委鄭正鈐位於立法院的研究室及新竹地方服務處，昨天上午遭到檢調單位同步搜索。立法院證實檢方依法通知後派員陪同執行，鄭正鈐下午照常出席立法院質詢，面對媒體追問僅表示對具體細節尚不清楚，質詢結束後會主動前往調查站接受偵訊說明。",
-      "en": "Prosecutors and investigators conducted coordinated searches yesterday morning at the legislative offices and local service center of Kuomintang lawmaker Cheng Cheng-chien. The Legislative Yuan confirmed it cooperated following official judicial notice, while Cheng, after attending committee hearings, stated he would fully cooperate with questioning at the investigation station to clarify the matter.",
-      "source": "公視新聞 PTS"
+      "title_zh": "全國全面禁止廚餘養豬倒數 環境部祭出設備補助補貼",
+      "title_en": "Ban on Feeding Food Waste to Pigs Nears as Environment Ministry Offers Subsidies",
+      "zh": "距離全國全面禁止廚餘養豬僅剩數天，環境部宣布補助產生較大量廚餘的餐飲業者添購處理機。同時，政府也對送交再利用機構及混燒廚餘提供相應噸數補貼，以確保去化管道暢通。",
+      "en": "With only days remaining before a nationwide ban on feeding food waste to pigs takes effect, the Environment Ministry announced subsidies for food businesses to buy disposal equipment. Financial incentives are also being provided to processing facilities and incinerators to manage waste flows smoothly.",
+      "source": "公視新聞"
     },
     {
       "id": "tw-10",
       "number": 10,
-      "title_zh": "水試所跨國合作解密歐洲鰻研究 有望掌握台灣鰻苗分布",
-      "title_en": "Fisheries Agency Decodes Eel Migration to Enhance Taiwan Glass Eel Stock",
-      "zh": "面對氣候變遷導致主力養殖日本鰻產量波動，農業部水產試驗所與英國南安普敦大學合作解密歐洲鰻回流機制。研究發現北大西洋南北氣壓差減弱時洋流走緩，有利於幼鰻游入河川，這項科研成果未來將可套用至西北太平洋日本鰻，有助於台灣精準掌握鰻苗漁汛與資源分布。",
-      "en": "Addressing climate-induced fluctuations in native Japanese eel catches, Taiwan's Fisheries Research Institute collaborated with Britain's University of Southampton to decode European eel migration patterns. The findings indicate that reduced atmospheric pressure differences weaken ocean currents, facilitating glass eel river entry, an analytical model that Taiwanese scientists plan to apply to stabilize and forecast local glass eel resources.",
-      "source": "公視新聞 PTS"
+      "title_zh": "AirPods Pro 3韌體更新傳異常 頻繁下載恐塞爆手機容量",
+      "title_en": "AirPods Pro 3 Firmware Bug Triggers Repeated Downloads, Consuming iPhone Storage",
+      "zh": "多名蘋果用戶反映，AirPods Pro 3在更新韌體時疑因版號誤植，導致iPhone不斷重複下載更新檔。有用戶的手機儲存空間甚至因此暴增超過120GB，相關自救與清理方法引發網路熱烈討論。",
+      "en": "Multiple Apple users reported an issue where an alleged typo in the AirPods Pro 3 firmware version causes connected iPhones to repeatedly download updates. Some users saw internal storage usage balloon by over 120 gigabytes, prompting discussions online on workarounds.",
+      "source": "JUKSY 街星"
     }
   ],
   "international": [
     {
       "id": "intl-1",
       "number": 1,
-      "title_zh": "美軍空襲哈瓦那軍事設施 川普稱精準摧毀古巴無人機庫",
-      "title_en": "US Launches Air Strikes on Havana as Cuba Sever Diplomatic Ties",
-      "zh": "美國總統川普宣布美軍出動F-35戰機，對古巴首都哈瓦那港展開精準空襲，摧毀4座無人機與飛彈武器倉庫及造船廠設施，指控古巴無人機構成直接威脅。古巴政府強烈譴責美方嚴重侵犯主權並宣布與美國斷交，同時緊急要求聯合國安理會召開會議，引發拉美與國際社會廣泛關注。",
-      "en": "US President Donald Trump announced that American F-35 fighter jets carried out precision airstrikes against Havana harbor in Cuba, destroying four drone and missile storage facilities and shipyard infrastructure. Cuba condemned the attack as a criminal violation of sovereignty, severed diplomatic ties with Washington, and requested an emergency UN Security Council meeting amid widespread international outcry.",
-      "source": "中央社 CNA / The Guardian World"
+      "title_zh": "美軍突襲古巴軍事港口 聯合國安理會與多國譴責違法",
+      "title_en": "UN Security Council and Global Leaders Condemn US Strikes on Cuban Port",
+      "zh": "美軍日前空襲古巴首都哈瓦那的海軍港口設施，引發國際社會高度關切。聯合國秘書長與安理會多數成員國批評美方違反國際法，古巴政府則宣布與美國斷絕外交關係並號召民眾示威。",
+      "en": "International concern escalated after the US military carried out precision strikes on naval shipyard facilities in Havana, Cuba. The UN Secretary-General and Security Council members condemned the attack as a violation of international law, while Cuba announced it was severing diplomatic ties with Washington.",
+      "source": "The Guardian"
     },
     {
       "id": "intl-2",
       "number": 2,
-      "title_zh": "俄羅斯在擬定停火前突襲烏克蘭 釀4人喪生引發大規模停電",
-      "title_en": "Russian Strikes Hit Ukraine Ahead of Ceasefire Killing Four and Causing Blackouts",
-      "zh": "俄羅斯軍方在雙方原訂的新一輪停火生效前夕，對烏克蘭首都基輔等多座城市發動大規模飛彈與無人機空襲，造成至少4人死亡並損毀關鍵能源設施，引發多地緊急停電。烏克蘭總統澤倫斯基痛批莫斯科蓄意破壞和平契機，並呼籲國際盟友提供更多防禦支援。",
-      "en": "Russian forces launched a wave of missile and drone strikes across Kyiv and multiple Ukrainian cities ahead of an anticipated ceasefire, killing at least four people and knocking out vital power infrastructure. Ukrainian President Volodymyr Zelenskyy condemned the strikes as a deliberate effort to sabotage peace prospects while renewing appeals to international partners for air defense assistance.",
-      "source": "AP News"
+      "title_zh": "俄烏達成跨年假期停火協議 雙方將互換1400名戰俘",
+      "title_en": "Russia and Ukraine Agree on New Year Truce and Exchange of 1,400 POWs",
+      "zh": "俄羅斯與烏克蘭敲定年底換俘協議，雙方預計將各自釋放700名被俘人員，共計1400人返國。兩國同時同意在跨年假期期間短暫停火，但烏方仍警惕俄軍可能在假期間進行突襲。",
+      "en": "Russia and Ukraine finalized a major year-end agreement to exchange 1,400 prisoners of war, with each side releasing 700 captives. Both nations also agreed to a temporary holiday ceasefire, though Ukrainian officials remain watchful against potential sudden strikes.",
+      "source": "The Washington Post"
     },
     {
       "id": "intl-3",
       "number": 3,
-      "title_zh": "普丁承認俄巡弋飛彈誤入芬蘭領空 歸咎技術故障並致歉",
-      "title_en": "Putin Admits Cruise Missile Incursion into Finnish Airspace Due to Fault",
-      "zh": "俄羅斯總統普丁公開承認，俄軍一枚巡弋飛彈日前確實在空襲行動中侵入了芬蘭領空，但強調這是一起純粹的技術故障意外，並已向芬蘭當局表達歉意。芬蘭國防部則強調，這已是近期第二度偵測到俄羅斯軍事飛行器越境，將持續提升北歐空域的戰備戒備。",
-      "en": "Russian President Vladimir Putin publicly acknowledged that a Russian cruise missile breached Finnish airspace during recent strikes, attributing the incident to an unexpected technical malfunction and offering apologies to Helsinki. The Finnish Defense Ministry noted this was the second airspace violation detected this week and reaffirmed heightened northern surveillance and border readiness.",
-      "source": "Reuters"
+      "title_zh": "俄飛彈罕見侵犯芬蘭領空 普丁致電芬蘭總統道歉稱故障",
+      "title_en": "Putin Apologizes to Finnish President After Russian Missile Enters Airspace",
+      "zh": "一枚俄羅斯巡弋飛彈日前越界侵入芬蘭領空，俄羅斯總統普丁罕見親自致電芬蘭總統史塔布致歉。普丁表示該事件純屬飛彈技術故障引發的意外，芬蘭方面則指出此類道歉在外交上相當罕見。",
+      "en": "After a Russian cruise missile crossed into Finnish airspace, Russian President Vladimir Putin made a rare personal phone call to Finnish President Alexander Stubb to apologize. Putin attributed the incident to technical malfunction, an admission Finnish officials described as exceptionally rare.",
+      "source": "BBC World"
     },
     {
       "id": "intl-4",
       "number": 4,
-      "title_zh": "斯洛伐克總理費科罕見訪莫斯科 會晤普丁呼籲全面停火",
-      "title_en": "Slovak PM Fico Meets Putin in Moscow in Rare Visit by EU Leader",
-      "zh": "斯洛伐克總理費科前往莫斯科克里姆林宮會晤俄羅斯總統普丁，成為烏俄衝突爆發以來極少數親訪俄國的歐盟國家領袖。費科在會談中批評歐盟對俄制裁無助解決爭端，呼籲烏克蘭戰事應立即推動全面停火與和平談判，此舉在歐洲內部引發高度關注與分歧議論。",
-      "en": "Slovak Prime Minister Robert Fico met Russian President Vladimir Putin at the Kremlin in Moscow, marking a rare visit by a European Union leader since the full-scale Ukraine war began. Fico criticized EU economic sanctions as ineffective and called for urgent, comprehensive ceasefires and diplomatic negotiations, drawing mixed reactions across European capitals.",
-      "source": "Reuters"
+      "title_zh": "加薩衝突死亡人數突破7萬5千人 國際人道危機持續惡化",
+      "title_en": "Gaza Death Toll Surpasses 75,000 as Humanitarian Crisis Deepens",
+      "zh": "加薩衛生部門發布最新統計，當地因以哈衝突造成的罹難人數已正式突破7萬5000人。隨著冬季寒流來襲與物資極度匱乏，流離失所的平民正面臨前所未有的嚴峻生存考驗。",
+      "en": "The Gaza Health Ministry announced that the death toll from the Israel-Hamas conflict has surpassed 75,000 people. With winter weather setting in and acute shortages of essential supplies, displaced civilians are facing increasingly desperate living conditions.",
+      "source": "The Washington Post"
     },
     {
       "id": "intl-5",
       "number": 5,
-      "title_zh": "日本相模原19死安養院慘案 主謀植松聖等2名死刑犯伏法",
-      "title_en": "Japan Executes Sagamihara Mass Killer and Another Death Row Inmate",
-      "zh": "日本法務省下令執行死刑，槍決了2016年在神奈川縣相模原市殘疾人士安養院持刀殺害19人的主犯植松聖，以及另一名謀殺案死刑犯西山省三。這起日本戰後最嚴重的無差別屠殺案兇嫌伏法，是高市早苗內閣今年8月以來第二度簽署執行死刑令。",
-      "en": "Japan's Ministry of Justice carried out the executions of Satoshi Uematsu, convicted of murdering 19 disabled residents in a 2016 Sagamihara care home stabbing rampage, and a second death row inmate convicted of separate murders. The execution of the perpetrator behind one of modern Japan's deadliest mass attacks marks the second time capital punishment has been enacted under Prime Minister Sanae Takaichi's administration.",
-      "source": "CBS News / 公視新聞 PTS"
+      "title_zh": "蒙古迎立11歲男童為最高宗教領袖 引發北京強烈關切",
+      "title_en": "Mongolia Enthrones 11-Year-Old Spiritual Leader, Drawing Chinese Criticism",
+      "zh": "蒙古國正式為一名11歲男童舉行坐床儀式，立為該國藏傳佛教最高領袖。由於該靈童先前由達賴喇嘛認證，這場宗教儀式引發鄰國中國的強烈抗議，使區域外交關係蒙上陰影。",
+      "en": "Mongolia formally enthroned an 11-year-old boy as the country's top Tibetan Buddhist spiritual leader. Because the child was previously recognized by the Dalai Lama, the move drew sharp criticism and objections from Beijing.",
+      "source": "PBS"
     },
     {
       "id": "intl-6",
       "number": 6,
-      "title_zh": "新加坡起訴Megaspeed等7家企業 涉非法轉運輝達晶片伺服器",
-      "title_en": "Singapore Charges Megaspeed and Seven Firms Over Illegal Nvidia Chip Exports",
-      "zh": "新加坡檢察機關正式起訴雲端運算業者Megaspeed在內的7家公司與5名相關人士，指控其涉嫌偽造文件非法轉運搭載輝達先進晶片的伺服器產品。起訴內容指出涉案伺服器由戴爾及華碩等大廠生產，凸顯出各國執法機構正全力防堵高階人工智慧晶片非法流向管制地區。",
-      "en": "Singaporean prosecutors formally charged seven companies, including cloud computing firm Megaspeed, and five individuals for allegedly using fraudulent documentation to illegally redirect server shipments equipped with advanced Nvidia chips. The case involves servers assembled by Dell and Asus, reflecting intensified global enforcement to prevent controlled high-performance artificial intelligence semiconductors from reaching restricted destinations.",
-      "source": "NPR World / 公視新聞 PTS"
+      "title_zh": "太空人完成三次艙外活動 成功修復國際太空站冷卻系統",
+      "title_en": "Astronauts Restore ISS Cooling System During Final Spacewalk",
+      "zh": "美國與加拿大的兩名太空人完成了長達六個半小時的太空漫步，順利修復國際太空站的外部冷卻迴路。這是該項維修任務的第三次出艙活動，成功使太空站各項科研運作重返正常軌道。",
+      "en": "American and Canadian astronauts completed a six-and-a-half-hour spacewalk, successfully restoring functionality to an external cooling loop on the International Space Station. The operation marked the third and final spacewalk required to return systems to normal.",
+      "source": "The Guardian"
     },
     {
       "id": "intl-7",
       "number": 7,
-      "title_zh": "加薩走廊死亡人數突破7萬5千人 聯合國重申人道危機嚴峻",
-      "title_en": "Gaza Death Toll Surpasses 75,000 as Humanitarian Crisis Deepens",
-      "zh": "加薩走廊衛生部門最新統計數據顯示，自2023年10月以哈衝突爆發以來，巴勒斯坦死亡人數已正式突破7萬5000人。儘管各方曾嘗試推動短暫停火協議，但戰火持續導致當地醫療體系瀕臨全面瓦解，聯合國機構再次嚴正呼籲停火並立即擴大開放緊急物資走廊。",
-      "en": "Health authorities in the Gaza Strip reported that the cumulative Palestinian death toll from the Israel-Hamas conflict has surpassed 75,000 since October 2023. As sporadic military operations continue to strain remaining medical infrastructure, United Nations aid agencies renewed urgent appeals for sustained ceasefires and unrestricted humanitarian access.",
-      "source": "Newser / PBS"
+      "title_zh": "冬季暴風雪肆虐美國東北部 釀4人罹難多處停電淹水",
+      "title_en": "Severe Winter Storms Batter US Northeast, Killing Four and Flooding Roads",
+      "zh": "強烈冬季暴風雪接連侵襲美國東北部地區，已造成至少4人死亡，並引發大規模停電及道路淹水。氣象單位示警，另一波極端惡劣天氣緊接著將直撲美國西岸，各地正全力戒備。",
+      "en": "A severe winter storm system swept through the northeastern United States, killing at least four people while causing widespread power outages and road flooding. Forecasters warned that another round of extreme weather is now heading toward the West Coast.",
+      "source": "BBC World"
     },
     {
       "id": "intl-8",
       "number": 8,
-      "title_zh": "孟加拉前總理哈希納返國受阻 矢言將繼續爭取終結流亡",
-      "title_en": "Ousted Bangladesh PM Sheikh Hasina Blocked from Returning Home",
-      "zh": "流亡海外的孟加拉前總理哈希納表示，她日前試圖搭機返回達卡時遭到現任過渡政府阻擋入境，但她誓言不會放棄回國並將持續抗爭。現年79歲的哈希納雖在國內面臨多項指控與死刑判決，其律師與幕僚強調她仍將尋求司法途徑與國際支持爭取返國權益。",
-      "en": "Ousted former Bangladeshi Prime Minister Sheikh Hasina stated that current transitional authorities blocked her attempt to fly back to Dhaka from exile, though she vowed to continue fighting to return home. Despite facing domestic prosecution and capital charges, the 79-year-old exiled leader insists on pursuing political and legal options to challenge her exclusion.",
-      "source": "Courthouse News / BBC World"
+      "title_zh": "德國勒沃庫森公寓驚傳爆炸倒塌 釀2死多人失蹤搜救中",
+      "title_en": "Deadly Apartment Explosion and Collapse in Leverkusen, Germany Leaves Two Dead",
+      "zh": "德國西部城市勒沃庫森一棟公寓發生劇烈爆炸後全面坍塌，目前已知造成2人罹難、數人失聯。德國警方懷疑爆炸可能是人為刻意蓄意引發，搜救人員仍在嚴寒殘骸中持續搶救受困者。",
+      "en": "A major explosion caused an apartment building to collapse in the western German city of Leverkusen, leaving at least two people dead and several others missing. German police suspect the blast may have been deliberately caused as search and rescue operations continue.",
+      "source": "DW.com"
     },
     {
       "id": "intl-9",
       "number": 9,
-      "title_zh": "極端暴雪襲擊喀什米爾釀9死 日本北海道零下32度航班大亂",
-      "title_en": "Extreme Snowfall Kills Nine in Kashmir as Arctic Blast Paralyzes Northern Japan",
-      "zh": "亞洲多地遭遇罕見極端暴雪侵襲，喀什米爾高山地區因降下厚達2公尺積雪引發雪崩與落石，造成至少9人不幸罹難。與此同時，日本北部陸別町測得零下32.1度低溫，新千歲機場因暴雪取消逾160架次航班，近4000名返鄉旅客被迫滯留機場過夜。",
-      "en": "Severe winter weather wreaked havoc across parts of Asia, with heavy snowfalls of up to two meters triggering deadly avalanches and rockfalls that killed at least nine people in Kashmir. Meanwhile, northern Japan experienced record cold with temperatures plunging to minus 32.1 degrees Celsius in Hokkaido, leaving nearly 4,000 travelers stranded after over 160 flights were canceled at New Chitose Airport.",
-      "source": "The Guardian World / 公視新聞 PTS"
+      "title_zh": "澳洲新銳作家奪8項文學獎 爆出全用生成式AI寫作爭議",
+      "title_en": "Australian Debut Author Accused of Using Generative AI to Win Literary Prizes",
+      "zh": "一名在今年橫掃至少八項國內外文學獎項的澳洲新銳作家，遭同業踢爆作品疑似全由生成式人工智慧產出。雖然該名作者全盤否認，但多家頒獎機構已著手介入調查，掀起文壇倫理爭議。",
+      "en": "An Australian debut author who swept at least eight domestic and international literary awards this year has been accused of generating his poetry and prose using artificial intelligence. The author denied the allegations, but several prize committees have launched inquiries.",
+      "source": "The Guardian"
     },
     {
       "id": "intl-10",
       "number": 10,
-      "title_zh": "醫學新發現：例行眼科檢查可及早篩檢GLP-1減重藥視力風險",
-      "title_en": "Eye Exams May Detect Rare Vision Risks Linked to GLP-1 Weight-Loss Drugs",
-      "zh": "最新刊登於醫學期刊的研究指出，患者在常規眼科檢查中出現的特定視網膜微血管變化，可能作為使用GLP-1熱門減重藥物引發罕見視神經病變的早期預警指標。研究團隊建議長期服用此類藥物的民眾定期接受眼底檢查，以便在視覺受損前及時由醫師評估調整療程。",
-      "en": "A new medical study reveals that routine comprehensive eye exams can identify subtle retinal vascular markers that may signal elevated risks for rare optic neuropathy associated with popular GLP-1 weight-loss medications. Researchers suggest that individuals using these therapies undergo regular ophthalmologic screenings so clinicians can identify potential complications early and adjust treatment protocols accordingly.",
-      "source": "Newser / Indianapolis Business Journal"
+      "title_zh": "夏威夷基拉韋厄火山兩年內第59次噴發 創下歷史新紀錄",
+      "title_en": "Hawaii's Kilauea Volcano Records 59th Eruption Since 2024",
+      "zh": "夏威夷大島上的基拉韋厄火山再度噴發，熔岩噴泉持續約兩小時，創下自2024年以來的第59次噴發紀錄。地質監測單位表示熔岩目前局限於火山口內，未對周邊居民聚落構成立即威脅。",
+      "en": "Kilauea volcano on Hawaii's Big Island erupted again with lava fountains lasting roughly two hours, marking its 59th eruption episode since 2024. Geologists confirmed that the activity remains confined within the crater and poses no immediate threat to nearby communities.",
+      "source": "BBC World"
     }
   ],
   "closing": {
-    "zh": "以上是今天2026年12月29日的台英雙語晨間新聞。出門請記得攜帶雨具並注意保暖，祝您今天有充實美好的一天，我們明天同一時間再會。",
-    "en": "That concludes Taiwan's Daily Bilingual Morning News Broadcast for Tuesday, December 29th, 2026. Remember to dress warmly and carry an umbrella if you are heading out. Have a wonderful and productive day, and see you tomorrow morning."
+    "zh": "以上是今天的新聞早報，感謝您的收聽。跨年連假即將到來，出門請多添衣物注意保暖，祝您有個美好順心的一天。",
+    "en": "That wraps up your morning broadcast for today. With the New Year holiday approaching and a cold front on the way, remember to stay warm and have a wonderful Wednesday."
   }
 }
