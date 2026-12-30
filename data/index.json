@@ -1,16 +1,16 @@
 {
-  "latest": "2026-12-30",
-  "updated_at": "2026-12-29T22:18:05Z",
+  "latest": "2026-12-31",
+  "updated_at": "2026-12-30T22:19:50Z",
   "dates": [
     {
-      "date": "2026-12-30",
-      "weekday_zh": "星期三",
-      "weekday_en": "Wednesday",
+      "date": "2026-12-31",
+      "weekday_zh": "星期四",
+      "weekday_en": "Thursday",
       "taiwan_count": 10,
       "international_count": 10,
-      "lead_zh": "台股強彈904點收復3萬8 外資大舉回補224億元",
-      "lead_en": "Taiwan Stock Index Surges 904 Points as Foreign Investors Buy In",
-      "generated_at": "2026-12-30T06:15:48+08:00"
+      "lead_zh": "桃機行李提領大塞車 桃勤坦承A型流感引發人力吃緊",
+      "lead_en": "Luggage Delays Hit Taoyuan Airport as Ground Handling Staff Suffer Flu Outbreak",
+      "generated_at": "2026-12-31T06:15:47+08:00"
     }
   ]
 }
