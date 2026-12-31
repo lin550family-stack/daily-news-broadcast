@@ -1,200 +1,200 @@
 {
   "version": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "timezone": "Asia/Taipei",
-  "generated_at": "2026-12-31T06:15:47+08:00",
-  "weekday_zh": "星期四",
-  "weekday_en": "Thursday",
+  "generated_at": "2027-01-01T06:15:59+08:00",
+  "weekday_zh": "星期五",
+  "weekday_en": "Friday",
   "opening": {
-    "zh": "早安！今天是2026年12月31日星期四，歡迎收看台灣早安雙語新聞，我是新聞主播。今天是今年的最後一天，感謝您一整年的陪伴，讓我們一起關注今天國內外的焦點新聞。",
-    "en": "Good morning. Today is Thursday, December 31st, 2026. Welcome to Taiwan Daily Bilingual Morning News Broadcast. I am your news anchor. As we welcome the final day of the year, thank you for tuning in with us today."
+    "zh": "大家早安，新年快樂！今天是2027年1月1日星期五。歡迎收聽台灣早安雙語新聞，為您整理今天國內外的十件大事。",
+    "en": "Good morning and Happy New Year! Today is Friday, January 1st, 2027. Welcome to Taiwan's Daily Bilingual Morning News Broadcast, bringing you the top domestic and international stories to start your year."
   },
   "taiwan": [
     {
       "id": "tw-1",
       "number": 1,
-      "title_zh": "桃機行李提領大塞車 桃勤坦承A型流感引發人力吃緊",
-      "title_en": "Luggage Delays Hit Taoyuan Airport as Ground Handling Staff Suffer Flu Outbreak",
-      "zh": "桃園國際機場近日爆發嚴重的行李提領延誤事件，吸引大量入境旅客抱怨。負責地勤作業的桃園航勤說明，主要原因是受到A型流感影響，單日有多達34人請假缺勤，加上班機延誤造成作業超負荷。交通部已前往機場視察，要求跨公司協調人力支援以解決民怨。",
-      "en": "Taoyuan International Airport experienced severe luggage claim delays recently, prompting complaints from numerous arriving passengers. Taoyuan International Airport Services explained that an outbreak of Influenza A led to 34 sudden sick leaves in a single day, causing manpower overload compounded by delayed flights. The Ministry of Transportation has inspected the site and instructed cross-company staffing coordination to resolve the issue.",
-      "source": "udn, 公視新聞 PTS"
+      "title_zh": "0至18歲兒少津貼元旦上路 成年最高可領108萬",
+      "title_en": "Taiwan Launches Child Growth Allowance for Ages 0 to 18",
+      "zh": "行政院推動的零至十八歲兒童及少年成長津貼今天正式上路，預計於一月四日開放登記。這項政策不排富也不計入家庭所得稅，孩童六歲前由家長每月領取五千元現金，六歲後部分撥入專戶，滿十八歲時至少可領回一百零八萬元。",
+      "en": "Taiwan has officially rolled out a growth allowance for children aged zero to eighteen starting today, with applications opening on January 4th. The program carries no income limit and is tax-exempt, providing 5,000 New Taiwan dollars monthly up to age six, after which half is placed in a dedicated government savings account that pays out at least 1.08 million dollars upon reaching adulthood.",
+      "source": "公視新聞 PTS"
     },
     {
       "id": "tw-2",
       "number": 2,
-      "title_zh": "立委林宜瑾忘關麥克風引爭議 澄清無司法關說與干預",
-      "title_en": "Lawmaker Lin Yi-jin Clarifies Unintended Microphone Remarks on Judicial Inquiry",
-      "zh": "民進黨立委林宜瑾涉嫌助理費案，日前因未注意麥克風未關，與同僚私語提及總統賴清德關心官司的對話意外流出。對此，林宜瑾批反對黨惡意剪輯影射，強調總統未曾干預司法。民進黨前立委段宜康也還原對話始末，澄清相關建議僅為地方發展考量。",
-      "en": "Democratic Progressive Party Legislator Lin Yi-jin, who is under investigation over assistant fees, caused a stir when private comments mentioning President Lai Ching-te were caught on an open microphone. Lin criticized opponents for misleading edits and emphasized that the president never intervened in judicial matters. Former legislator Duan Yi-kang also clarified the context, stating the conversation focused solely on regional political developments.",
-      "source": "UDN, 中央社 CNA, 自由時報"
+      "title_zh": "台達電創辦人鄭崇華辭世 享耆壽92歲",
+      "title_en": "Delta Electronics Founder Bruce Cheng Passes Away at 92",
+      "zh": "全球電源與散熱大廠台達電發布重大訊息，證實創辦人鄭崇華於十二月三十日辭世，享耆壽九十二歲。鄭崇華帶領台達電四十一載，成功將公司打造成節能與人工智慧散熱領域的全球領導品牌，市值今年更一度躍升台股第二。",
+      "en": "Delta Electronics has announced that its founder, Bruce Cheng, passed away on December 30th at the age of 92. Having steered the tech giant for forty-one years, Cheng transformed Delta into a global leader in power and AI thermal solutions, driving its market capitalization to briefly rank second on the Taiwan Stock Exchange.",
+      "source": "公視新聞 PTS"
     },
     {
       "id": "tw-3",
       "number": 3,
-      "title_zh": "美國國防部發表軍力報告 示警中共對台動武方針未變",
-      "title_en": "Pentagon China Military Power Report Warns Beijing Has Not Renounced Force Against Taiwan",
-      "zh": "美國國防部最新向國會提交的2026年中國軍力報告中，提及台灣88次，警示中共並未改變可能對台動武的總體方針。報告指出共軍持續強化海空聯合作戰與跨海登陸能力，不過並未沿用過去關於特定年份具備攻台能力的描述。美方強調將持續維持台海和平與穩定。",
-      "en": "The U.S. Department of Defense's latest 2026 China Military Power Report mentions Taiwan 88 times, warning that Beijing has not altered its objective regarding potential military force against Taiwan. The report highlights that the PLA continues to bolster joint air-sea combat and cross-strait landing capabilities. The U.S. reiterated its commitment to maintaining peace and stability across the Taiwan Strait.",
-      "source": "公視新聞 PTS, 自由財經"
+      "title_zh": "台股2026年封關收38835點 全年大漲逾三成",
+      "title_en": "Taiwan Stock Market Closes 2026 Up Over Thirty Percent",
+      "zh": "受到美股走弱影響，台股在二零二六年最後一個交易日收盤下跌兩百四十點，收在三萬八千八百三十五點。雖然封關日收黑，但台股全年震盪幅度突破兩萬點，全年累計漲幅仍超過百分之三十，創下近年來最亮眼的年度表現。",
+      "en": "Taiwan shares closed lower on the final trading day of 2026, falling 240 points to end at 38,835 amid weakness in US equities. Despite the muted finish and wild year-long swings of over 20,000 points, the benchmark index still gained more than thirty percent for the entire year.",
+      "source": "公視新聞 PTS"
     },
     {
       "id": "tw-4",
       "number": 4,
-      "title_zh": "區域立委補選下週受理登記 藍綠白展開最新佈局",
-      "title_en": "Regional Legislative By-Elections Registration Opens Next Week as Parties Finalize Candidates",
-      "zh": "全國8席區域立委補選將於明年1月4日開放登記，民進黨中執會已通過提名7位參選人，黨主席賴清德強調將全力爭取勝利。民眾黨也已正式徵召台中與彰化的兩位參選人，而國民黨地方黨部則表示不排除部分選區進行藍白合作或禮讓。",
-      "en": "Registration for eight regional legislative by-elections will open on January 4th. The Democratic Progressive Party has finalized seven candidates, with Party Chair Lai Ching-te declaring victory as the primary target. The Taiwan People's Party has officially nominated candidates for Taichung and Changhua, while the Kuomintang local chapter indicated potential coordination or concessions between opposition parties.",
-      "source": "公視新聞 PTS, 三立新聞, 中央廣播電臺"
+      "title_zh": "美簽署豪豬法案加速軍售 140億案持續推動",
+      "title_en": "US Enacts Porcupine Act to Expedite Arms Transfers to Taiwan",
+      "zh": "面對中國持續加大灰色地帶軍事施壓，美國總統川普正式簽署豪豬法案，未來對台軍售審查程序將比照北約加成員待遇以加速流程。至於外界關注的一百四十億美元對台軍售案，國防部與行政院均表示台海和平符合各方利益，將持續樂觀推動。",
+      "en": "US President Donald Trump has signed the Porcupine Act into law, granting Taiwan streamlined defense review procedures on par with NATO Plus members to deter gray-zone threats. Regarding the pending 14-billion-dollar weapons package, Taiwan’s Defense Ministry affirmed that regional security aligns with international interests and remains optimistic about future progress.",
+      "source": "公視新聞 PTS"
     },
     {
       "id": "tw-5",
       "number": 5,
-      "title_zh": "MyData資安事件後續處理 內政部宣布提供受害民眾免費換證",
-      "title_en": "Ministry of Interior Offers Free ID Card Replacement Following MyData Breach",
-      "zh": "數位發展部MyData平台日前爆發資安事件，開放民眾查詢個資是否受影響。面對朝野要求究責，數發部說明跨部會資料比對費時，案件已移送調查局偵辦。內政部則宣布，受影響的民眾可申請變更身分證字號，並享有免費換發身分證與戶口名簿服務。",
-      "en": "Following a data security incident on the Ministry of Digital Affairs' MyData platform, an online portal has opened for citizens to check if their personal info was compromised. The ministry stated that cross-department verification took time and the case has been handed over to the Investigation Bureau. The Ministry of the Interior announced that affected citizens can apply to change their national ID numbers and receive free replacement ID cards.",
+      "title_zh": "數發部MyData遭駭外洩45萬筆戶籍 行政院責成專函通知",
+      "title_en": "Digital Ministry Probes Breach of 450,000 Records on MyData Platform",
+      "zh": "數位發展部的MyData平台傳出疑似遭駭客入侵，外洩超過四十五萬八千戶戶籍資料，受害對象多數為公務人員。行政院長卓榮泰已指示內政部主動寄發紙本通知受害民眾，數發部也承諾若查明行政疏失，將依法負起損害賠償責任。",
+      "en": "Taiwan’s Ministry of Digital Affairs is investigating a major data breach on its MyData platform that compromised registration files for over 458,000 households, affecting many civil servants. Premier Cho Jung-tai instructed the Interior Ministry to notify all victims directly by mail, while the digital ministry pledged legal compensation if administrative failures occurred.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-6",
       "number": 6,
-      "title_zh": "跨年夜北部東半部迎雨 元旦冷氣團南下高山有降雪機會",
-      "title_en": "Rain Expected in Northern and Eastern Taiwan for New Year's Eve as Cold Surge Approaches",
-      "zh": "中央氣象署表示，今晚跨年夜北部及東半部地區將轉為局部短暫雨，欲觀賞元旦曙光的民眾，中南部地區機率較高。元旦當天起將有大陸冷氣團南下，各地氣溫明顯轉冷，3000公尺以上高山地區有零星降雪的可能，提醒民眾跨年活動注意保暖。",
-      "en": "The Central Weather Administration reports that northern and eastern Taiwan will see local short showers on New Year's Eve, making central and southern regions better spots for viewing the first sunrise. A continental cold surge will arrive on New Year's Day, bringing significantly colder weather and potential light snow on high mountains above 3,000 meters.",
+      "title_zh": "涉詐助理費一審遭判7年 綠委林宜瑾宣布辭去立委",
+      "title_en": "Lawmaker Lin I-chin Resigns Following Embezzlement Conviction",
+      "zh": "民進黨籍台南市立委林宜瑾因涉嫌詐領助理費一千四百多萬元，一審遭判處有期徒刑七年，褫奪公權四年。林宜瑾隨後在社群平台宣布辭去立法委員職務以專心面對司法，該席次依公職人員選舉罷免法須在三個月內完成補選。",
+      "en": "Democratic Progressive Party lawmaker Lin I-chin has announced her resignation from the legislature after receiving a seven-year prison sentence in a first-instance ruling over assistant fee embezzlement. Lin stated she stepped down to focus on her legal defense, triggering a parliamentary by-election within three months according to election laws.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-7",
       "number": 7,
-      "title_zh": "走繩好手吳冠緯挑戰雪山主峰 跨越280公尺創台灣新紀錄",
-      "title_en": "Highliner Wu Guan-wei Sets Taiwan Record Across Snow Mountain Peak",
-      "zh": "極限運動走繩好手吳冠緯日前在海拔超過3800公尺的雪山主峰，完成跨越280公尺抵達北稜角的挑戰，刷新台灣高空走繩的高度與距離紀錄。吳冠緯希望透過運動讓世界看見台灣壯麗山林，走繩運動目前已獲政府列為重點推廣的新興運動。",
-      "en": "Extreme highlining athlete Wu Guan-wei successfully crossed a 280-meter highline between Snow Mountain Main Peak and North Ridge at an altitude of over 3,800 meters, setting a new highline record for Taiwan. Wu aims to showcase Taiwan's majestic mountains to the world, as highlining gains official recognition as an emerging sport in Taiwan.",
+      "title_zh": "元旦起禁止廚餘養豬 雙北與台中加碼補助處理機",
+      "title_en": "Ban on Swine Swill Feeding Takes Effect as Subsidies Rolled Out",
+      "zh": "國內自元旦起全面禁止使用廚餘養豬，違者最高可處百萬元罰鍰。為協助餐飲業者去化廚餘，環境部補助業者購買廚餘機半價費用，台北市與台中市也分別宣布加碼補助一成至一成五，但環保團體仍提醒須注意高鹽度油水的二次污染問題。",
+      "en": "Starting today, Taiwan has enacted a total ban on feeding swill to pigs, with violators facing fines of up to one million New Taiwan dollars. To manage food waste, the central government is subsidizing half the cost of commercial disposal units, with Taipei and Taichung offering additional local subsidies of up to fifteen percent.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-8",
       "number": 8,
-      "title_zh": "高鐵明年實施大規模改點 春節超尖峰首推指定車次自由座",
-      "title_en": "Taiwan High Speed Rail Announces Major Schedule Overhaul and Chinese New Year Seat Controls",
-      "zh": "台灣高鐵公司宣布，明年3月中旬將實施通車20年來最大規模的時刻表改點，並規劃新增班次與雲嘉直達車。針對明年春節疏運，預估大年初四與初五將出現超尖峰人潮，高鐵將首度實施指定車次自由座配量預購，以提升疏運品質。",
-      "en": "Taiwan High Speed Rail announced it will implement its largest timetable overhaul in 20 years in mid-March next year, introducing extra services and direct trains to Yunlin and Chiayi. For the upcoming Lunar New Year travel rush, THSR will for the first time implement quota-based advance bookings for non-reserved seats on designated peak trains during the fourth and fifth days of the New Year.",
-      "source": "公視新聞 PTS"
+      "title_zh": "兩蔣遺體火化提案8天成案 蔣萬安呼籲尊重家屬與歷史",
+      "title_en": "Petition to Cremate Chiang Remains Clears Public Threshold",
+      "zh": "民眾在公共政策平台提案建請火化安葬兩蔣遺體，並在短短八天內迅速跨過五千人附議門檻，行政院表示將由內政部與國防部跨部會會商處理。台北市長蔣萬安對此回應，身為家屬晚輩尊重長輩意見，也希望中央政府秉持尊重歷史與家屬意願原則妥善協商。",
+      "en": "A public petition urging the cremation and formal burial of former leaders Chiang Kai-shek and Chiang Ching-kuo passed the required five-thousand-signature threshold within eight days, prompting inter-ministerial talks. Taipei Mayor Chiang Wan-an responded that as a family descendant, he respects family elders and hopes the central government honors history and family wishes.",
+      "source": "公視新聞 PTS, Yahoo新聞"
     },
     {
       "id": "tw-9",
       "number": 9,
-      "title_zh": "東南亞旅遊包機陸續抵達台東 近三千名外籍遊客體驗花東風光",
-      "title_en": "Southeast Asian Charter Flights Bring Thousands of Tourists to Taitung",
-      "zh": "台東縣近日迎來來自泰國與馬來西亞的多個包機旅遊團，預計吸引近三千名遊客到訪。許多外國觀光客表示受到跨年活動與東台灣自然美景吸引。台東縣政府表示，這是前往海外宣傳觀光發揮效益的成果，將持續拓展國際客源。",
-      "en": "Taitung County has welcomed multiple charter flight tour groups from Thailand and Malaysia, bringing nearly 3,000 international visitors to the region. Many tourists expressed interest in local New Year events and eastern Taiwan's natural scenery. Local authorities noted that international promotion efforts are yielding positive results.",
+      "title_zh": "國研院自製水下載具下潛破千米 強化台灣深海探測實力",
+      "title_en": "Taiwan-Built Underwater Vehicle Completes 1,000-Meter Deep Dive",
+      "zh": "國家實驗研究院海洋科技研究中心自主研發的無人載具Explorer-2000，成功在小琉球西南方海域完成首度千米級實海下潛測試。這項深海技術未來除了用於海洋生態探勘，也能支援海底電纜與管線巡檢，對強化台灣海洋關鍵基礎設施防護具有重要意義。",
+      "en": "The Taiwan National Applied Research Laboratories has successfully conducted a 1,000-meter deep-sea test dive with its domestically built Explorer-2000 unmanned vehicle off the coast of Xiaoliuqiu. The breakthrough will not only advance marine ecological surveys but also support inspections of critical undersea cables and pipelines.",
       "source": "公視新聞 PTS"
     },
     {
       "id": "tw-10",
       "number": 10,
-      "title_zh": "啦啦隊員李多慧回應內部風波 懇求各界停止不實揣測與騷擾",
-      "title_en": "Cheerleader Lee Dahye Responds to Internal Conflict Rumors, Appeals for Privacy",
-      "zh": "針對近日捲入啦啦隊團隊內部紛爭與成員離隊疑雲，知名韓籍啦啦隊員李多慧罕見發表聲明。她強調團隊成員彼此感情融洽，懇求網路大眾與媒體停止不實猜測及對家人和同事的騷擾，呼籲給予團隊正面的支持與空間。",
-      "en": "Popular South Korean cheerleader Lee Dahye issued a rare public statement addressing recent rumors of internal cheer squad disputes and teammate departures. She emphasized positive relationships within the team and urged the public and media to stop unfounded speculation and harassment toward her colleagues and family.",
-      "source": "Yahoo新聞, TVBS新聞, 自由娛樂"
+      "title_zh": "元旦冷氣團南下全台轉濕冷 各地跨年與疏運全面備戰",
+      "title_en": "Cold Surge Brings Wet Weather on New Year’s Day as Transit Mobilizes",
+      "zh": "迎接二零二七年元旦，全台各地跨年活動吸引數十萬人潮迎新年，高鐵與北捷啟動跨年夜不打烊及人潮管制措施。氣象局提醒，隨著冷氣團南下，北部與東部地區轉為濕冷天氣，提醒參加元旦升旗與迎曙光的民眾注意保暖與攜帶雨具。",
+      "en": "Hundreds of thousands of revelers gathered across Taiwan to welcome 2027, prompting high-speed rail and metro networks to enact round-the-clock crowd management. Forecasters note that an incoming cold surge has turned northern and eastern Taiwan wet and chilly, urging citizens attending New Year flag-raising events to bundle up.",
+      "source": "公視新聞 PTS, UDN"
     }
   ],
   "international": [
     {
       "id": "intl-1",
       "number": 1,
-      "title_zh": "美軍空襲哈瓦那軍事設施 古巴總統誓言絕不向帝國屈服",
-      "title_en": "US Conducts Airstrikes in Havana as Cuban President Vows Never to Surrender",
-      "zh": "在美軍對古巴哈瓦那的軍事設施發動空襲後，古巴總統狄亞士-卡奈發表強硬演說，誓言古巴絕不會向帝國屈膝。與此同時，美國總統川普在海湖莊園召開美洲之盾會議，重申對古巴當局耐心有限，國際社會對相關軍事行動的合法性與後續影響表達關切。",
-      "en": "Following US airstrikes on military targets in Havana, Cuban President Miguel Diaz-Canel delivered a defiant address, asserting that Cuba will never bow to external pressure. Meanwhile, US President Donald Trump hosted the Shield of the Americas summit at Mar-a-Lago, reiterating limited patience with Havana while world leaders monitor escalating tensions.",
-      "source": "The Guardian World, BBC World, AP News"
+      "title_zh": "俄烏新年48小時停火生效 雙方完成七百名戰俘交換",
+      "title_en": "Russia and Ukraine Begin Holiday Truce and Exchange 700 POWs",
+      "zh": "俄羅斯與烏克蘭在元旦展開為期四十八小時的臨時停火協議，並在雙方邊境順利完成約七百名戰俘的交換。儘管前線兩軍仍互控零星違反停火，但這是近期兩國最大規模的人道戰俘釋放行動。",
+      "en": "Russia and Ukraine have entered a 48-hour holiday ceasefire, facilitating the exchange of around 700 prisoners of war between the two nations. While both sides traded allegations of scattered violations, the temporary humanitarian pause marks one of the largest prisoner swaps in recent months.",
+      "source": "Reuters, BBC World"
     },
     {
       "id": "intl-2",
       "number": 2,
-      "title_zh": "烏俄跨年48小時停火生效 前夕爆發激烈空襲與換囚行動",
-      "title_en": "Ukraine and Russia Begin New Year Ceasefire Following Heavy Strikes and Prisoner Swap",
-      "zh": "烏克蘭與俄羅斯於跨年期間展開第二階段48小時停火協議。然而在停火生效前數小時，俄軍對烏克蘭多座城市發動大規模飛彈與無人機襲擊。雙方同時完成了大規模戰俘交換，國際社會密切關注停火協議能否有效維持。",
-      "en": "A second 48-hour New Year ceasefire between Ukraine and Russia has officially taken effect. Just hours prior to the truce, Russian forces launched heavy missile and drone strikes across major Ukrainian cities. The two sides also completed a large-scale prisoner-of-war exchange amid ongoing diplomatic efforts.",
-      "source": "The New York Times, BBC World, NBC News, The Guardian World"
+      "title_zh": "川普獲報古巴威脅襲擊海湖莊園 美國急撤滯留公民",
+      "title_en": "Trump Briefed on Drone Threat as US Evacuates Citizens from Cuba",
+      "zh": "美國總統川普證實，他已聽取有關古巴可能派遣無人機鎖定佛州海湖莊園的情報簡報，白宮正積極協助撤離滯留在古巴的美國公民。在美軍日前空襲哈瓦那軍事設施後，加勒比海地區的外交與軍事緊張局勢急遽升溫。",
+      "en": "US President Donald Trump confirmed he received an intelligence briefing indicating potential drone threats from Cuba targeting his Mar-a-Lago estate, as Washington works to evacuate stranded citizens. The development follows recent US strikes on a Havana military facility, sharply raising regional tensions across the Caribbean.",
+      "source": "BBC World, NBC News"
     },
     {
       "id": "intl-3",
       "number": 3,
-      "title_zh": "聖嬰現象與全球暖化加劇 2026年登史上第二昂貴極端氣候年份",
-      "title_en": "Record El Nino and Climate Change Make 2026 Second-Hottest Year on Record",
-      "zh": "根據氣象組織與國際NGO最新報告，在強烈聖嬰現象與全球暖化雙重影響下，2026年已成為史上第二熱年份。過去一年全球頻繁發生火災與水患，極端氣候事件造成的直接經濟損失估計高達1270億歐元，凸顯氣候危機的嚴重性。",
-      "en": "Reports from climate organizations confirm that driven by a strong El Nino and long-term global warming, 2026 has become the second-hottest year on record. Extreme events including severe floods and wildfires caused an estimated 127 billion euros in economic losses worldwide throughout the year.",
-      "source": "The Guardian World, 公視新聞 PTS"
+      "title_zh": "美國簽署法案全面封殺 禁止中國電動車進口長達15年",
+      "title_en": "US Enacts Fifteen-Year Import Ban on Chinese Electric Vehicles",
+      "zh": "美國政府正式簽署法案，全面禁止中國製造的電動車進口至美國市場，禁令將持續十五年之久。這項法規同時嚴格限制中資車廠透過赴北美設廠規避關稅，顯示美中兩國在先進汽車供應鏈上的競爭全面白熱化。",
+      "en": "The United States has signed sweeping legislation into law, prohibiting the import of Chinese-made electric vehicles for the next fifteen years. The measure also restricts Chinese automakers from building assembly plants in North America, highlighting an intensifying strategic decoupling in the automotive supply chain.",
+      "source": "BBC Business"
     },
     {
       "id": "intl-4",
       "number": 4,
-      "title_zh": "莫三比克天主教教堂遭恐怖襲擊 逾30名信徒不幸遇害",
-      "title_en": "Jihadist Attack on Catholic Church in Mozambique Leaves Over 30 Dead",
-      "zh": "非洲莫三比克發生嚴重恐怖襲擊事件，極端武裝分子突襲當地天主教教堂，造成至少34名信徒不幸遇害。天主教地方教區領袖強烈譴責暴力行徑，多國政府與國際組織亦發聲哀悼，並呼籲國際社會加強對中非武裝衝突的關注與支援。",
-      "en": "A deadly terror attack in Mozambique targeted a local Catholic church, leaving at least 34 worshippers dead after being abducted by extremist militants. Church leaders and international organizations strongly condemned the violence and called for urgent measures to restore regional security.",
-      "source": "BBC World, Fox News, CBS News"
+      "title_zh": "法國身分證件機構遭重大網攻 緊急暫停線上服務",
+      "title_en": "France Suspends Identity Agency Online Services After Cyberattack",
+      "zh": "負責法國身分證與護照作業的國家管理機構遭到嚴重網路攻擊與資料外洩，官方緊急宣布暫停相關線上服務至下週一。法國總理警告，全國正面臨前所未有的AI驅動網路攻擊浪潮，檢警正展開跨國溯源偵辦。",
+      "en": "France has temporarily halted online portal operations for its national identity card and passport agency until Monday following a severe cyberattack and data breach. French officials warned that the nation faces an unprecedented wave of AI-powered cyberattacks, prompting state prosecutors to launch a formal inquiry.",
+      "source": "Reuters"
     },
     {
       "id": "intl-5",
       "number": 5,
-      "title_zh": "美國駐中東多國使館發布安全警訊 警告防範潛在武裝襲擊",
-      "title_en": "US Embassies Issue Heightened Travel Alerts Across Middle East",
-      "zh": "美國駐沙烏地阿拉伯、科威特及巴林等使館相繼發布緊急安全警訊，警告前往當地的旅遊者需提高警覺並擬定應變計畫。受葉門與沙烏地邊境武裝衝突加劇影響，美方提醒僑民隨時注意區域安全形勢變革。",
-      "en": "U.S. embassies in Saudi Arabia, Kuwait, and Bahrain issued urgent security warnings, advising travelers to maintain high situational awareness and establish contingency plans. The alerts follow reported airstrikes and elevated military activity across Yemen and Saudi border areas.",
-      "source": "AP News, Fox News"
+      "title_zh": "烏克蘭政壇人事震盪 澤倫斯基解除扎盧茲尼駐英大使職務",
+      "title_en": "Zelenskiy Dismisses Former Military Chief Zaluzhnyi as UK Ambassador",
+      "zh": "烏克蘭總統澤倫斯基發布行政命令，無預警解除前烏軍武裝部隊總司令扎盧茲尼擔任的駐英國大使職務。外界分析，扎盧茲尼在烏克蘭國內具有極高民望，這項突如其來的外交人事異動引發外界對基輔內部政治角力的廣泛關注。",
+      "en": "Ukrainian President Volodymyr Zelenskiy has officially dismissed former commander-in-chief Valerii Zaluzhnyi from his post as ambassador to the United Kingdom. Analysts view the sudden diplomatic reshuffle as an indicator of internal political maneuvering within Kyiv, given Zaluzhnyi's enduring public popularity.",
+      "source": "Reuters"
     },
     {
       "id": "intl-6",
       "number": 6,
-      "title_zh": "Snapchat母公司與美國政府達成協議 支付5億美元和解兒童安全訴訟",
-      "title_en": "Snapchat Parent Company Agrees to $500 Million US Child Safety Settlement",
-      "zh": "社群平台Snapchat母公司Snap宣布與美國監管機構達成高達5億美元的和解協議。為回應外界對青少年網路安全的疑慮，該公司承諾將在美國部分州引進每日螢幕使用時間限制及加強家長監護等全新安全功能。",
-      "en": "Snapchat's parent company has agreed to pay up to $500 million to settle a US child safety lawsuit. As part of the settlement, the company promised to roll out new protective features, including daily screen-time caps for teenage users in several US states.",
+      "title_zh": "冬季風暴重創美西 加州玫瑰花車遊行史無前例延期",
+      "title_en": "Relentless Storm Hits California, Postponing Rose Parade for First Time",
+      "zh": "強烈的大氣長河與冬季風暴重創美國加州，造成數萬用戶停電與多處嚴重積水，原定元旦舉行的帕薩迪納玫瑰花車大遊行史上首度宣布延期。惡劣天候打亂全美跨年假期的空中與地面交通，多個主要機場航班延誤。",
+      "en": "A severe winter storm fueled by an atmospheric river pounded California, knocking out power to tens of thousands of homes and forcing Pasadena's Rose Parade to be postponed for the first time in history. The relentless rain and flooding heavily disrupted travel across the region on New Year's Day.",
       "source": "BBC World"
     },
     {
       "id": "intl-7",
       "number": 7,
-      "title_zh": "Gucci母公司執行長言論引發公關危機 涉不當形容顧客公開致歉",
-      "title_en": "Gucci Owner Apologizes After Leaked Audio Triggers Public Relations Crisis",
-      "zh": "法國精品集團開雲旗下品牌Gucci高層發言引發風波，執行長德梅奧在內部會議中將高消費顧客形容為瘋子及搾乳對象的影片遭流出，導致公司股價重挫。開雲集團隨後發表聲明致歉，強調相關言論不代表公司核心價值。",
-      "en": "The head of luxury brand Gucci faced severe backlash after leaked video revealed remarks describing top clients in derogatory terms. The comments triggered a sharp decline in parent company Kering's stock price, prompting official apologies and damage control efforts.",
-      "source": "The Guardian World, BBC World"
+      "title_zh": "印度喀什米爾發生嚴重雪崩 掩埋山區村莊造成數十人罹難",
+      "title_en": "Deadly Avalanche Buries Himalayan Village in Kashmir, Dozens Killed",
+      "zh": "印控喀什米爾偏遠山區在強烈降雪後發生毀滅性雪崩，大量積雪掩埋山谷村莊，造成數十人罹難且有多人失聯。當地搜救部隊正頂著嚴寒低溫與險峻地形，全力在深厚積雪中搜尋生還者。",
+      "en": "A catastrophic avalanche triggered by heavy snowfall struck a remote village in Indian-administered Kashmir, burying homes and leaving dozens confirmed dead with many others missing. Rescue personnel are navigating sub-zero temperatures and treacherous terrain in an urgent effort to locate survivors.",
+      "source": "Al Jazeera, BBC World"
     },
     {
       "id": "intl-8",
       "number": 8,
-      "title_zh": "伊拉克南部沼澤經歷五年大旱 生態環境與水源逐步復甦",
-      "title_en": "Water Returns to Iraq's Southern Marshes Following Five-Year Drought",
-      "zh": "伊拉克著名的中部沼澤地區在經歷連續五年的嚴重的乾旱後，近期水源終於逐漸回流。當地居民與水牛群已開始重返家園，儘管當地生態系統與魚類資源仍需時間恢復，這項變化仍為當地社群帶來重獲生機的希望。",
-      "en": "Water has finally begun returning to Iraq's central marshes after a devastating five-year drought. Local families and water buffalo herds have started returning to the area, marking a crucial step toward ecological recovery for the region's historic wetlands.",
-      "source": "NPR World"
+      "title_zh": "匈牙利九歲女童遭槍擊身亡 疑種族仇恨引爆全國公憤",
+      "title_en": "Shooting of Nine-Year-Old Roma Girl Sparks Nationwide Outrage in Hungary",
+      "zh": "匈牙利一名五十六歲男子涉嫌朝民宅開槍，導致一名在客廳看電視的九歲羅姆人女童不幸中彈身亡，震驚匈牙利社會。嫌犯此前曾在網路上發布仇恨言論，匈牙利總理馬格雅已緊急中斷假期返回，並呼籲全國保持理性。",
+      "en": "The fatal shooting of a nine-year-old Roma girl inside her home has shocked Hungary, sparking intense national outrage. Police arrested a 56-year-old suspect with a history of posting racist threats online, prompting Prime Minister Peter Magyar to cut short his holiday and appeal for calm.",
+      "source": "DW.com, The Guardian World"
     },
     {
       "id": "intl-9",
       "number": 9,
-      "title_zh": "Meta AI負責人為爭議言論公開致歉 澄清音檔遭去脈絡化曲解",
-      "title_en": "Meta AI Executive Apologizes Over Controversial Leaked Audio",
-      "zh": "Meta AI高層負責人汪立人日前因流出的錄音檔引發廣泛爭議，音檔中包含不當用語與對人類智力的批評。汪立人發表公開致歉，說明相關對話是在特定語境下進行，已被去脈絡化解讀，並承諾未來將嚴謹約束言行。",
-      "en": "Meta AI executive Alexandr Wang issued an apology following leaked audio in which he used offensive language regarding human intelligence. Wang stated his remarks were taken out of context but expressed regret over the inappropriate terminology used.",
-      "source": "BBC World"
+      "title_zh": "厄瓜多軍機失事撞擊建築爆炸 至少兩名飛行員殉職",
+      "title_en": "Military Plane Crashes into Buildings in Ecuador, Killing at Least Two",
+      "zh": "厄瓜多一架軍用輕型飛機在機場跑道起降時失控偏離，高速衝撞周圍建築物並化為巨大火球，造成機上兩名飛行員不幸殉職。這是該座機場在三個月內發生的第二起重大事故，厄瓜多軍方已針對機械故障與失事原因展開調查。",
+      "en": "An Ecuadorian military light aircraft veered off a runway and crashed into nearby buildings, bursting into flames and killing at least two airmen on board. The disaster marks the second fatal aviation accident at the airport within three months, prompting a military investigation into potential mechanical failure.",
+      "source": "CBS News"
     },
     {
       "id": "intl-10",
       "number": 10,
-      "title_zh": "電影飛越情海原型人物菲洛米娜逝世 享壽93歲",
-      "title_en": "Philomena Lee, Whose Search Inspired Oscar-Nominated Film, Dies Aged 93",
-      "zh": "愛爾蘭著名收養權利倡議者菲洛米娜·李辭世，享壽93歲。她年輕時被迫與幼子分離並展開長達數十年的尋親之旅，其故事被改編為奧斯卡提名電影飛越情海，並成功推動了愛爾蘭相關收養法案與人權改革。",
-      "en": "Philomena Lee, the Irish adoption rights campaigner whose decades-long search for her forcibly separated son inspired the Oscar-nominated film Philomena, has passed away at age 93. Her story catalyzed significant legislative and human rights reforms regarding adoptions in Ireland.",
-      "source": "The Guardian World, BBC World"
+      "title_zh": "西班牙擴大推動太陽能與綠能減稅 成功抑制家庭電價",
+      "title_en": "Spain Expands Solar Tax Relief to Keep Household Electricity Costs Low",
+      "zh": "在地緣衝突推升全球能源價格之際，西班牙政府全面擴大住宅太陽能技術的創新減稅政策。藉由充沛的日照資源與綠能快速普及，西班牙成功平抑國內電價波動，為歐洲能源轉型提供了兼顧環保與民生的典範。",
+      "en": "Amid international conflicts driving up global fossil fuel prices, Spain has aggressively expanded innovative tax breaks for residential solar installations. By harnessing its abundant sunlight, Spain has successfully stabilized consumer electricity costs, setting a benchmark for clean energy transitions across Europe.",
+      "source": "The Guardian World"
     }
   ],
   "closing": {
-    "zh": "以上是今天的台灣早安雙語新聞，感謝您的收看。今天是2026年的最後一天，祝您跨年夜愉快，新的一年平安順心。我們明年見！",
-    "en": "That concludes Taiwan Daily Bilingual Morning News Broadcast for today. Thank you for watching. As we bid farewell to 2026, we wish you a wonderful New Year's Eve and a bright, happy new year ahead. See you next year."
+    "zh": "以上是今天的台灣早安雙語新聞，感謝您的收聽。祝大家在嶄新的2027年平安順遂、新年快樂！我們明天見。",
+    "en": "That wraps up Taiwan's Daily Bilingual Morning News Broadcast for this Friday, January 1st, 2027. Thank you for tuning in. Wishing you a wonderful, safe, and prosperous New Year ahead. See you tomorrow!"
   }
 }
