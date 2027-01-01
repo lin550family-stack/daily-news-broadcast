@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "date": "2027-01-02",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2027-01-02T06:16:11+08:00",
+  "weekday_zh": "星期六",
+  "weekday_en": "Saturday",
+  "opening": {
+    "zh": "早安！今天是2027年1月2日星期六，歡迎收聽今天的雙語晨間新聞。強烈大陸冷氣團發威，清晨北部低溫下探十度以下，提醒大家出門務必做好保暖工作。現在為您整理海內外重點要聞。",
+    "en": "Good morning! Today is Saturday, January 2nd, 2027. Welcome to your daily bilingual morning news broadcast. A strong continental cold air mass is affecting Taiwan, bringing morning lows below 10 degrees Celsius across the north. Please bundle up if you are heading outdoors. Here are today's top stories from Taiwan and around the world."
+  },
+  "taiwan": [
+    {
+      "id": "tw-1",
+      "number": 1,
+      "title_zh": "賴總統發表元旦談話 強調台灣製造與中國製造截然不同",
+      "title_en": "President Lai Delivers New Year Address, Stresses Taiwan and Chinese Manufacturing Are Distinct",
+      "zh": "總統賴清德發表元旦談話，直球回應美國總統川普日前稱台灣屬於中國的說法。賴總統明確指出該說法並非事實，強調台灣製造與中國製造截然不同，絕不能混為一談，並展現守護國家主權與民主的堅定決心。",
+      "en": "President Lai Ching-te delivered his New Year address, directly responding to recent remarks by U.S. President Donald Trump alleging that Taiwan is part of China. President Lai clarified that such claims are factually incorrect, emphasizing that products made in Taiwan and made in China are entirely distinct and cannot be conflated, while reaffirming Taiwan's resolve to defend its sovereignty and democracy.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-2",
+      "number": 2,
+      "title_zh": "台南殺警案二審改判引議論 賴總統首度表態依法執行死刑",
+      "title_en": "President Lai Affirms Death Penalty Will Be Carried Out Lawfully Amid Cop-Killing Retrial Debate",
+      "zh": "針對台南殺警案二審改判無期徒刑所引發的爭議，賴清德總統首度公開表態。他表示台灣目前仍保有死刑制度，只要符合法律判決要件，法務部就會依法執行，政府也將持續檢討相關司法制度。",
+      "en": "President Lai Ching-te addressed the ongoing public debate following an appellate court ruling that reduced the sentence in the Tainan police officer slaying from death to life imprisonment. Lai stated that Taiwan retains capital punishment, and the Ministry of Justice will enforce executions in accordance with the law whenever statutory requirements are fulfilled.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-3",
+      "number": 3,
+      "title_zh": "農曆年前普發一萬元 弱勢與年金族群約458萬人直接入帳",
+      "title_en": "Universal NT$10,000 Cash Handout: Direct Deposits for 4.58 Million Pension and Subsidy Recipients",
+      "zh": "行政院拍板農曆年前普發現金一萬元，財政部說明發放細節。領取國民年金或中低收入補助等約458萬名民眾，將採取直接入帳方式發放，其他符合資格的民眾則可透過ATM領現等管道便捷領取。",
+      "en": "The Executive Yuan has finalized details for distributing a universal cash payment of NT$10,000 ahead of the Lunar New Year. The Ministry of Finance announced that around 4.58 million people, including national pension recipients and low-income households, will receive direct bank deposits, while other eligible citizens can collect cash via ATMs and online registration.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-4",
+      "number": 4,
+      "title_zh": "強烈大陸冷氣團發威 北部局部空曠地區恐跌破10度",
+      "title_en": "Strong Continental Cold Air Mass Chills Taiwan, Northern Lows Drop Below 10 Degrees",
+      "zh": "元旦連假第二天全台持續受到強烈大陸冷氣團籠罩，清晨北部及東北部空曠地區可能出現10度以下低溫。氣象署指出冷空氣將持續影響至下週一白天，隨後下週中段恐迎來強度更強的冷空氣，民眾需慎防劇烈溫差。",
+      "en": "Taiwan remains under the grip of a strong continental cold air mass on the second day of the New Year long weekend, with temperatures dropping below 10 degrees Celsius in open northern and northeastern areas. The Central Weather Administration noted that chilly conditions will persist until Monday morning, with an even stronger surge of cold air potentially arriving by mid-next week.",
+      "source": "自由時報 / 公視新聞 PTS"
+    },
+    {
+      "id": "tw-5",
+      "number": 5,
+      "title_zh": "化解民眾水質疑慮 賴總統指示研議水庫光電板遷移方案",
+      "title_en": "President Lai Orders Feasibility Study on Relocating Reservoir Solar Panels to Ease Public Concerns",
+      "zh": "考量民意調查顯示近四成民眾對水庫設置太陽能光電板感到不安心，賴清德總統指示行政院展開評估，研議將水庫光電設施遷移至滯洪池等更合適的場域，以兼顧綠能發展與民心安定。",
+      "en": "After recent polls showed nearly 40 percent of the public harboring concerns over water safety due to reservoir floating solar panels, President Lai Ching-te instructed the Executive Yuan to evaluate plans for relocating these installations to retention basins or other suitable locations, balancing green energy goals with public peace of mind.",
+      "source": "公視新聞 PTS / UDN"
+    },
+    {
+      "id": "tw-6",
+      "number": 6,
+      "title_zh": "少子化危機加劇 婦產科醫師估2026年新生兒恐跌破10萬大關",
+      "title_en": "Taiwan's Birth Rate Hits Historic Low as 2026 Newborns Projected to Drop Below 100,000",
+      "zh": "元旦全台迎來多位元旦寶寶，但國內少子化趨勢嚴峻。婦產科醫師推估2026年全台新生兒人數恐跌破10萬名大關。為刺激生育率，中央與各地方政府陸續加碼育兒津貼與產後照護補助，全力搶救人口危機。",
+      "en": "While hospitals across Taiwan welcomed New Year babies, the nation faces an intensifying demographic crunch. Obstetricians estimate that total births in 2026 will drop below the critical threshold of 100,000. In response, central and municipal authorities are rolling out expanded childcare subsidies and postpartum allowances to encourage childbirth.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-7",
+      "number": 7,
+      "title_zh": "廚餘全面禁養豬新制上路 首日全台聯合稽查查獲3場違規",
+      "title_en": "Nationwide Ban on Feeding Food Waste to Pigs Takes Effect, Three Violations Found on Day One",
+      "zh": "為防範非洲豬瘟並強化生物安全，廚餘禁止養豬政策正式全面實施。環境部與農業部元旦展開聯合稽查，首日訪視37處高風險養豬場，共查獲3場違規使用廚餘，已當場開罰並勒令改善。",
+      "en": "A comprehensive ban prohibiting the use of food waste for pig farming has officially taken effect across Taiwan to prevent African swine fever. Environmental and agricultural inspectors conducted joint checks on 37 high-risk pig farms on day one, citing three operations for non-compliance and issuing immediate fines.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-8",
+      "number": 8,
+      "title_zh": "年輕族群傳染風險升 疾管署擴大免費匿名梅毒快篩至35歲",
+      "title_en": "CDC Expands Free Anonymous Syphilis Rapid Testing to Young Adults Aged 35 and Under",
+      "zh": "疾管署針對年輕族群梅毒通報案例上升的現象，即日起擴大公費匿名快篩服務對象，由原先24歲以下放寬至35歲以下族群及學生。合作提供免費篩檢服務的醫療院所也擴增至113家，呼籲民眾及早檢查。",
+      "en": "Responding to a noticeable increase in syphilis cases among young demographics, Taiwan's Centers for Disease Control expanded free, anonymous rapid screening services to students and individuals aged 35 and under, up from the previous limit of 24. Participating healthcare facilities have also expanded to 113 nationwide to encourage early diagnosis.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-9",
+      "number": 9,
+      "title_zh": "資安警訊：LINE惡意檔案偽裝稅務通告 恐竄改防毒盜個資",
+      "title_en": "Cybersecurity Alert: Malicious Files Disguised as Tax Notices on LINE Tamper with Antivirus Settings",
+      "zh": "資安團隊發布警告，通訊軟體LINE近期出現大量偽裝成最新稅務審查通告的惡意檔案。用戶若使用電腦點擊開啟，該木馬程式將竄改系統內建防毒設定並連線遠端伺服器，可能導致帳號遭盜用及個資外洩。",
+      "en": "Cybersecurity experts have issued an urgent warning over malicious files circulating on LINE, disguised as official tax audit announcements. If opened on a PC, the embedded Trojan modifies built-in Windows security defenses and connects to remote servers, putting user accounts and sensitive personal data at severe risk.",
+      "source": "公視新聞 PTS"
+    },
+    {
+      "id": "tw-10",
+      "number": 10,
+      "title_zh": "川普海湖莊園跨年晚宴 金寶董事長許介立現身政商名流雲集",
+      "title_en": "Kinpo Chairman Hsu Chieh-li Attends Trump's Mar-a-Lago New Year Gala",
+      "zh": "美國總統川普在佛州海湖莊園舉辦盛大跨年派對，台灣金寶集團董事長許介立受邀出席。現場聚集了準財政部長貝森特與特斯拉執行長馬斯克等政商巨頭，引發國際財經圈與台灣產業界高度關注。",
+      "en": "U.S. President Donald Trump hosted a star-studded New Year's Eve gala at his Mar-a-Lago estate in Florida, with Kinpo Group Chairman Hsu Chieh-li spotted among the attendees. The gathering featured key global figures, including Treasury Secretary nominee Scott Bessent and Elon Musk, drawing substantial interest across Taiwan's industrial circles.",
+      "source": "自由財經 / UDN"
+    }
+  ],
+  "international": [
+    {
+      "id": "intl-1",
+      "number": 1,
+      "title_zh": "美伊緊張局勢升溫 英國短暫撤離駐德黑蘭大使館人員",
+      "title_en": "US-Iran Tensions Rise: UK Temporarily Withdraws Embassy Staff from Tehran",
+      "zh": "隨著美國與伊朗緊張關係升溫，英國外交部宣布暫時撤出駐德黑蘭大使館的派駐人員。伊朗方面正積極籌劃與區域大國舉行外交會談，而美國總統川普則表示目前並無即將展開的軍事打擊計畫。",
+      "en": "As tensions between Washington and Tehran intensify, the British Foreign Office announced the temporary withdrawal of personnel from its embassy in Iran. Tehran is moving to host regional diplomatic talks, while U.S. President Donald Trump stated that no military strikes are currently imminent.",
+      "source": "BBC World / The New York Times"
+    },
+    {
+      "id": "intl-2",
+      "number": 2,
+      "title_zh": "川普簽署聯網汽車法案 禁中俄等四國電動車技術15年並提高加國關稅",
+      "title_en": "Trump Signs Connected Vehicle Security Act, Banning Tech from China and Russia for 15 Years",
+      "zh": "美國總統川普簽署聯網汽車安全法案，正式禁止進口、製造與銷售來自中國、俄羅斯、伊朗及北韓的電動車核心技術，效期長達15年。川普同時將加拿大進口汽車關稅提高至35%，引發加拿大總理強烈抗議。",
+      "en": "U.S. President Donald Trump signed the Connected Vehicle Security Act into law, enacting a 15-year ban on the import, manufacturing, and sale of connected electric vehicle technologies originating from China, Russia, Iran, and North Korea. Trump also raised tariffs on Canadian auto imports to 35 percent, prompting swift backlash from Ottawa.",
+      "source": "公視新聞 PTS / 自由財經"
+    },
+    {
+      "id": "intl-3",
+      "number": 3,
+      "title_zh": "喜馬拉雅山區暴雪引發毀滅性雪崩 喀什米爾村莊遭掩埋釀至少65死",
+      "title_en": "Devastating Avalanche in Kashmir Smothers Village Following Heavy Snow, Killing at Least 65",
+      "zh": "印度控制的喀什米爾地區遭受數十年來最強降雪侵襲，引發大規模雪崩掩埋山區村莊，已確認至少65人罹難，多人受困失蹤。由於暴雪阻斷道路且積雪深達數公尺，搜救工作極為艱鉅，印度總理莫迪已致上深切哀悼。",
+      "en": "A catastrophic avalanche triggered by Kashmir's heaviest snowfall in decades has smothered an entire Himalayan village, killing at least 65 people and leaving many missing. With deep snow blocking roads and severe weather grounding rescue helicopters, relief operations remain extremely challenging as Prime Minister Narendra Modi offered condolences.",
+      "source": "Reuters / BBC World / AP News"
+    },
+    {
+      "id": "intl-4",
+      "number": 4,
+      "title_zh": "加薩新年戰火未歇 以色列軍事打擊造成至少20名巴勒斯坦人喪生",
+      "title_en": "Deadly Start to New Year in Gaza as Israeli Military Strikes Kill at Least 20",
+      "zh": "加薩走廊在新年伊始依舊戰火瀰漫。以色列軍方持續展開多輪空襲與地面行動，導致至少20名巴勒斯坦人死亡。這是以色列總理艾森科特上任以來加薩單日傷亡最慘重的襲擊之一，引發國際社會對人道危機的深切憂慮。",
+      "en": "The new year began with deadly escalations in the Gaza Strip, where Israeli airstrikes and ground assaults killed at least 20 Palestinians. Medics described it as one of the deadliest single-day casualty tolls under Israeli Prime Minister Gadi Eisenkot, sparking renewed international concerns over the humanitarian catastrophe.",
+      "source": "Al Jazeera / BBC World / Reuters"
+    },
+    {
+      "id": "intl-5",
+      "number": 5,
+      "title_zh": "冬季風暴與龍捲風威脅肆虐 洛杉磯玫瑰盃足球賽百年來首度延期",
+      "title_en": "Winter Storm and Tornado Threats Force First-Ever Postponement of LA's Rose Bowl",
+      "zh": "強烈冬季風暴伴隨暴雨及龍捲風威脅重創南加州，迫使擁有超過百年歷史的洛杉磯元旦玫瑰盃美式足球賽首度宣布延期舉行。當地的跨年晚會與著名的玫瑰花車遊行也因罕見的極端惡劣天氣雙雙停辦或改期。",
+      "en": "A severe winter storm packing torrential rain, flash floods, and tornado threats slammed Southern California, forcing the first-ever postponement of the famed Rose Bowl college football game in its century-long history. Los Angeles also cancelled New Year's Eve festivities and rescheduled the historic Rose Parade due to the hazardous weather.",
+      "source": "BBC World / AP News"
+    },
+    {
+      "id": "intl-6",
+      "number": 6,
+      "title_zh": "哈瓦那海軍設施遭美軍空襲 古巴前領導人勞爾卡斯楚首度發聲呼籲團結",
+      "title_en": "Raul Castro Urges Unity After US Strikes on Havana Naval Shipyard",
+      "zh": "在美軍空襲古巴哈瓦那造船廠及無人機軍事設施後，古巴前總統勞爾卡斯楚發表新年談話，堅信古巴人民能克服一切外部挑戰。古巴軍方強調遭襲擊的設施純屬防禦用途，而美方則指控古巴無人機威脅美方安全。",
+      "en": "Following U.S. airstrikes that destroyed naval shipyard facilities in Havana, former Cuban president Raul Castro delivered his first public address, expressing confidence that Cubans can overcome external aggression. Cuban officials insisted the targeted drone facilities were strictly defensive, while Washington alleged they posed direct security threats.",
+      "source": "The Guardian / BBC World"
+    },
+    {
+      "id": "intl-7",
+      "number": 7,
+      "title_zh": "擺脫能源依賴 歐盟全面停止進口俄羅斯液化天然氣禁令正式生效",
+      "title_en": "EU Ban on Russian Liquefied Natural Gas Imports Officially Comes into Effect",
+      "zh": "歐洲聯盟針對俄羅斯能源制裁邁出關鍵一步，全面停止進口俄羅斯液化天然氣的禁令於元旦正式生效。此舉旨在進一步切斷莫斯科的戰爭資金來源，同時加速歐洲各國轉向多元化能源供應體系與可再生能源布局。",
+      "en": "Marking a milestone in its pivot away from Russian fossil fuels, the European Union's comprehensive ban on Russian liquefied natural gas imports officially took effect on New Year's Day. The restriction aims to sever key revenue channels funding Moscow's military operations while accelerating Europe's transition to diversified and renewable energy sources.",
+      "source": "中央社 CNA"
+    },
+    {
+      "id": "intl-8",
+      "number": 8,
+      "title_zh": "遏阻伊波拉疫情蔓延 剛果民主共和國與叛軍達成一個月人道停火",
+      "title_en": "DR Congo Reaches One-Month Humanitarian Ceasefire with Rebels Amid Ebola Outbreak",
+      "zh": "剛果民主共和國政府與東部叛軍組織達成協議，展開為期一個月的人道停火。由於當地長期衝突嚴重阻礙伊波拉病毒的防疫與醫療救治，各方期望透過此次暫時停火，讓國際醫療團隊能深入疫區控制致命疫情。",
+      "en": "The government of the Democratic Republic of the Congo and eastern rebel factions have agreed to a one-month humanitarian ceasefire. Prolonged fighting in the region had severely hindered containment efforts against a deadly Ebola outbreak, and the temporary truce aims to allow health workers safe access to treat patients.",
+      "source": "The Guardian World"
+    },
+    {
+      "id": "intl-9",
+      "number": 9,
+      "title_zh": "教宗良十四世發表新年文告 譴責權力崇拜並哀悼莫三比克遇害教徒",
+      "title_en": "Pope Leo XIV Delivers New Year Address, Condemning Worship of Power and Violence in Mozambique",
+      "zh": "教宗良十四世在梵蒂岡主持新年彌撒發表世界和平日文告，公開譴責當代社會對權力的崇拜與暴力行徑。教宗同時對莫三比克北部遭極端組織斬首殺害的天主教徒表達深切哀悼，呼籲國際社會保護受迫害的宗教社群。",
+      "en": "Pope Leo XIV inaugurated the new year at the Vatican by delivering his World Day of Peace address, condemning society's growing worship of power and violence. The pontiff also mourned the recent brutal slaughter of Catholic worshippers by Islamic State militants in northern Mozambique, pleading for the protection of vulnerable communities.",
+      "source": "CBS News / NPR World"
+    },
+    {
+      "id": "intl-10",
+      "number": 10,
+      "title_zh": "瑞士滑雪勝地酒吧大火屆滿一週年 罹難者家屬與倖存者齊聚悼念尋求正義",
+      "title_en": "Switzerland Marks First Anniversary of Fatal Crans-Montana Ski Resort Bar Fire",
+      "zh": "瑞士阿爾卑斯山著名滑雪勝地克萊恩蒙塔納舉行追思儀式，悼念一年前跨年夜在酒吧大火中不幸喪生的41名罹難者。瑞士總統出席致意並強調受害者與家屬享有追求司法公正的權利，生還者也持續分享漫長復健歷程。",
+      "en": "Mourners gathered in the Swiss Alpine resort of Crans-Montana to commemorate the first anniversary of a devastating New Year's Eve bar fire that claimed 41 lives. The Swiss president attended the memorial, affirming that bereaved families have an undeniable right to justice as survivors continue their long journey of recovery.",
+      "source": "The Guardian / BBC World / Reuters"
+    }
+  ],
+  "closing": {
+    "zh": "以上是今天2027年1月2日的重點新聞摘要。提醒聽眾朋友，連假出遊請隨時留意最新路況，並注意防寒保暖。感謝您的收聽，祝您擁有平安充實的週末，我們明天見！",
+    "en": "That wraps up our morning news broadcast for Saturday, January 2nd, 2027. If you are traveling over the holiday weekend, please stay updated on road conditions and keep warm in the winter chill. Thank you for tuning in, have a wonderful weekend, and see you tomorrow!"
+  }
+}

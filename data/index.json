@@ -1,16 +1,16 @@
 {
-  "latest": "2027-01-01",
-  "updated_at": "2026-12-31T22:18:27Z",
+  "latest": "2027-01-02",
+  "updated_at": "2027-01-01T22:18:22Z",
   "dates": [
     {
-      "date": "2027-01-01",
-      "weekday_zh": "星期五",
-      "weekday_en": "Friday",
+      "date": "2027-01-02",
+      "weekday_zh": "星期六",
+      "weekday_en": "Saturday",
       "taiwan_count": 10,
       "international_count": 10,
-      "lead_zh": "0至18歲兒少津貼元旦上路 成年最高可領108萬",
-      "lead_en": "Taiwan Launches Child Growth Allowance for Ages 0 to 18",
-      "generated_at": "2027-01-01T06:15:59+08:00"
+      "lead_zh": "賴總統發表元旦談話 強調台灣製造與中國製造截然不同",
+      "lead_en": "President Lai Delivers New Year Address, Stresses Taiwan and Chinese Manufacturing Are Distinct",
+      "generated_at": "2027-01-02T06:16:11+08:00"
     }
   ]
 }

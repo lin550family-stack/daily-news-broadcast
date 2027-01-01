@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2027-01-01",
-  "audio_url": "audio/2027-01-01.mp3",
-  "duration": 1192.724,
+  "date": "2027-01-02",
+  "audio_url": "audio/2027-01-02.mp3",
+  "duration": 1254.572,
   "zh_voice": "zh-TW-HsiaoChenNeural",
   "en_voice": "en-US-AriaNeural",
-  "generated_at": "2026-12-31T22:19:05Z",
+  "generated_at": "2027-01-01T22:19:11Z",
   "chapters": [
     {
       "index": 0,
@@ -14,10 +14,10 @@
       "section": "opening",
       "lang": "zh",
       "badge": "開場白 · 中文",
-      "title": "2027-01-01 星期五 晨間播報",
+      "title": "2027-01-02 星期六 晨間播報",
       "start": 0.0,
-      "end": 13.32,
-      "duration": 13.32
+      "end": 19.968,
+      "duration": 19.968
     },
     {
       "index": 1,
@@ -26,10 +26,10 @@
       "section": "opening",
       "lang": "en",
       "badge": "Opening · English",
-      "title": "2027-01-01 Friday Morning Briefing",
-      "start": 13.67,
-      "end": 28.646,
-      "duration": 14.976
+      "title": "2027-01-02 Saturday Morning Briefing",
+      "start": 20.318,
+      "end": 45.71,
+      "duration": 25.392
     },
     {
       "index": 2,
@@ -39,8 +39,8 @@
       "lang": "zh",
       "badge": "台灣頭條導言",
       "title": "台灣 10 大頭條新聞",
-      "start": 29.346,
-      "end": 33.762,
+      "start": 46.41,
+      "end": 50.826,
       "duration": 4.416
     },
     {
@@ -51,8 +51,8 @@
       "lang": "en",
       "badge": "Taiwan Intro",
       "title": "Top 10 Taiwan Headlines",
-      "start": 34.112,
-      "end": 38.192,
+      "start": 51.176,
+      "end": 55.256,
       "duration": 4.08
     },
     {
@@ -62,10 +62,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #1 · 中文",
-      "title": "0至18歲兒少津貼元旦上路 成年最高可領108萬",
-      "start": 38.892,
-      "end": 67.548,
-      "duration": 28.656
+      "title": "賴總統發表元旦談話 強調台灣製造與中國製造截然不同",
+      "start": 55.956,
+      "end": 82.236,
+      "duration": 26.28
     },
     {
       "index": 5,
@@ -74,10 +74,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #1 · English",
-      "title": "Taiwan Launches Child Growth Allowance for Ages 0 to 18",
-      "start": 67.898,
-      "end": 99.434,
-      "duration": 31.536
+      "title": "President Lai Delivers New Year Address, Stresses Taiwan and Chinese Manufacturing Are Distinct",
+      "start": 82.586,
+      "end": 115.85,
+      "duration": 33.264
     },
     {
       "index": 6,
@@ -86,10 +86,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #2 · 中文",
-      "title": "台達電創辦人鄭崇華辭世 享耆壽92歲",
-      "start": 100.134,
-      "end": 127.686,
-      "duration": 27.552
+      "title": "台南殺警案二審改判引議論 賴總統首度表態依法執行死刑",
+      "start": 116.55,
+      "end": 141.942,
+      "duration": 25.392
     },
     {
       "index": 7,
@@ -98,10 +98,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #2 · English",
-      "title": "Delta Electronics Founder Bruce Cheng Passes Away at 92",
-      "start": 128.036,
-      "end": 155.828,
-      "duration": 27.792
+      "title": "President Lai Affirms Death Penalty Will Be Carried Out Lawfully Amid Cop-Killing Retrial Debate",
+      "start": 142.292,
+      "end": 171.068,
+      "duration": 28.776
     },
     {
       "index": 8,
@@ -110,10 +110,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #3 · 中文",
-      "title": "台股2026年封關收38835點 全年大漲逾三成",
-      "start": 156.528,
-      "end": 185.256,
-      "duration": 28.728
+      "title": "農曆年前普發一萬元 弱勢與年金族群約458萬人直接入帳",
+      "start": 171.768,
+      "end": 198.912,
+      "duration": 27.144
     },
     {
       "index": 9,
@@ -122,10 +122,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #3 · English",
-      "title": "Taiwan Stock Market Closes 2026 Up Over Thirty Percent",
-      "start": 185.606,
-      "end": 212.606,
-      "duration": 27.0
+      "title": "Universal NT$10,000 Cash Handout: Direct Deposits for 4.58 Million Pension and Subsidy Recipients",
+      "start": 199.262,
+      "end": 235.262,
+      "duration": 36.0
     },
     {
       "index": 10,
@@ -134,10 +134,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #4 · 中文",
-      "title": "美簽署豪豬法案加速軍售 140億案持續推動",
-      "start": 213.306,
-      "end": 242.01,
-      "duration": 28.704
+      "title": "強烈大陸冷氣團發威 北部局部空曠地區恐跌破10度",
+      "start": 235.962,
+      "end": 262.818,
+      "duration": 26.856
     },
     {
       "index": 11,
@@ -146,10 +146,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #4 · English",
-      "title": "US Enacts Porcupine Act to Expedite Arms Transfers to Taiwan",
-      "start": 242.36,
-      "end": 272.048,
-      "duration": 29.688
+      "title": "Strong Continental Cold Air Mass Chills Taiwan, Northern Lows Drop Below 10 Degrees",
+      "start": 263.168,
+      "end": 293.12,
+      "duration": 29.952
     },
     {
       "index": 12,
@@ -158,10 +158,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #5 · 中文",
-      "title": "數發部MyData遭駭外洩45萬筆戶籍 行政院責成專函通知",
-      "start": 272.748,
-      "end": 301.38,
-      "duration": 28.632
+      "title": "化解民眾水質疑慮 賴總統指示研議水庫光電板遷移方案",
+      "start": 293.82,
+      "end": 317.316,
+      "duration": 23.496
     },
     {
       "index": 13,
@@ -170,10 +170,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #5 · English",
-      "title": "Digital Ministry Probes Breach of 450,000 Records on MyData Platform",
-      "start": 301.73,
-      "end": 333.53,
-      "duration": 31.8
+      "title": "President Lai Orders Feasibility Study on Relocating Reservoir Solar Panels to Ease Public Concerns",
+      "start": 317.666,
+      "end": 347.33,
+      "duration": 29.664
     },
     {
       "index": 14,
@@ -182,10 +182,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #6 · 中文",
-      "title": "涉詐助理費一審遭判7年 綠委林宜瑾宣布辭去立委",
-      "start": 334.23,
-      "end": 361.494,
-      "duration": 27.264
+      "title": "少子化危機加劇 婦產科醫師估2026年新生兒恐跌破10萬大關",
+      "start": 348.03,
+      "end": 376.158,
+      "duration": 28.128
     },
     {
       "index": 15,
@@ -194,10 +194,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #6 · English",
-      "title": "Lawmaker Lin I-chin Resigns Following Embezzlement Conviction",
-      "start": 361.844,
-      "end": 388.1,
-      "duration": 26.256
+      "title": "Taiwan's Birth Rate Hits Historic Low as 2026 Newborns Projected to Drop Below 100,000",
+      "start": 376.508,
+      "end": 408.884,
+      "duration": 32.376
     },
     {
       "index": 16,
@@ -206,10 +206,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #7 · 中文",
-      "title": "元旦起禁止廚餘養豬 雙北與台中加碼補助處理機",
-      "start": 388.8,
-      "end": 417.264,
-      "duration": 28.464
+      "title": "廚餘全面禁養豬新制上路 首日全台聯合稽查查獲3場違規",
+      "start": 409.584,
+      "end": 435.528,
+      "duration": 25.944
     },
     {
       "index": 17,
@@ -218,10 +218,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #7 · English",
-      "title": "Ban on Swine Swill Feeding Takes Effect as Subsidies Rolled Out",
-      "start": 417.614,
-      "end": 444.902,
-      "duration": 27.288
+      "title": "Nationwide Ban on Feeding Food Waste to Pigs Takes Effect, Three Violations Found on Day One",
+      "start": 435.878,
+      "end": 464.51,
+      "duration": 28.632
     },
     {
       "index": 18,
@@ -230,10 +230,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #8 · 中文",
-      "title": "兩蔣遺體火化提案8天成案 蔣萬安呼籲尊重家屬與歷史",
-      "start": 445.602,
-      "end": 476.226,
-      "duration": 30.624
+      "title": "年輕族群傳染風險升 疾管署擴大免費匿名梅毒快篩至35歲",
+      "start": 465.21,
+      "end": 492.954,
+      "duration": 27.744
     },
     {
       "index": 19,
@@ -242,10 +242,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #8 · English",
-      "title": "Petition to Cremate Chiang Remains Clears Public Threshold",
-      "start": 476.576,
-      "end": 504.152,
-      "duration": 27.576
+      "title": "CDC Expands Free Anonymous Syphilis Rapid Testing to Young Adults Aged 35 and Under",
+      "start": 493.304,
+      "end": 525.344,
+      "duration": 32.04
     },
     {
       "index": 20,
@@ -254,10 +254,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #9 · 中文",
-      "title": "國研院自製水下載具下潛破千米 強化台灣深海探測實力",
-      "start": 504.852,
-      "end": 535.044,
-      "duration": 30.192
+      "title": "資安警訊：LINE惡意檔案偽裝稅務通告 恐竄改防毒盜個資",
+      "start": 526.044,
+      "end": 552.132,
+      "duration": 26.088
     },
     {
       "index": 21,
@@ -266,10 +266,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #9 · English",
-      "title": "Taiwan-Built Underwater Vehicle Completes 1,000-Meter Deep Dive",
-      "start": 535.394,
-      "end": 562.538,
-      "duration": 27.144
+      "title": "Cybersecurity Alert: Malicious Files Disguised as Tax Notices on LINE Tamper with Antivirus Settings",
+      "start": 552.482,
+      "end": 582.002,
+      "duration": 29.52
     },
     {
       "index": 22,
@@ -278,10 +278,10 @@
       "section": "taiwan",
       "lang": "zh",
       "badge": "台灣 #10 · 中文",
-      "title": "元旦冷氣團南下全台轉濕冷 各地跨年與疏運全面備戰",
-      "start": 563.238,
-      "end": 592.062,
-      "duration": 28.824
+      "title": "川普海湖莊園跨年晚宴 金寶董事長許介立現身政商名流雲集",
+      "start": 582.702,
+      "end": 608.958,
+      "duration": 26.256
     },
     {
       "index": 23,
@@ -290,10 +290,10 @@
       "section": "taiwan",
       "lang": "en",
       "badge": "Taiwan #10 · English",
-      "title": "Cold Surge Brings Wet Weather on New Year’s Day as Transit Mobilizes",
-      "start": 592.412,
-      "end": 619.292,
-      "duration": 26.88
+      "title": "Kinpo Chairman Hsu Chieh-li Attends Trump's Mar-a-Lago New Year Gala",
+      "start": 609.308,
+      "end": 636.98,
+      "duration": 27.672
     },
     {
       "index": 24,
@@ -303,8 +303,8 @@
       "lang": "zh",
       "badge": "國際頭條導言",
       "title": "國際 10 大頭條新聞",
-      "start": 619.992,
-      "end": 624.384,
+      "start": 637.68,
+      "end": 642.072,
       "duration": 4.392
     },
     {
@@ -315,8 +315,8 @@
       "lang": "en",
       "badge": "World Intro",
       "title": "Top 10 International Headlines",
-      "start": 624.734,
-      "end": 629.318,
+      "start": 642.422,
+      "end": 647.006,
       "duration": 4.584
     },
     {
@@ -326,10 +326,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #1 · 中文",
-      "title": "俄烏新年48小時停火生效 雙方完成七百名戰俘交換",
-      "start": 630.018,
-      "end": 654.57,
-      "duration": 24.552
+      "title": "美伊緊張局勢升溫 英國短暫撤離駐德黑蘭大使館人員",
+      "start": 647.706,
+      "end": 672.642,
+      "duration": 24.936
     },
     {
       "index": 27,
@@ -338,10 +338,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #1 · English",
-      "title": "Russia and Ukraine Begin Holiday Truce and Exchange 700 POWs",
-      "start": 654.92,
-      "end": 681.176,
-      "duration": 26.256
+      "title": "US-Iran Tensions Rise: UK Temporarily Withdraws Embassy Staff from Tehran",
+      "start": 672.992,
+      "end": 698.72,
+      "duration": 25.728
     },
     {
       "index": 28,
@@ -350,10 +350,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #2 · 中文",
-      "title": "川普獲報古巴威脅襲擊海湖莊園 美國急撤滯留公民",
-      "start": 681.876,
-      "end": 708.18,
-      "duration": 26.304
+      "title": "川普簽署聯網汽車法案 禁中俄等四國電動車技術15年並提高加國關稅",
+      "start": 699.42,
+      "end": 728.772,
+      "duration": 29.352
     },
     {
       "index": 29,
@@ -362,10 +362,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #2 · English",
-      "title": "Trump Briefed on Drone Threat as US Evacuates Citizens from Cuba",
-      "start": 708.53,
-      "end": 735.386,
-      "duration": 26.856
+      "title": "Trump Signs Connected Vehicle Security Act, Banning Tech from China and Russia for 15 Years",
+      "start": 729.122,
+      "end": 760.442,
+      "duration": 31.32
     },
     {
       "index": 30,
@@ -374,10 +374,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #3 · 中文",
-      "title": "美國簽署法案全面封殺 禁止中國電動車進口長達15年",
-      "start": 736.086,
-      "end": 762.582,
-      "duration": 26.496
+      "title": "喜馬拉雅山區暴雪引發毀滅性雪崩 喀什米爾村莊遭掩埋釀至少65死",
+      "start": 761.142,
+      "end": 790.182,
+      "duration": 29.04
     },
     {
       "index": 31,
@@ -386,10 +386,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #3 · English",
-      "title": "US Enacts Fifteen-Year Import Ban on Chinese Electric Vehicles",
-      "start": 762.932,
-      "end": 788.756,
-      "duration": 25.824
+      "title": "Devastating Avalanche in Kashmir Smothers Village Following Heavy Snow, Killing at Least 65",
+      "start": 790.532,
+      "end": 820.844,
+      "duration": 30.312
     },
     {
       "index": 32,
@@ -398,10 +398,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #4 · 中文",
-      "title": "法國身分證件機構遭重大網攻 緊急暫停線上服務",
-      "start": 789.456,
-      "end": 815.208,
-      "duration": 25.752
+      "title": "加薩新年戰火未歇 以色列軍事打擊造成至少20名巴勒斯坦人喪生",
+      "start": 821.544,
+      "end": 850.248,
+      "duration": 28.704
     },
     {
       "index": 33,
@@ -410,10 +410,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #4 · English",
-      "title": "France Suspends Identity Agency Online Services After Cyberattack",
-      "start": 815.558,
-      "end": 842.294,
-      "duration": 26.736
+      "title": "Deadly Start to New Year in Gaza as Israeli Military Strikes Kill at Least 20",
+      "start": 850.598,
+      "end": 878.054,
+      "duration": 27.456
     },
     {
       "index": 34,
@@ -422,10 +422,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #5 · 中文",
-      "title": "烏克蘭政壇人事震盪 澤倫斯基解除扎盧茲尼駐英大使職務",
-      "start": 842.994,
-      "end": 870.474,
-      "duration": 27.48
+      "title": "冬季風暴與龍捲風威脅肆虐 洛杉磯玫瑰盃足球賽百年來首度延期",
+      "start": 878.754,
+      "end": 905.418,
+      "duration": 26.664
     },
     {
       "index": 35,
@@ -434,10 +434,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #5 · English",
-      "title": "Zelenskiy Dismisses Former Military Chief Zaluzhnyi as UK Ambassador",
-      "start": 870.824,
-      "end": 897.08,
-      "duration": 26.256
+      "title": "Winter Storm and Tornado Threats Force First-Ever Postponement of LA's Rose Bowl",
+      "start": 905.768,
+      "end": 933.416,
+      "duration": 27.648
     },
     {
       "index": 36,
@@ -446,10 +446,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #6 · 中文",
-      "title": "冬季風暴重創美西 加州玫瑰花車遊行史無前例延期",
-      "start": 897.78,
-      "end": 924.516,
-      "duration": 26.736
+      "title": "哈瓦那海軍設施遭美軍空襲 古巴前領導人勞爾卡斯楚首度發聲呼籲團結",
+      "start": 934.116,
+      "end": 962.628,
+      "duration": 28.512
     },
     {
       "index": 37,
@@ -458,10 +458,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #6 · English",
-      "title": "Relentless Storm Hits California, Postponing Rose Parade for First Time",
-      "start": 924.866,
-      "end": 949.562,
-      "duration": 24.696
+      "title": "Raul Castro Urges Unity After US Strikes on Havana Naval Shipyard",
+      "start": 962.978,
+      "end": 991.682,
+      "duration": 28.704
     },
     {
       "index": 38,
@@ -470,10 +470,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #7 · 中文",
-      "title": "印度喀什米爾發生嚴重雪崩 掩埋山區村莊造成數十人罹難",
-      "start": 950.262,
-      "end": 975.462,
-      "duration": 25.2
+      "title": "擺脫能源依賴 歐盟全面停止進口俄羅斯液化天然氣禁令正式生效",
+      "start": 992.382,
+      "end": 1019.91,
+      "duration": 27.528
     },
     {
       "index": 39,
@@ -482,10 +482,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #7 · English",
-      "title": "Deadly Avalanche Buries Himalayan Village in Kashmir, Dozens Killed",
-      "start": 975.812,
-      "end": 1000.82,
-      "duration": 25.008
+      "title": "EU Ban on Russian Liquefied Natural Gas Imports Officially Comes into Effect",
+      "start": 1020.26,
+      "end": 1049.54,
+      "duration": 29.28
     },
     {
       "index": 40,
@@ -494,10 +494,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #8 · 中文",
-      "title": "匈牙利九歲女童遭槍擊身亡 疑種族仇恨引爆全國公憤",
-      "start": 1001.52,
-      "end": 1029.12,
-      "duration": 27.6
+      "title": "遏阻伊波拉疫情蔓延 剛果民主共和國與叛軍達成一個月人道停火",
+      "start": 1050.24,
+      "end": 1076.88,
+      "duration": 26.64
     },
     {
       "index": 41,
@@ -506,10 +506,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #8 · English",
-      "title": "Shooting of Nine-Year-Old Roma Girl Sparks Nationwide Outrage in Hungary",
-      "start": 1029.47,
-      "end": 1054.31,
-      "duration": 24.84
+      "title": "DR Congo Reaches One-Month Humanitarian Ceasefire with Rebels Amid Ebola Outbreak",
+      "start": 1077.23,
+      "end": 1103.606,
+      "duration": 26.376
     },
     {
       "index": 42,
@@ -518,10 +518,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #9 · 中文",
-      "title": "厄瓜多軍機失事撞擊建築爆炸 至少兩名飛行員殉職",
-      "start": 1055.01,
-      "end": 1082.682,
-      "duration": 27.672
+      "title": "教宗良十四世發表新年文告 譴責權力崇拜並哀悼莫三比克遇害教徒",
+      "start": 1104.306,
+      "end": 1132.05,
+      "duration": 27.744
     },
     {
       "index": 43,
@@ -530,10 +530,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #9 · English",
-      "title": "Military Plane Crashes into Buildings in Ecuador, Killing at Least Two",
-      "start": 1083.032,
-      "end": 1108.832,
-      "duration": 25.8
+      "title": "Pope Leo XIV Delivers New Year Address, Condemning Worship of Power and Violence in Mozambique",
+      "start": 1132.4,
+      "end": 1160.984,
+      "duration": 28.584
     },
     {
       "index": 44,
@@ -542,10 +542,10 @@
       "section": "international",
       "lang": "zh",
       "badge": "國際 #10 · 中文",
-      "title": "西班牙擴大推動太陽能與綠能減稅 成功抑制家庭電價",
-      "start": 1109.532,
-      "end": 1135.884,
-      "duration": 26.352
+      "title": "瑞士滑雪勝地酒吧大火屆滿一週年 罹難者家屬與倖存者齊聚悼念尋求正義",
+      "start": 1161.684,
+      "end": 1190.604,
+      "duration": 28.92
     },
     {
       "index": 45,
@@ -554,10 +554,10 @@
       "section": "international",
       "lang": "en",
       "badge": "World #10 · English",
-      "title": "Spain Expands Solar Tax Relief to Keep Household Electricity Costs Low",
-      "start": 1136.234,
-      "end": 1163.546,
-      "duration": 27.312
+      "title": "Switzerland Marks First Anniversary of Fatal Crans-Montana Ski Resort Bar Fire",
+      "start": 1190.954,
+      "end": 1217.57,
+      "duration": 26.616
     },
     {
       "index": 46,
@@ -567,9 +567,9 @@
       "lang": "zh",
       "badge": "結語 · 中文",
       "title": "今日新聞播報結語",
-      "start": 1164.246,
-      "end": 1176.414,
-      "duration": 12.168
+      "start": 1218.27,
+      "end": 1235.886,
+      "duration": 17.616
     },
     {
       "index": 47,
@@ -579,9 +579,9 @@
       "lang": "en",
       "badge": "Closing · English",
       "title": "Broadcast Sign-Off",
-      "start": 1176.764,
-      "end": 1192.724,
-      "duration": 15.96
+      "start": 1236.236,
+      "end": 1254.572,
+      "duration": 18.336
     }
   ]
 }
